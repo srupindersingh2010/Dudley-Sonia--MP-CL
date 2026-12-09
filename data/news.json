@@ -4,51 +4,132 @@
   "source": "RSS feeds (see list)",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-11-03T09:13:51.770686+00:00",
-  "retrievedDisplay": "3 November 2026, 09:13",
-  "lastAttempt": "2026-11-03T09:13:51.770686+00:00",
+  "retrieved": "2026-12-09T15:17:28.548059+00:00",
+  "retrievedDisplay": "9 December 2026, 15:17",
+  "lastAttempt": "2026-12-09T15:17:28.548059+00:00",
   "items": [
     {
-      "title": "Dudley town centre could benefit from £3m fund to transform derelict buildings",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcDZ0VVAyczAtRWxPODZWYk1VT1V1SEVHN2ZYWS1kd2RRLTdwNTVjQmlKUTlabHlLZU1rYmNCNHNZTG9nZ2pUc1JDYmJIai1hdHJWQTdIQzh5aHVHZjk3ai1Hd293S0FCVUIzRDA0MTN3LTctWUE4SzNrcmJuQndENDN0ZTRUYlQ1S1d0a2Q4Q2ZVYk5NOVc2aDVrdw?oc=5",
-      "summary": "Dudley town centre could benefit from £3m fund to transform derelict buildings Dudleynews.co.uk",
-      "publisher": "Dudleynews.co.uk",
-      "published": "2026-11-03T05:00:00+00:00",
-      "publishedDisplay": "3 Nov 2026",
+      "title": "Dudley MP reacts to announcement of new council leader",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHM1TFJtOF83NHNSblY2ZFJBYU9qUWNUcDFWRXpLV3pRcGpmZl9zdmtaWDIwRWlmcURfNzNNOG9qWTBGenpuT0VGVmFob3RpVExvNzJjNzRxLTZWYTZXOUc1NUUzMnY0SmpmRF9EdVJUMEJQbG80MXU2bHYwREkteXJCT21fVHp0RzZHMjVHaGlFbUZXLS03WnFXNE0xODQ?oc=5",
+      "summary": "Dudley MP reacts to announcement of new council leader Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-09T06:00:00+00:00",
+      "publishedDisplay": "9 Dec 2026",
       "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "AI is bringing benefits to Dudley hospitals but needs safeguards, says MP",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNThRVWZ5UGgwaUNyV2JzdHhTRENYTERoS2FiY1hScHBKWjluYlZ6ckJ4Mmd3RWR0STBXeDJlN1ctdEtGZWlvSTdOajctblFYTkxCVnhXbXN1R2ZVNDVmV1VLWmZacGlQakhUVnFkUnJBbS1BTXBWY1Y1aHgzN1pQUk9nMFR4ZS1ncDNnOEU4VjNsOWtwcHJ2cDRPOThKRC00VFZtQnJWSG5UTlRaRWRtdlpJMV9sN1E?oc=5",
+      "summary": "AI is bringing benefits to Dudley hospitals but needs safeguards, says MP Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-01T06:01:00+00:00",
+      "publishedDisplay": "1 Dec 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "MP’s scathing attack on Dudley council leader after critical audit report",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdl9UODQtMndYLUxheEM5OWFXbXRfbGJHVjJQX2I0QzAyNHFnSFJJYXJTaU5CQVdkeWRQRjNzME9wZVRsclZfVG1LYS1yeFYzOHg3Mm8zd1RtR21RcV9lcFVfVG1Iam1zZWZFelAxOU9BZFZZNjI4dFlHUDlKb0FVRzNMb0w5cUxjNHh2a2I5WEpiYUR3endIUDRIX1ZRRndtV2pkTjRuRXFnWDJHWWRIcnFadmFYMFdSSGRwVVFBUW5iYzht?oc=5",
+      "summary": "MP’s scathing attack on Dudley council leader after critical audit report Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-11-25T15:30:00+00:00",
+      "publishedDisplay": "25 Nov 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Sonia Kumar MP supports plans to upgrade visitor facilities at Wren's Nest",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTDNoRVFocGF6Z2VBTWRWQV85d0tqbHYyUWx2UjBnQVlxcmlmb200bmc1MVhQZ2NRcFhnd3l1aVdsakRWcmh6X0trYmtZVEhta1JHSy1CU2kwa3djMXRBbUtFLTh6bG1PUFlKSWJZTVFqOXZhTk9WRG5ER01oVW1OLUhWaUY3NmRMX3QwMHBLQWFpSGtqYVQxVUdBOEFKV3B5S01ZUzBB?oc=5",
+      "summary": "Sonia Kumar MP supports plans to upgrade visitor facilities at Wren's Nest dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-11-21T08:00:00+00:00",
+      "publishedDisplay": "21 Nov 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "‘Common sense should have prevailed’ over nurse’s £266 parking row",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS1J4MWJDbjRieEpUMGtTbnRXZkUxRExBdzNtcGRpMzFkVDdfZHY2U0JrOUd3aVpnWFZkV04wckJhVTJIY2luWVIzUXktTmsxRTgtMTZ6cjdYTHg3cGFPZFlkckRKbW5FX2V1WmZrVXJvRi1DU0VDQ1pBMVliZDJNNEprN3AzSlJ5c2UxLXFVSWJQeUZJWENKYw?oc=5",
+      "summary": "‘Common sense should have prevailed’ over nurse’s £266 parking row dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-11-18T08:00:00+00:00",
+      "publishedDisplay": "18 Nov 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Volunteers behind Dudley winter ales festival praised in parliament",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZzVRWlFqWGJYTHBYdXRJa3dRaHZPMWRQblVEalhYY0hic1FGRHdZQ0lnOVlrQ3NoTGhBYmhTcXlKYjg1Y2tpbVBuU1Z0NXFHWnpPWGNXYkw2eEt0dHJ6Z2JfLURGaFNSY0UtaWxuNjBXTndhUWhaQ2VsTDFqeWMzakRSb3BiZUtSQ1pSWjluQVBBZzhFbXNUTHJ2M25UajcwRmgtTk5WaDBfZ0Znc3NBSVR1aHdnUQ?oc=5",
+      "summary": "Volunteers behind Dudley winter ales festival praised in parliament Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-11-17T08:00:00+00:00",
+      "publishedDisplay": "17 Nov 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Royal Mail apologises to Dudley residents over delayed postal services",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMkZ6R3hFMTFucWhtYUJyZEZVZlgySVF5Sl9UQllmWDlROExMbWd3dkhQRldJRkIyb216X0VYSlpEb0xyYnY1Ujcxc2VVamY1bG1QS3VUek5pYm1jU1l1ZEhjVXlmQXB2WXEyWU1aYUVsRGJEOFZMUDdSSXE2MlNraEU5dmRiR2ZKTklYNEtzM0NzaDFLbGlsS1BEZVBSQmltV2NvTUIzOEItN3o0NkZCWTFHZ1pzQUhIY212MUZ5X3ZDQ0ZLUkk2Y0d6OA?oc=5",
+      "summary": "Royal Mail apologises to Dudley residents over delayed postal services Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-11-13T08:00:00+00:00",
+      "publishedDisplay": "13 Nov 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Dudley MP calls for common sense over court threat for nurse's parking charge",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmZHcUJsSVdZWDZkc0FPUTlEZzFveDdsclVvUG8zV2RmQm1DYTI4Z2Y3YVVoa1RTZXBGSEswWm1uUWhUUGVKX2RfTGdmV3pYTDhXSDYybkEyMERWeVNhaEg1dlBHTldyellqcE51SV9kWmJXSjhxTlZkS2xjejBQcndYVFNRQ09uV0VCN9IBkgFBVV95cUxNXzJJU2lXZmMzLUc3TFpmdGFrMDA4SzRhRkFIclJTbVNJeTV2NkprOTc0U09taVpQdlVOZ3EzU0RKaHV6RE0wSjdYQzY0eWt4RWRmcUg3Rm1ya3FvbFpNVG1mY1pMV1lxdzJ3UkFpdXNTc09XdW1sV3ZpUk5YWEVYcDlqNXRqVk95QWVRSmJOaXU3Zw?oc=5",
+      "summary": "Dudley MP calls for common sense over court threat for nurse's parking charge Birmingham Live",
+      "publisher": "Birmingham Live",
+      "published": "2026-11-12T08:00:00+00:00",
+      "publishedDisplay": "12 Nov 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Dudley nurse wants apology for cancelled court action",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUNwNVdHM19NT0djX2kzWDVqMW9saU16cWJ3empDUTh0OHNnZE9xZXp1QVdTM0xsQlNvMDlqVG1hMERvRDl0VXVZUVRXcmV1MnBqSldFaE1Jd0lXYy1OVjdmSkhEMUpoUGltcjlQOENZLVBXMVdlc2g5T19tS0RheGlyN1VsTldaZ2JtcnRKZUVLT0VVVVJUaVExS0QxUQ?oc=5",
+      "summary": "Dudley nurse wants apology for cancelled court action Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-11-11T08:00:00+00:00",
+      "publishedDisplay": "11 Nov 2026",
+      "feed": "Google News – Dudley MP"
+    },
+    {
+      "title": "Poundland uncertainty puts 15 jobs at risk in Dudley",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORm5qY0ZseklhTFFRT0U4S2ExaHF4MmdCZnBkbkdScWozNDVLYUVuMl9LaERiZ2RZRGFCUXZEakRRam96WFNXOHBySWpLeXJsYkk2V3pBby0ta20weDd0dXljbVFZLWNISk9HSVBoY1M1ZzZ6dVdONmhjb2oxbm9HYm5OOTRWbGhLRG84NHZseDZnMXlCVlZTMFp1Zw?oc=5",
+      "summary": "Poundland uncertainty puts 15 jobs at risk in Dudley dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-11-06T08:00:00+00:00",
+      "publishedDisplay": "6 Nov 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Dudley MP and deputy mayor join veterans aboard the 'Poppy Train'",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmptR05hdUd5WTBRcFQ5MklsVmFDc0R6dWY5dW05SFloenFlcW95em5uS0ctN0ROc1d4dklKSlVvS3I1Qm43enplSXpDcGxuRjR2NlUwMmVzU1J0bHpNWHpSeDAyY3lkTnFoeXIyTjB4WW9TR1pKUHZuQzl5dldIXzVrVTRMR0xFOGlvbUxrN2dGZVJOMzYtcmEySXNYUk95QUUwcHNGdjdaRFE?oc=5",
+      "summary": "Dudley MP and deputy mayor join veterans aboard the 'Poppy Train' Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-11-06T08:00:00+00:00",
+      "publishedDisplay": "6 Nov 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "£3 million to bring Dudley's derelict buildings back to life",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMmhWNko0SVh6NFNzUFRSOGZyaU9TV3lTUFJNeFM3czQwS29INVlJWGhsVkV2Q05VT1h5SDhRYUo4VUROTkZhc19jZkdYZzlvZVhINFRjc1NXNXl5RGdPNWtpa0ZqTU14WEdsODgyTWEyQ0hUaUJNdURhNVQ4RTNNeDBmUi1jQTctNjhwLVU1bUZMTm1aRTZNeUZhclc2Q2swV3YxS0lCWQ?oc=5",
+      "summary": "£3 million to bring Dudley's derelict buildings back to life Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-11-04T08:00:00+00:00",
+      "publishedDisplay": "4 Nov 2026",
+      "feed": "Google News – Dudley MP"
     },
     {
       "title": "Dudley MP among politicians raising alarm over Poundland administration threat",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVhQcUNaZVc0RkN1emxWMGlpOVJYNlcyczJsMllPRENnNF9WQXBXazJtbENacFhoZ3VubWtRTi1SMmQyOGkwMDNmTDMta1RQOTk0TEdjRUhHS3VleWgtT3FfdEdlaU5FTC1uendLYUpHVzNDZ1dmMmNqcGVsdFhrYmtFb3pBTDVFYklIbnh3Qm5MT2NDYnZpa1FaMldGc0N1aE5lT1RHNGRYb19JV3B4R1FRUzV1VmU0NUt4ZTg1SXZSdTc1NDBNZjJHb1Zha2s?oc=5",
       "summary": "Dudley MP among politicians raising alarm over Poundland administration threat Express and Star",
       "publisher": "Express and Star",
-      "published": "2026-10-30T19:00:00+00:00",
+      "published": "2026-10-30T07:00:00+00:00",
       "publishedDisplay": "30 Oct 2026",
       "feed": "Google News – Sonia Kumar"
     },
     {
-      "title": "Netherton pupils meet Speaker of the House of Commons",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ19icnBXV0pCZU10MnZhU2lZOTVxQmoxOXQ0Y0Eyd21odDkzNW1XX0FUSG53b2ZhT3Z4WFpwaHhLaW9TX1NBSkRMU0htMVBIV3ZfelpHUTgwUzNiV3gtUXk1NWVLdk83d1ZUWVdBeUpYOU12OHFUMzZpZGZPaklXMnY0NlRfVUNxd2hxRndEb2JvbGpRQXVvUWVBRndvRWZnRmE1X0d3?oc=5",
-      "summary": "Netherton pupils meet Speaker of the House of Commons Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-10-27T15:21:00+00:00",
-      "publishedDisplay": "27 Oct 2026",
-      "feed": "Google News – Dudley MP"
-    },
-    {
-      "title": "Dudley nurse gets parking fine while treating sick baby",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KRjBVOE01TG1jMENYN2t0S1ZKaml5cHo1WEVrOTItR28yNXVaZjRxUmlScXd1Uzh1eUN2eVlDSS1jTTliMTJkZ0RObnlaOFNwSU43S0FrLXdBQlphTFE?oc=5",
-      "summary": "Dudley nurse gets parking fine while treating sick baby BBC",
-      "publisher": "BBC",
-      "published": "2026-10-23T07:00:00+00:00",
-      "publishedDisplay": "23 Oct 2026",
-      "feed": "Google News – Dudley MP"
-    },
-    {
       "title": "Nurse faces £266 court penalty after parking to treat acutely ill baby",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObU9Md253VF82MEpZQ0U1eVJLZkt6N3dtZ1pfb1ppaUVISlR5WEtkdXE1bEhlak5SSlpRa0VOclZKaG1ucnZGd0lEX1VGUDEtN1lfZmc1NXh5VnFQb1VmbjYtRFpXSVBlR0J5TlBSdkc5a3YwTG1pcWhUQ3FmN3RuZ3pjUFByRnFMNGp2aVNZWXROV3BkMDlWM1pIbUgxaUxtdHF1czNEYzZvY0ltWDg0?oc=5",
-      "summary": "Nurse faces £266 court penalty after parking to treat acutely ill baby Dudleynews.co.uk",
-      "publisher": "Dudleynews.co.uk",
+      "summary": "Nurse faces £266 court penalty after parking to treat acutely ill baby dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
       "published": "2026-10-22T07:00:00+00:00",
       "publishedDisplay": "22 Oct 2026",
       "feed": "Google News – Dudley MP"
@@ -60,87 +141,6 @@
       "publisher": "Express and Star",
       "published": "2026-10-22T07:00:00+00:00",
       "publishedDisplay": "22 Oct 2026",
-      "feed": "Google News – Dudley MP"
-    },
-    {
-      "title": "Andy Burnham government parking crackdown 'needed' says Dudley MP as nurse faces charges",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeUV2MEt4bHVUQkhNVDlfRWxOUmxKNF9IOW5zc1F6SlJuNGlRZUFVUTBrUnNPR25kbmtYUFFva0htN2pxNU1QV2pHVktzU0MxX1RrNDF5LWpUN2NPMGxKMnRYVXdGcWFWMF9MTjVhZU1kY3d6Y1BSWThlVWhpT3ZBaWRPemJoYnA5UFBIZmVtVTN1d3Z4di1kY0FFSkNhZ9IBowFBVV95cUxPcXM1dWU3YjVwdzh3dzllRzEySWZCd0NadG0xdGNiTUo2bVpXR3hmbUJibTBZMm8yakNaMzNVY25ad1NzTjJBZ0NHUWlaeW5vOWYtMm9maU9zMVktd1ZaY3djMUVkdnQ0Wnh2ZlFlalZJUkExNjRWektxR0ZhQTNzX2FxMVN0NXZCcnUtSTdCQ1FWM0doaWZJOHFvVjRvenhBM1Nr?oc=5",
-      "summary": "Andy Burnham government parking crackdown 'needed' says Dudley MP as nurse faces charges Birmingham Live",
-      "publisher": "Birmingham Live",
-      "published": "2026-10-21T07:00:00+00:00",
-      "publishedDisplay": "21 Oct 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "Leader of the Commons pays tribute to volunteers at Dudley's Wren's Nest nature reserve",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1l4U1BzV1N1Vk9YWThSVHVWc2FHek56bEo2Wm9LNWI4eVdfQktqNnVYTVNYa29XQlgwTy0wYk9faXBpVjlYZ084alJTYlpJYnNucnQwWjV2ak5xUFZCZ2pFWFp6QnRhMDkxNGJLbnlzcE9NTklsNTc0cFUtSkRsc0RvMnk2RTFSVmo3NzBNUXhOdThuM0tJM21Ma1M5REhKN0Vyc043QTFwclBQbnF6QVhTaFRkQWFQbk1TeFBUeXJsdlpackpzYw?oc=5",
-      "summary": "Leader of the Commons pays tribute to volunteers at Dudley's Wren's Nest nature reserve Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-10-19T07:00:00+00:00",
-      "publishedDisplay": "19 Oct 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "Council accuses MP of 'point scoring' after she critiques use of town centre funding",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbFhYZW9vZ1Rkdzl4U2VNR3JxWTFMMnQ1Tl9pM1loSzJnVnQ2OUI3eTdQVXVReFByNHo0MXpkR0I0RjFZdXZjU19OeS1TcmFUU0Q0VUJqbmVjdkFkZXlPd25IelY1NWsza2ZCWmR6MUtLNWhRSTM1MEEzMFJ5bzU4bVRxVkZycVgwN2l4SEN5THB1TnNIaUZzQS1kWF8wUnFuVzViTXBFR0xUTk1WWUhuaFdR?oc=5",
-      "summary": "Council accuses MP of 'point scoring' after she critiques use of town centre funding Stourbridge News",
-      "publisher": "Stourbridge News",
-      "published": "2026-10-13T07:00:00+00:00",
-      "publishedDisplay": "13 Oct 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "Call for answers on medical school deal collapse",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjhkR0gzLUZZQjhUZks4SmxXN2t1WVBlalQxSUpsVjR3Ty1yS05zbjhfZ1hmNDFQcnZsS2lkUzFCc2NyaTJwWlZ2bUpBQ2VoeWdlY1huOXFOX1RFM0FTRVAwbWVKZ0VCMkFyM0FWXzQ1WFhhLWVYZXFrbEVWUVhKYXZzUVdYcm45aGs1eWRTWi1RaDNzUmt1VEVSVQ?oc=5",
-      "summary": "Call for answers on medical school deal collapse Stourbridge News",
-      "publisher": "Stourbridge News",
-      "published": "2026-10-13T07:00:00+00:00",
-      "publishedDisplay": "13 Oct 2026",
-      "feed": "Google News – Dudley MP"
-    },
-    {
-      "title": "MPs Sonia Kumar and Alex Ballinger see how Dudley Reservists train for drone warfare",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTGw1ak1Bc3o3WE1ua3JDYnUxRHZmeEdlSG9SM3o4LUhtcVhsb0NyX3dTNGdndm5EcGxiOExEYTF6bUVyTHJWMkVobVJldzYxVk9sMEUxWDA3bURWblVhcXIxdktzQ2ctQkdSb3FwSGdfdDVPb2FYLVByekFDVnJqeUxBcnZsYno0cWVjX1lnVW5lOHdNSDdERzZQbjFLdw?oc=5",
-      "summary": "MPs Sonia Kumar and Alex Ballinger see how Dudley Reservists train for drone warfare Dudleynews.co.uk",
-      "publisher": "Dudleynews.co.uk",
-      "published": "2026-10-12T07:00:00+00:00",
-      "publishedDisplay": "12 Oct 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "Savaria welcomes Dudley MP to its Kingswinford facility to celebrate National Manufacturing Day",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUE5MUVNdWdUcmIzTGloWkpaR2Z3YmFUM2hGdWYxVVd3dmF5WVZCZ015MFZyUTVSZlh0bGZhR29BVzBpT0NkTWNQcng5Um5aZVFrRGZYZXFVR3QtNjJpZUJ0dGVEa2hGamIwbllBeW5ObGRXb0ZONFhxOC1XaGFiSlp3anVWUENRT0Nzdy1tN051QTU0UGt5ci1vdWYwckFjUEdVODhDdW15a3loRlBybWNIX29lcGc?oc=5",
-      "summary": "Savaria welcomes Dudley MP to its Kingswinford facility to celebrate National Manufacturing Day THIIS Magazine",
-      "publisher": "THIIS Magazine",
-      "published": "2026-10-09T07:00:00+00:00",
-      "publishedDisplay": "9 Oct 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "Dudley MP joins police on streets as major crackdown on crime gets underway",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeDAxREx3S3ZzRlgtNVI1S19CTmF1QjR3RTRlRDg5R0RNVFdrMExpbXl4NVcwOVIzM2E0Rko3cklYcXgwM0h3UTFhRDBsS2xKUG00WXN6TnlQa1B0cGhBdlY5YU5fY0hTVldTeGhrOVc0SElpRHJtMWxYcUN4NlZjUWpvUDk0OFhZdjY3QU5sN3RrUDZfMlIzcDNObXk?oc=5",
-      "summary": "Dudley MP joins police on streets as major crackdown on crime gets underway Dudleynews.co.uk",
-      "publisher": "Dudleynews.co.uk",
-      "published": "2026-10-09T07:00:00+00:00",
-      "publishedDisplay": "9 Oct 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "Leading Dudley councillor tells MP to 'stop point scoring' in town centre regeneration row",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRnd3RS1HNVJCYVhuYnNLQ1hEOVFuVHRxMjBiZDdZLXc0UDNVNERQRTRNajVRcW5JZU1tX09mUk9Ca0EtTDJmR1ZNY1V1dVlGTngyWFJpWjF1ZERzWkk0Q0JwWU8tS19TTU44dWRocDgwNDJOaGhYcm1xM1hCdTFldEJ5M3MzbXNKUVpYZmMwS2tXYkFv0gGaAUFVX3lxTE1VZTlQb2RnTjFERVFuN1hfbHRDRExVeS1Zd2tQOGxDTGNYNEkzQXllel9XTHNULXllc1ozNG80Z1Z1RkdUUlFEZWV5bHkyM1hlRXl0aGNkSjRLYmVVRDBFWGNSRGxBRXROLTZQUEF0cmhaTUk3RzMxRmdxM2ZYbkpScjRRenB6VkJ5TjhOUlJ4UmZHN1RTdFZuTHc?oc=5",
-      "summary": "Leading Dudley councillor tells MP to 'stop point scoring' in town centre regeneration row Birmingham Live",
-      "publisher": "Birmingham Live",
-      "published": "2026-10-07T07:00:00+00:00",
-      "publishedDisplay": "7 Oct 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "Row over £50,000 Dudley regeneration job turned into political spat",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQczVhMWtUeWFSeU0tcVR4VkJVUzJSaHZiMUFjekxKakpfMm5vSlprcW0ycl9Ed1l0UmVHLVpLWmF6MUhla0h1Nm94U2FXZHJqNWhQWlNUcWk3WElZT3dnOHRoVHRnNkxKbTkxZkVIV0FsYnhwTEhHTlFsVWJ2eXpUQ25SSi1FdHNMOFRFNm9GdzZuam5Xc2pndUNjcXc0TkZ2TjhYRGhfemlRTWVXMkxobQ?oc=5",
-      "summary": "Row over £50,000 Dudley regeneration job turned into political spat Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-10-06T07:00:00+00:00",
-      "publishedDisplay": "6 Oct 2026",
       "feed": "Google News – Dudley MP"
     }
   ],

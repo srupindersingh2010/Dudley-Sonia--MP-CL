@@ -4,17 +4,10 @@
   "source": "Register of Interests API",
   "sourceUrl": "https://members.parliament.uk/member/5274/registeredinterests",
   "status": "ok",
-  "retrieved": "2026-11-03T09:13:51.770686+00:00",
-  "retrievedDisplay": "3 November 2026, 09:13",
-  "lastAttempt": "2026-11-03T09:13:51.770686+00:00",
+  "retrieved": "2026-12-09T15:17:28.548059+00:00",
+  "retrievedDisplay": "9 December 2026, 15:17",
+  "lastAttempt": "2026-12-09T15:17:28.548059+00:00",
   "items": [
-    {
-      "category": "Visits outside the UK",
-      "summary": "International visit to Ukraine between 10 September 2025 and 15 September 2025",
-      "registered": "8 Oct 2025",
-      "published": "8 Oct 2025",
-      "url": "https://interests-api.parliament.uk/api/v1/Interests/13477"
-    },
     {
       "category": "Employment and earnings",
       "summary": "Physiotherapist - Dudley Group NHS Foundation Trust",
@@ -31,18 +24,6 @@
     }
   ],
   "byCategory": [
-    {
-      "category": "Visits outside the UK",
-      "items": [
-        {
-          "category": "Visits outside the UK",
-          "summary": "International visit to Ukraine between 10 September 2025 and 15 September 2025",
-          "registered": "8 Oct 2025",
-          "published": "8 Oct 2025",
-          "url": "https://interests-api.parliament.uk/api/v1/Interests/13477"
-        }
-      ]
-    },
     {
       "category": "Employment and earnings",
       "items": [
@@ -68,6 +49,6 @@
       ]
     }
   ],
-  "total": 3,
+  "total": 2,
   "registerUrl": "https://members.parliament.uk/member/5274/registeredinterests"
 }

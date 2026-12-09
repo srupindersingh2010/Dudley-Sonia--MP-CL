@@ -3,10 +3,10 @@
   "label": "WMCA meetings",
   "source": "WMCA governance calendar",
   "sourceUrl": "https://governance.wmca.org.uk/mgCalendarMonthView.aspx",
-  "status": "ok",
+  "status": "stale",
   "retrieved": "2026-11-03T09:13:51.770686+00:00",
   "retrievedDisplay": "3 November 2026, 09:13",
-  "lastAttempt": "2026-11-03T09:13:51.770686+00:00",
+  "lastAttempt": "2026-12-09T15:17:28.548059+00:00",
   "items": [
     {
       "date": "2026-11-10",
@@ -51,5 +51,6 @@
   ],
   "system": "https://governance.wmca.org.uk",
   "calendarUrl": "https://governance.wmca.org.uk/mgCalendarMonthView.aspx",
-  "note": ""
+  "note": "",
+  "lastError": "RuntimeError: no ModernGov calendar reachable at: https://governance.wmca.org.uk, https://wmca.moderngov.co.uk"
 }

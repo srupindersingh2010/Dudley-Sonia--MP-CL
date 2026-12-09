@@ -4,117 +4,90 @@
   "source": "Dudley Council committee calendar",
   "sourceUrl": "https://www.dudley.gov.uk/council-community/council-meetings-and-decisions/",
   "status": "ok",
-  "retrieved": "2026-11-03T09:13:51.770686+00:00",
-  "retrievedDisplay": "3 November 2026, 09:13",
-  "lastAttempt": "2026-11-03T09:13:51.770686+00:00",
+  "retrieved": "2026-12-09T15:17:28.548059+00:00",
+  "retrievedDisplay": "9 December 2026, 15:17",
+  "lastAttempt": "2026-12-09T15:17:28.548059+00:00",
   "items": [
     {
-      "date": "2026-11-05",
-      "dateDisplay": "Thu 5 Nov",
-      "time": "6.00pm",
-      "title": "Cabinet",
-      "location": "Council Chamber",
-      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7132"
-    },
-    {
-      "date": "2026-11-09",
-      "dateDisplay": "Mon 9 Nov",
-      "time": "6.00pm",
-      "title": "Taxis Committee",
-      "location": "Committee Room 2",
-      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7224"
-    },
-    {
-      "date": "2026-11-10",
-      "dateDisplay": "Tue 10 Nov",
-      "time": "6.00pm",
-      "title": "Dudley Schools Forum",
-      "location": "Microsoft Teams",
-      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7239"
-    },
-    {
-      "date": "2026-11-16",
-      "dateDisplay": "Mon 16 Nov",
-      "time": "6.00pm",
-      "title": "Core Business Scrutiny Committee",
-      "location": "Council Chamber",
-      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7156"
-    },
-    {
-      "date": "2026-11-17",
-      "dateDisplay": "Tue 17 Nov",
-      "time": "10.00am",
-      "title": "Licensing Sub-Committee 4",
-      "location": "Council Chamber",
-      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7234"
-    },
-    {
-      "date": "2026-11-18",
-      "dateDisplay": "Wed 18 Nov",
-      "time": "6.00pm",
-      "title": "Children and Young People Scrutiny Committee",
-      "location": "Committee Room 2",
-      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7141"
-    },
-    {
-      "date": "2026-11-19",
-      "dateDisplay": "Thu 19 Nov",
-      "time": "6.00pm",
-      "title": "Communities and Growth Scrutiny Committee",
-      "location": "Committee Room 2",
-      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7151"
-    },
-    {
-      "date": "2026-11-23",
-      "dateDisplay": "Mon 23 Nov",
-      "time": "6.00pm",
-      "title": "Housing and Assets Scrutiny Committee",
-      "location": "Committee Room 2",
-      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7181"
-    },
-    {
-      "date": "2026-11-25",
-      "dateDisplay": "Wed 25 Nov",
+      "date": "2026-12-09",
+      "dateDisplay": "Wed 9 Dec",
       "time": "6.00pm",
       "title": "Audit Committee",
       "location": "Committee Room 3",
       "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7256"
+      "key": "7124"
     },
     {
-      "date": "2026-11-25",
-      "dateDisplay": "Wed 25 Nov",
+      "date": "2026-12-09",
+      "dateDisplay": "Wed 9 Dec",
       "time": "6.00pm",
       "title": "Health and Adult Social Care Scrutiny Committee",
       "location": "Council Chamber",
       "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7176"
+      "key": "7258"
     },
     {
-      "date": "2026-11-26",
-      "dateDisplay": "Thu 26 Nov",
+      "date": "2026-12-10",
+      "dateDisplay": "Thu 10 Dec",
       "time": "6.00pm",
-      "title": "External Partnerships Scrutiny Committee",
-      "location": "Council Chamber",
+      "title": "Taxis Committee",
+      "location": "Committee Room 2",
       "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7172"
+      "key": "7225"
     },
     {
-      "date": "2026-12-01",
-      "dateDisplay": "Tue 1 Dec",
+      "date": "2026-12-15",
+      "dateDisplay": "Tue 15 Dec",
       "time": "10.00am",
-      "title": "Licensing Sub-Committee 1",
+      "title": "Licensing Sub-Committee 2",
       "location": "Council Chamber",
       "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7188"
+      "key": "7194"
+    },
+    {
+      "date": "2026-12-17",
+      "dateDisplay": "Thu 17 Dec",
+      "time": "6.00pm",
+      "title": "Cabinet",
+      "location": "Council Chamber",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7133"
+    },
+    {
+      "date": "2026-12-22",
+      "dateDisplay": "Tue 22 Dec",
+      "time": "10.00am",
+      "title": "Licensing Sub-Committee 3",
+      "location": "Council Chamber",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7262"
+    },
+    {
+      "date": "2027-01-05",
+      "dateDisplay": "Tue 5 Jan",
+      "time": "10.00am",
+      "title": "Licensing Sub-Committee 3",
+      "location": "Council Chamber",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7200"
+    },
+    {
+      "date": "2027-01-06",
+      "dateDisplay": "Wed 6 Jan",
+      "time": "6.00pm",
+      "title": "Planning Committee",
+      "location": "Council Chamber",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7212"
+    },
+    {
+      "date": "2027-01-07",
+      "dateDisplay": "Thu 7 Jan",
+      "time": "6.00pm",
+      "title": "Taxis Committee",
+      "location": "Committee Room 2",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7226"
     }
   ],
   "system": "CMIS",

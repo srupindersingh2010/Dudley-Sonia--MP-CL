@@ -4,80 +4,53 @@
   "source": "UK Parliament What's On",
   "sourceUrl": "https://whatson.parliament.uk/commons/",
   "status": "ok",
-  "retrieved": "2026-11-03T09:13:51.770686+00:00",
-  "retrievedDisplay": "3 November 2026, 09:13",
-  "lastAttempt": "2026-11-03T09:13:51.770686+00:00",
+  "retrieved": "2026-12-09T15:17:28.548059+00:00",
+  "retrievedDisplay": "9 December 2026, 15:17",
+  "lastAttempt": "2026-12-09T15:17:28.548059+00:00",
   "days": [
     {
-      "date": "2026-11-03",
-      "display": "Tuesday 3 November",
+      "date": "2026-12-09",
+      "display": "Wednesday 9 December",
       "events": [
         {
-          "date": "2026-11-03",
+          "date": "2026-12-09",
           "time": "",
           "category": "Ten Minute Rule Motion",
           "type": "Main Chamber",
-          "title": "Food labelling (halal and kosher meat)",
+          "title": "Incitement to Sexual Violence (Prohibition)",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-12-09",
           "time": "",
-          "category": "Debate",
+          "category": "Opposition Day Debate",
           "type": "Main Chamber",
-          "title": "Conclusion of the Budget Debate",
+          "title": "Curriculum review",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-12-09",
+          "time": "",
+          "category": "Opposition Day Debate",
+          "type": "Main Chamber",
+          "title": "BBC funding",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-09",
           "time": "",
           "category": "Adjournment",
           "type": "Main Chamber",
-          "title": "Future of minibus drivers for community transport services",
+          "title": "International Human Rights Day",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-03",
-          "time": "09:15",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Boothroyd Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "09:25",
-          "category": "Debate",
-          "type": "General Committee",
-          "title": "General Committee",
-          "location": "Room 11, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "09:25",
-          "category": "Debate",
-          "type": "General Committee",
-          "title": "General Committee",
-          "location": "Room 10, Palace of Westminster ",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "09:25",
-          "category": "Debate",
-          "type": "General Committee",
-          "title": "General Committee",
-          "location": "Room 12, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "09:30",
+          "date": "2026-12-09",
+          "time": "08:45",
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
@@ -85,89 +58,17 @@
           "involvesMp": false
         },
         {
-          "date": "2026-11-03",
-          "time": "09:30",
+          "date": "2026-12-09",
+          "time": "09:00",
           "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Macmillan Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "09:30",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Wilson Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "09:30",
-          "category": "Westminster Hall debate",
-          "type": "Westminster Hall",
-          "title": "Findings of the Milburn Review into Young people and work: interim report",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "10:00",
-          "category": "Private Meeting",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 5, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "10:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Grimond Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "11:00",
-          "category": "Westminster Hall debate",
-          "type": "Westminster Hall",
-          "title": "Prevention and public awareness of strangulation",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "11:30",
-          "category": "Private Meeting",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
           "location": "Room 16, Palace of Westminster",
           "involvesMp": false
         },
         {
-          "date": "2026-11-03",
-          "time": "11:30",
-          "category": "Oral questions",
-          "type": "Main Chamber",
-          "title": "HM Treasury (including Topical Questions)",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "12:30",
-          "category": "Private Meeting",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 5, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "13:30",
+          "date": "2026-12-09",
+          "time": "09:00",
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
@@ -175,148 +76,7 @@
           "involvesMp": false
         },
         {
-          "date": "2026-11-03",
-          "time": "14:00",
-          "category": "Debate",
-          "type": "General Committee",
-          "title": "General Committee",
-          "location": "Room 11, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "14:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Thatcher Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "14:00",
-          "category": "Debate",
-          "type": "General Committee",
-          "title": "General Committee",
-          "location": "Room 10, Palace of Westminster ",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "14:00",
-          "category": "Debate",
-          "type": "General Committee",
-          "title": "General Committee",
-          "location": "Room 12, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "14:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Grimond Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "14:15",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 8, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-03",
-          "time": "14:30",
-          "category": "Debate",
-          "type": "General Committee",
-          "title": "General Committee",
-          "location": "Room 9, Palace of Westminster",
-          "involvesMp": false
-        }
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "display": "Wednesday 4 November",
-      "events": [
-        {
-          "date": "2026-11-04",
-          "time": "",
-          "category": "Ten Minute Rule Motion",
-          "type": "Main Chamber",
-          "title": "Fashion supply chain (code and adjudicator)",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
-          "time": "",
-          "category": "Legislation",
-          "type": "Main Chamber",
-          "title": "Sporting Events Bill: Remaining Stages",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
-          "time": "",
-          "category": "Legislation",
-          "type": "Main Chamber",
-          "title": "Railways Bill: Carry-over Motion",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
-          "time": "",
-          "category": "Legislation",
-          "type": "Main Chamber",
-          "title": "Cyber Security and Resilience (Network and Information Systems) Bill: Carry-over Motion",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
-          "time": "",
-          "category": "Adjournment",
-          "type": "Main Chamber",
-          "title": "Impact of new strategic licensing regulations on London",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
-          "time": "08:45",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Grimond Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
-          "time": "09:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 15, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
-          "time": "09:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 8, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
           "time": "09:00",
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
@@ -325,52 +85,52 @@
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
-          "time": "09:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Wilson Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
           "time": "09:15",
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "The Thatcher Room, Portcullis House",
+          "location": "Room 15, Palace of Westminster",
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
+          "time": "09:30",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Room 5, Palace of Westminster",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-09",
           "time": "09:30",
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "The Macmillan Room, Portcullis House",
+          "location": "The Grimond Room, Portcullis House",
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
           "time": "09:30",
           "category": "Westminster Hall debate",
           "type": "Westminster Hall",
-          "title": "Smart glasses and violence against women and girls",
+          "title": "Impact of AI on cyber security",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
           "time": "11:00",
           "category": "Westminster Hall debate",
           "type": "Westminster Hall",
-          "title": "Potential merits of a national lifelong learning strategy",
+          "title": "No debate",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
           "time": "11:30",
           "category": "Oral questions",
           "type": "Main Chamber",
@@ -379,7 +139,7 @@
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
           "time": "12:00",
           "category": "Prime Minister's Question Time",
           "type": "Main Chamber",
@@ -388,7 +148,34 @@
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
+          "time": "14:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Room 16, Palace of Westminster",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-09",
+          "time": "14:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Room 15, Palace of Westminster",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-09",
+          "time": "14:00",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Room 8, Palace of Westminster",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-09",
           "time": "14:00",
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
@@ -397,43 +184,7 @@
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
-          "time": "14:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Boothroyd Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
-          "time": "14:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Grimond Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
-          "time": "14:00",
-          "category": "Private Meeting",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Macmillan Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
-          "time": "14:30",
-          "category": "Private Meeting",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 8, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
           "time": "14:30",
           "category": "Debate",
           "type": "General Committee",
@@ -442,76 +193,313 @@
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
           "time": "14:30",
           "category": "Westminster Hall debate",
           "type": "Westminster Hall",
-          "title": "Impact of heating oil prices on rural areas",
+          "title": "Management of Basildon University Hospital",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
           "time": "16:00",
           "category": "Westminster Hall debate",
           "type": "Westminster Hall",
-          "title": "Police powers for tackling the use of illegal off-road bikes in the North East",
+          "title": "Impact of Best Start Family Hubs",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-12-09",
           "time": "16:30",
           "category": "Westminster Hall debate",
           "type": "Westminster Hall",
-          "title": "Potholes and road maintenance in Suffolk",
+          "title": "Government support for technology, innovation and economic growth in Edinburgh",
           "location": "",
           "involvesMp": false
         }
       ]
     },
     {
-      "date": "2026-11-10",
-      "display": "Tuesday 10 November",
+      "date": "2026-12-10",
+      "display": "Thursday 10 December",
       "events": [
         {
-          "date": "2026-11-10",
+          "date": "2026-12-10",
           "time": "",
-          "category": "Ten Minute Rule Motion",
+          "category": "Business Statement",
           "type": "Main Chamber",
-          "title": "That leave be given to bring in a Bill under SO No. 23 [details to be provided].",
+          "title": "Business Questions to the Leader of the House",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-12-10",
           "time": "",
-          "category": "Legislation",
+          "category": "Select Committee Statement",
           "type": "Main Chamber",
-          "title": "Financial Services and Markets Bill [HL]: Second Reading",
+          "title": "Select Committee Statement on the Fourth Report of the Scottish Affairs Committee, A’ Coimhead air Adhart (Looking Forward): Securing the future of Gaelic broadcasting, HC 463",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-12-10",
+          "time": "",
+          "category": "General debate",
+          "type": "Main Chamber",
+          "title": "General Debate on the Global Fight against HIV",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-10",
+          "time": "",
+          "category": "General debate",
+          "type": "Main Chamber",
+          "title": "General Debate on the Impact of Energy Policy on the UK Economy",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-10",
           "time": "",
           "category": "Adjournment",
           "type": "Main Chamber",
-          "title": "Access to dental care in the East of England",
+          "title": "BBC funding",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-10",
-          "time": "11:30",
+          "date": "2026-12-10",
+          "time": "09:30",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Grimond Room, Portcullis House",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-10",
+          "time": "09:30",
+          "category": "Oral questions",
+          "type": "Main Chamber",
+          "title": "Transport (including Topical Questions)",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-10",
+          "time": "13:30",
           "category": "Westminster Hall debate",
           "type": "Westminster Hall",
-          "title": "The matter of anti-social behaviour",
+          "title": "Independent press regulation",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-12-10",
+          "time": "15:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Disabled children's social care",
+          "location": "",
+          "involvesMp": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "display": "Monday 14 December",
+      "events": [
+        {
+          "date": "2026-12-14",
+          "time": "",
+          "category": "Legislation",
+          "type": "Main Chamber",
+          "title": "Highways (Financing) Bill: Remaining stages",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-14",
+          "time": "",
+          "category": "Adjournment",
+          "type": "Main Chamber",
+          "title": "Fraud and misconduct in the voluntary insolvency of companies",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-14",
+          "time": "09:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Glasgow",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-14",
+          "time": "14:30",
+          "category": "Oral questions",
+          "type": "Main Chamber",
+          "title": "Housing, Communities and Local Government (including Topical Questions)",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-14",
+          "time": "15:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Grimond Room, Portcullis House",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-14",
+          "time": "16:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "e-petition 766919 relating to the law on unfitness to plead",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-14",
+          "time": "18:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "e-petition 769589 relating to the mandatory fortification of white flour with folic acid",
+          "location": "",
+          "involvesMp": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "display": "Tuesday 15 December",
+      "events": [
+        {
+          "date": "2026-12-15",
+          "time": "",
+          "category": "Ten Minute Rule Motion",
+          "type": "Main Chamber",
+          "title": "That leave be given to bring in a Bill under SO No. 23 [details to be provided]",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "",
+          "category": "Legislation",
+          "type": "Main Chamber",
+          "title": "Commonhold and Leasehold Reform Bill: Second reading",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "09:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Grimond Room, Portcullis House",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "09:30",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Room 16, Palace of Westminster",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "09:30",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Room 6, Palace of Westminster",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "09:30",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Thatcher Room, Portcullis House",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "09:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Freedom of religion or belief for children and young people",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "10:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Room 15, Palace of Westminster",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "10:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Boothroyd Room, Portcullis House",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "10:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Wilson Room, Portcullis House",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "11:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Road safety on the A483",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "11:30",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Room 8, Palace of Westminster",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "11:30",
+          "category": "Oral questions",
+          "type": "Main Chamber",
+          "title": "Justice (including Topical Questions)",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
           "time": "14:00",
           "category": "Private Meeting",
           "type": "Select & Joint Committees",
@@ -520,62 +508,248 @@
           "involvesMp": false
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-12-15",
+          "time": "14:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Wilson Room, Portcullis House",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
           "time": "14:30",
-          "category": "Oral questions",
-          "type": "Main Chamber",
-          "title": "Justice (including Topical Questions)",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Government support for off grid households",
           "location": "",
           "involvesMp": false
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-12-15",
           "time": "15:00",
           "category": "Private Meeting",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "Copenhagen",
+          "location": "TBC",
           "involvesMp": false
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-12-15",
           "time": "16:00",
           "category": "Private Meeting",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "To be confirmed",
+          "location": "TBC",
           "involvesMp": false
         },
         {
-          "date": "2026-11-10",
-          "time": "18:00",
+          "date": "2026-12-15",
+          "time": "16:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Future of St Mary’s Hospital, London",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-15",
+          "time": "16:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "UN Genocide Prevention Day and UK obligations under the Genocide Convention",
+          "location": "",
+          "involvesMp": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "display": "Wednesday 16 December",
+      "events": [
+        {
+          "date": "2026-12-16",
+          "time": "",
+          "category": "Ten Minute Rule Motion",
+          "type": "Main Chamber",
+          "title": "That leave be given to bring in a Bill under SO No. 23 [details to be provided]",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "",
+          "category": "Legislation",
+          "type": "Main Chamber",
+          "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [Lords]: Remaining stages",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "",
+          "category": "Opposition Day Debate",
+          "type": "Main Chamber",
+          "title": "Opposition Day (Seventh Allotted Day. Second Part). Debate on a Motion in the name of the Official Opposition. Subject to be announced",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "08:45",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Boothroyd Room, Portcullis House",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "08:45",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "09:00",
           "category": "Private Meeting",
-          "type": "General Committee",
-          "title": "General Committee",
-          "location": "Room 11, Palace of Westminster",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Room 8, Palace of Westminster",
           "involvesMp": false
         },
         {
-          "date": "2026-11-10",
-          "time": "18:00",
-          "category": "Debate",
-          "type": "General Committee",
-          "title": "General Committee",
-          "location": "Room 9, Palace of Westminster",
+          "date": "2026-12-16",
+          "time": "09:15",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Thatcher Room, Portcullis House",
           "involvesMp": false
         },
         {
-          "date": "2026-11-10",
-          "time": "18:00",
-          "category": "Debate",
-          "type": "General Committee",
-          "title": "General Committee",
-          "location": "Room 12, Palace of Westminster",
+          "date": "2026-12-16",
+          "time": "09:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Scotland’s economy",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "11:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "International debt relief and the role of multilateral development organisations",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "11:30",
+          "category": "Oral questions",
+          "type": "Main Chamber",
+          "title": "Women and Equalities (including Topical Questions)",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "12:00",
+          "category": "Prime Minister's Question Time",
+          "type": "Main Chamber",
+          "title": "Main Chamber",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "14:00",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "14:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "14:00",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "14:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "14:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "14:00",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "14:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Government support for democracy in Georgia",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "16:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Future of tidal energy in the UK",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-16",
+          "time": "16:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Block-booking of care home beds during the covid-19 pandemic",
+          "location": "",
           "involvesMp": false
         }
       ]
     }
   ],
-  "count": 67,
+  "count": 79,
   "note": ""
 }
