@@ -2,10 +2,14 @@ name: Daily data update
 
 on:
   schedule:
-    # GitHub cron runs in UTC. 06:00 UTC = 07:00 BST (summer), 07:00 UTC = 07:00 GMT (winter).
-    # Both run; the "check time" step only lets the one that is 07:00 UK time continue.
+    # GitHub cron runs in UTC and scheduled runs are often delayed by hours.
+    # Several triggers fire through the day; the gate below lets the FIRST one
+    # at or after 07:00 UK time do the update, and the rest skip.
     - cron: '0 6 * * *'
     - cron: '0 7 * * *'
+    - cron: '0 10 * * *'
+    - cron: '0 14 * * *'
+    - cron: '0 18 * * *'
   workflow_dispatch:      # "Run workflow" button for a manual update
   push:
     branches: [main]
@@ -23,16 +27,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Check it is 07:00 UK time (scheduled runs only)
+      - uses: actions/checkout@v4
+
+      - name: Run once a day, at or after 07:00 UK time (scheduled runs only)
         id: gate
         run: |
           if [ "${{ github.event_name }}" != "schedule" ]; then echo "go=yes" >> $GITHUB_OUTPUT; exit 0; fi
-          H=$(TZ=Europe/London date +%H)
-          echo "UK hour is $H"
-          if [ "$H" = "07" ]; then echo "go=yes" >> $GITHUB_OUTPUT; else echo "go=no" >> $GITHUB_OUTPUT; fi
-
-      - uses: actions/checkout@v4
-        if: steps.gate.outputs.go == 'yes'
+          H=$(TZ=Europe/London date +%-H)
+          TODAY=$(TZ=Europe/London date +%F)
+          LAST=$(python3 -c "import json,datetime,zoneinfo;u=json.load(open('data/news.json'))['lastAttempt'];print(datetime.datetime.fromisoformat(u).astimezone(zoneinfo.ZoneInfo('Europe/London')).date())" 2>/dev/null || echo none)
+          echo "UK hour $H, today $TODAY, last full update $LAST"
+          if [ "$H" -ge 7 ] && [ "$LAST" != "$TODAY" ]; then echo "go=yes" >> $GITHUB_OUTPUT; else echo "go=no" >> $GITHUB_OUTPUT; fi
 
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.go == 'yes'
