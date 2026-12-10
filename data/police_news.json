@@ -4,9 +4,9 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-09T15:17:28.548059+00:00",
-  "retrievedDisplay": "9 December 2026, 15:17",
-  "lastAttempt": "2026-12-09T15:17:28.548059+00:00",
+  "retrieved": "2026-12-10T07:12:00.282151+00:00",
+  "retrievedDisplay": "10 December 2026, 07:12",
+  "lastAttempt": "2026-12-10T07:12:00.282151+00:00",
   "items": [
     {
       "title": "Dudley robbery sees shop worker pushed to the floor",
@@ -81,12 +81,12 @@
       "publishedDisplay": "6 Dec 2026"
     },
     {
-      "title": "How our Dudley neighbourhood teams are keeping you safe this winter",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX29hRENiT2ZvT0tOT1NwQVZERC1aWXRlcmxCdXcyaV9lU1ZBMlNwOV9rOU95a215Q2I0ZUxhNkNWXzdnek84dFMzcU1GUjJQNndSVDFXYWpZSkhpU0dVSXpMSEhmcUlDZjVTUlRoMlh0aEhvT1phLUI4dGFPMU9zTEF5bDFtdHNURGl4UHpYNnhQOHJidkFpWEp6RVJUMzBXbUhwSEtzYl96VE8zTVRxN3ZnaUJPc1ljaFBJOEdtcHFMVGRfZVgtdjMwOUVvYUswdWpMQldmX2pJemxadUZZ?oc=5",
-      "summary": "How our Dudley neighbourhood teams are keeping you safe this winter West Midlands Police",
-      "publisher": "West Midlands Police",
-      "published": "2026-12-06T09:00:00+00:00",
-      "publishedDisplay": "6 Dec 2026"
+      "title": "Closure call for Dudley bar which only 'got worse' as problems came under the spotlight",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbXZGM1IyV2syMlBWbmpzWnBMbEtmQXhuTGxqYnBWMHlIbnRMZVl3MHBsaUk5NDFjLUNhVmhpZFNuQ2NLSGZtQWUzdXhBMVpFZzg3TEI0VXdjeWFUQjVTQzNUaHhOVVdGclRHcmFQNDVEamFVcU5PeXVzaGxzTExqeFZuTkdPNWc1OWV1Wg?oc=5",
+      "summary": "Closure call for Dudley bar which only 'got worse' as problems came under the spotlight Birmingham Live",
+      "publisher": "Birmingham Live",
+      "published": "2026-12-05T05:30:00+00:00",
+      "publishedDisplay": "5 Dec 2026"
     }
   ]
 }

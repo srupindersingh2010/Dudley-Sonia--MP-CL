@@ -4,10 +4,21 @@
   "source": "Commons Votes API",
   "sourceUrl": "https://members.parliament.uk/member/5274/voting",
   "status": "ok",
-  "retrieved": "2026-12-09T15:17:28.548059+00:00",
-  "retrievedDisplay": "9 December 2026, 15:17",
-  "lastAttempt": "2026-12-09T15:17:28.548059+00:00",
+  "retrieved": "2026-12-10T07:12:00.282151+00:00",
+  "retrievedDisplay": "10 December 2026, 07:12",
+  "lastAttempt": "2026-12-10T07:12:00.282151+00:00",
   "items": [
+    {
+      "id": 2526,
+      "number": 164,
+      "date": "2026-12-09",
+      "dateDisplay": "9 Dec 2026",
+      "title": "Opposition Day: BBC funding",
+      "ayes": 95,
+      "noes": 289,
+      "vote": "No",
+      "url": "https://votes.parliament.uk/votes/commons/division/2526"
+    },
     {
       "id": 2525,
       "number": 163,
@@ -271,22 +282,11 @@
       "noes": 87,
       "vote": "Aye",
       "url": "https://votes.parliament.uk/votes/commons/division/2494"
-    },
-    {
-      "id": 2493,
-      "number": 133,
-      "date": "2026-11-23",
-      "dateDisplay": "23 Nov 2026",
-      "title": "Finance Bill: Second Reading",
-      "ayes": 311,
-      "noes": 164,
-      "vote": "Aye",
-      "url": "https://votes.parliament.uk/votes/commons/division/2493"
     }
   ],
-  "votedCount": 566,
-  "totalDivisions": 678,
-  "attendanceRate": 83,
+  "votedCount": 567,
+  "totalDivisions": 679,
+  "attendanceRate": 84,
   "since": "2024-07-04",
   "note": "Attendance = divisions in which the MP voted (or acted as teller) as a share of all Commons divisions since election. MPs may be absent for many reasons, including ministerial, committee or constituency duties, illness or pairing."
 }
