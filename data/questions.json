@@ -4,10 +4,21 @@
   "source": "Written Questions API",
   "sourceUrl": "https://questions-statements.parliament.uk/written-questions?AskingMemberId=5274",
   "status": "ok",
-  "retrieved": "2026-12-10T07:12:00.282151+00:00",
-  "retrievedDisplay": "10 December 2026, 07:12",
-  "lastAttempt": "2026-12-10T07:12:00.282151+00:00",
+  "retrieved": "2026-12-11T08:42:52.600639+00:00",
+  "retrievedDisplay": "11 December 2026, 08:42",
+  "lastAttempt": "2026-12-11T08:42:52.600639+00:00",
   "items": [
+    {
+      "uin": "902521",
+      "heading": "Bus Services: West Midlands",
+      "department": "Department for Transport",
+      "question": "To ask the Secretary of State for Transport, what discussions she has had with the West Midlands Combined Authority on the potential impact of the purchase of West Midlands Bus Limited on transport connectivity in the West Midlands.",
+      "answer": "The Government has worked closely with the Combined Authority to protect vital bus services, backing the purchase with £11.5 million of Government funding. This will keep communities connected to jobs, schools and essential services, while supporting the ...",
+      "tabled": "2026-12-03",
+      "tabledDisplay": "3 Dec 2026",
+      "answered": "10 Dec 2026",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/902521"
+    },
     {
       "uin": "902440",
       "heading": "Domestic Abuse: Older People",
@@ -53,5 +64,5 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-17/900575"
     }
   ],
-  "total": 4
+  "total": 5
 }

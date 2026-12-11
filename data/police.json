@@ -4,9 +4,9 @@
   "source": "data.police.uk (Home Office open data)",
   "sourceUrl": "https://www.police.uk/pu/your-area/west-midlands-police/",
   "status": "ok",
-  "retrieved": "2026-12-10T07:12:00.282151+00:00",
-  "retrievedDisplay": "10 December 2026, 07:12",
-  "lastAttempt": "2026-12-10T07:12:00.282151+00:00",
+  "retrieved": "2026-12-11T08:42:52.600639+00:00",
+  "retrievedDisplay": "11 December 2026, 08:42",
+  "lastAttempt": "2026-12-11T08:42:52.600639+00:00",
   "month": "2026-10",
   "monthDisplay": "October 2026",
   "total": 1288,
@@ -378,11 +378,6 @@
       ],
       "events": [
         {
-          "title": "Police Surgery - Sedgley Library",
-          "start": "2026-12-10T10:00:00",
-          "address": "Sedgley Library, Ladies Walk Centre, Priory Lane, Sedgley, Dudley"
-        },
-        {
           "title": "Police Surgery - Humbugs Cafe, Sedgley",
           "start": "2026-12-14T15:00:00",
           "address": "Unit 5-6, High St, Sedgley, Dudley DY3 1RW (Penny Farthing Arcade, Sedgley)"
@@ -406,6 +401,11 @@
           "title": "Police Surgery - Coseley Library",
           "start": "2027-02-01T10:30:00",
           "address": "Coseley Library 63 Castle St, Coseley, Bilston"
+        },
+        {
+          "title": "Police Surgery - Upper Gornal & Woodsetton",
+          "start": "2027-02-01T10:30:00",
+          "address": "Upper Gornal Methodist Church, Spills Meadow, Upper Gornal, DY3 1YB"
         }
       ],
       "crimesLatest": 322
@@ -478,21 +478,6 @@
       ],
       "events": [
         {
-          "title": "Community Meeting",
-          "start": "2026-12-10T10:00:00",
-          "address": "St Mary's Church, Kingswinford, DY6 8AY"
-        },
-        {
-          "title": "Tesco",
-          "start": "2026-12-10T10:00:00",
-          "address": "Glynne Avenue"
-        },
-        {
-          "title": "One Stop Shop",
-          "start": "2026-12-10T11:15:00",
-          "address": "240 High Street, Dudley, DY5 4JD"
-        },
-        {
           "title": "Warm welcome coffee afternoon",
           "start": "2026-12-11T12:00:00",
           "address": "Kingswinford Christian centre, Summer Street, Kingswinford"
@@ -506,6 +491,21 @@
           "title": "Retail Engagement Kingswinford",
           "start": "2026-12-14T18:30:00",
           "address": "Boots Store Kingswinford is where the engagement will start and the team will then proceed to other shops in the town"
+        },
+        {
+          "title": "Multi Partnerships Engagement Meeting",
+          "start": "2026-12-18T10:00:00",
+          "address": "3 Saint James Road Pensnett."
+        },
+        {
+          "title": "Educational Engagement",
+          "start": "2027-01-06T10:30:00",
+          "address": "St Marks C of E Primary School, HIgh Street Pensnett."
+        },
+        {
+          "title": "Coffee Morning Police Surgery",
+          "start": "2027-01-25T10:30:00",
+          "address": "Grace Community Church, Tiled House Lane"
         }
       ],
       "crimesLatest": 192

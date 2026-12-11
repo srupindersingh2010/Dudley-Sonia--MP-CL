@@ -4,19 +4,10 @@
   "source": "Dudley Council committee calendar",
   "sourceUrl": "https://www.dudley.gov.uk/council-community/council-meetings-and-decisions/",
   "status": "ok",
-  "retrieved": "2026-12-10T07:12:00.282151+00:00",
-  "retrievedDisplay": "10 December 2026, 07:12",
-  "lastAttempt": "2026-12-10T07:12:00.282151+00:00",
+  "retrieved": "2026-12-11T08:42:52.600639+00:00",
+  "retrievedDisplay": "11 December 2026, 08:42",
+  "lastAttempt": "2026-12-11T08:42:52.600639+00:00",
   "items": [
-    {
-      "date": "2026-12-10",
-      "dateDisplay": "Thu 10 Dec",
-      "time": "6.00pm",
-      "title": "Taxis Committee",
-      "location": "Committee Room 2",
-      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
-      "key": "7225"
-    },
     {
       "date": "2026-12-15",
       "dateDisplay": "Tue 15 Dec",

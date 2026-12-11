@@ -4,10 +4,17 @@
   "source": "Hansard API",
   "sourceUrl": "https://hansard.parliament.uk/search/MemberContributions?memberId=5274",
   "status": "ok",
-  "retrieved": "2026-12-10T07:12:00.282151+00:00",
-  "retrievedDisplay": "10 December 2026, 07:12",
-  "lastAttempt": "2026-12-10T07:12:00.282151+00:00",
+  "retrieved": "2026-12-11T08:42:52.600639+00:00",
+  "retrievedDisplay": "11 December 2026, 08:42",
+  "lastAttempt": "2026-12-11T08:42:52.600639+00:00",
   "items": [
+    {
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "debate": "Topical Questions",
+      "excerpt": "I thank Mayor Richard Parker for his work in bringing West Midlands Bus Ltd back under public control, safeguarding 4,800 jobs and stopping 750 buses from disappearing. I also welcome the opening of Dudley Interchange this weekend. In the light of that, will my right hon. Friend …",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-10/debates/52BD18F4-B033-467B-8543-C5B14A6E7DD5/Debate#contribution-A864A510-1CDC-42A7-9E0D-DFF1D9A8617C"
+    },
     {
       "date": "2026-12-08",
       "dateDisplay": "8 Dec 2026",
@@ -140,15 +147,8 @@
       "debate": "Topical Questions",
       "excerpt": "In Dudley, the number of home-educated children is rising due to the lack of alternative provision for SEND children who are not managing in mainstream schools, and parents are crying out for support. Will the Secretary of State back Dudley Academies Trust’s proposal for alternat…",
       "url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/DB9BEED7-5B6C-4371-B333-41CEDAF0EBEA/Debate#contribution-29618F5D-DA07-44E1-B2EF-AC06C51627A1"
-    },
-    {
-      "date": "2026-11-12",
-      "dateDisplay": "12 Nov 2026",
-      "debate": " Gaza: Humanitarian Situation",
-      "excerpt": "I welcome the Minister’s statement and condemn the shadow Foreign Secretary’s comments. The situation in Gaza is dire. Flooding has damaged or destroyed thousands of shelters. Heavy rain has disrupted education for around 55,000 children across at least 55 learning spaces, while …",
-      "url": "https://hansard.parliament.uk/Commons/2026-11-12/debates/920376F3-251F-409D-BD8D-BA5A5B8A3D19/Debate#contribution-A55A53DA-8FE0-4AB3-A2D5-FD93F776588E"
     }
   ],
-  "total": 223,
+  "total": 224,
   "allUrl": "https://hansard.parliament.uk/search/MemberContributions?memberId=5274"
 }
