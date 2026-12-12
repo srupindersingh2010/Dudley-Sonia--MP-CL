@@ -4,9 +4,9 @@
   "source": "UK Parliament What's On",
   "sourceUrl": "https://whatson.parliament.uk/commons/",
   "status": "ok",
-  "retrieved": "2026-12-11T08:42:52.600639+00:00",
-  "retrievedDisplay": "11 December 2026, 08:42",
-  "lastAttempt": "2026-12-11T08:42:52.600639+00:00",
+  "retrieved": "2026-12-12T08:58:37.154162+00:00",
+  "retrievedDisplay": "12 December 2026, 08:58",
+  "lastAttempt": "2026-12-12T08:58:37.154162+00:00",
   "days": [
     {
       "date": "2026-12-14",
@@ -27,6 +27,15 @@
           "category": "Legislation",
           "type": "Main Chamber",
           "title": "Highways (Financing) Bill: Remaining stages",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2026-12-14",
+          "time": "",
+          "category": "Motion on behalf of the Committee of Selection",
+          "type": "Main Chamber",
+          "title": "International Development Committee; Joint Committee on the National Security Strategy",
           "location": "",
           "involvesMp": false
         },
@@ -557,7 +566,7 @@
           "time": "",
           "category": "Adjournment",
           "type": "Main Chamber",
-          "title": "Academisation of schools in the North West",
+          "title": "Self-inflicted and other non-natural deaths at HMP Woodhill",
           "location": "",
           "involvesMp": false
         },
@@ -591,6 +600,6 @@
       ]
     }
   ],
-  "count": 62,
+  "count": 63,
   "note": ""
 }
