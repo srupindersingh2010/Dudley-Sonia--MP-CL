@@ -4,10 +4,19 @@
   "source": "RSS feeds (see list)",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-12T08:58:37.154162+00:00",
-  "retrievedDisplay": "12 December 2026, 08:58",
-  "lastAttempt": "2026-12-12T08:58:37.154162+00:00",
+  "retrieved": "2026-12-13T07:07:19.008815+00:00",
+  "retrievedDisplay": "13 December 2026, 07:07",
+  "lastAttempt": "2026-12-13T07:07:19.008815+00:00",
   "items": [
+    {
+      "title": "Fact check: ‘Young foreign workers’ figure and AI protest video",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkdJcm14ZGxVQ3VDZUJpbEVqWko0MzFCR2tVeU1zaURWYmFhLWJ5a0c2VURGSGs3VUtxTlVMLUNIc3pWQ2lFVEhPeEZPc180czZBQ2dzOEFrdmJyVVJ6UEUzRmJIZldDVGxtTFdtOEpMSXlodWVveDJmcUVoX1NIMm5qS0tBZFQzbEpjZUtpNVRhdXgtOXM1NTRmWVF3QUpTZjhXR01BaFMyMmFhVnc?oc=5",
+      "summary": "Fact check: ‘Young foreign workers’ figure and AI protest video dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-11T16:42:01+00:00",
+      "publishedDisplay": "11 Dec 2026",
+      "feed": "Google News – Dudley MP"
+    },
     {
       "title": "Dudley MP calls for military reservists to have legal right to time off work",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ0Q2TGVMUFZqY1Z4LVhVaXhOUTJwLWhsdTBDX08zaG51cDcyTm92eHVWcW42dWJjNC1UaDBTNlAxa0F3TU1ycy12cHNNTUZQZ3BiZG1CZzY0MjVvYVcxaHlqanBTc2FJQlBmYk00cUlFREFkZFlpRG51SUllX2pzVUZiSms4WmF2S2tHdlE5YWdaMVVEVnFV?oc=5",
@@ -36,6 +45,15 @@
       "feed": "Google News – Sonia Kumar"
     },
     {
+      "title": "What is going on with Dudley Council's housing support services and the preposed changes?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ1BRRGxpaWVmSEJXSkVFdUQ1RHN5ZVZuQmx1ZElocHVVNVBCZXVpajFGSDBPUU8wRVFELUlXNVNXenJBcDdnWTVjNzd2TlNNb3l6bE1HVlRqaWEyMTEtYUFkTk9wVWcweEpGdHNUWVZpSzh6MXVzM2ozaVBmcWhsbEgzclhRd21KX2x4MXVnc2h4ZFlLaGVfUzFFWWlfYVZtTWNiSXNPQnRSQXRtdThVdnI0clpSeGVyY0Vjbw?oc=5",
+      "summary": "What is going on with Dudley Council's housing support services and the preposed changes? Rayo",
+      "publisher": "Rayo",
+      "published": "2026-12-08T05:21:41+00:00",
+      "publishedDisplay": "8 Dec 2026",
+      "feed": "Google News – Dudley MP"
+    },
+    {
       "title": "Rivals demand answers over scandal as Dudley council leader quits",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbm82WFZPaXZWTm9zRVM5cjY4YnF0ekVNXzd5ZldNZ0Vmb3NULXh5YW5fWnF1cUFRWmhxVE9SNlJ5cTIxY1NQZEltSEs3V1paSmlOck95S3FzTmtyVUtXYTlnQU1yRUNTODFjVTItX2Z2ZEZjNFZGdzJVY2VqeVdOXw?oc=5",
       "summary": "Rivals demand answers over scandal as Dudley council leader quits Yahoo News UK",
@@ -52,6 +70,15 @@
       "published": "2026-12-01T08:00:00+00:00",
       "publishedDisplay": "1 Dec 2026",
       "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Walsall boss Lee Grant makes prediction for League Two table",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelRNMTl5dk9ieEJEZWh2SkZXcmdlcmVZUGQzOTF2Y1hEZ1F2MHAxOEZfU0NXLURzR0dZOWZmRV85M1NpRVpNdGFaRTRpRjkzeWN2QlNseFBMREdjRHA0SU1fcVJHcjlkb19Ic1lvbEJ4WXNwZTlBOWM0MFFPbE9xbzl1MFZFajlPOHAyQ2oya0V2ejZPcF9Vb0twdk5veWloSWlzNGNHekN2RWFZYjhPRlp0YW9hLUF4aVVfSDNsQmQwdTA?oc=5",
+      "summary": "Walsall boss Lee Grant makes prediction for League Two table Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-11-28T08:00:00+00:00",
+      "publishedDisplay": "28 Nov 2026",
+      "feed": "Google News – Dudley MP"
     },
     {
       "title": "Dudley beer festival breaks 1,000 barrier on day two as it celebrates 40th anniversary",
@@ -114,33 +141,6 @@
       "publisher": "Express and Star",
       "published": "2026-11-13T08:00:00+00:00",
       "publishedDisplay": "13 Nov 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "Dudley MP calls for common sense over court threat for nurse's parking charge",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmZHcUJsSVdZWDZkc0FPUTlEZzFveDdsclVvUG8zV2RmQm1DYTI4Z2Y3YVVoa1RTZXBGSEswWm1uUWhUUGVKX2RfTGdmV3pYTDhXSDYybkEyMERWeVNhaEg1dlBHTldyellqcE51SV9kWmJXSjhxTlZkS2xjejBQcndYVFNRQ09uV0VCN9IBkgFBVV95cUxNXzJJU2lXZmMzLUc3TFpmdGFrMDA4SzRhRkFIclJTbVNJeTV2NkprOTc0U09taVpQdlVOZ3EzU0RKaHV6RE0wSjdYQzY0eWt4RWRmcUg3Rm1ya3FvbFpNVG1mY1pMV1lxdzJ3UkFpdXNTc09XdW1sV3ZpUk5YWEVYcDlqNXRqVk95QWVRSmJOaXU3Zw?oc=5",
-      "summary": "Dudley MP calls for common sense over court threat for nurse's parking charge Birmingham Live",
-      "publisher": "Birmingham Live",
-      "published": "2026-11-12T08:00:00+00:00",
-      "publishedDisplay": "12 Nov 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "Dudley nurse threatened with court over parking charge wants apology",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMk5jTDVLWVJ5WGg5MzlxS1ZDT3VuT3JhbXlRUWZTTE1wRFNDbUhVU0M4SjRHVmFLdk9DbWlqdWh0VWMwaS1pOGlRbnFSNldzREhwNmlnYWFNYXN3RnYyOFdGZHlqTm5lMm50RXlEeGlYNXQtN1NDNmRhQ2FjNGwxWTA3WHhMbGRhektOU3ZLQmVxTXhwcEtqWTg4NFpoMlBGQm5CWQ?oc=5",
-      "summary": "Dudley nurse threatened with court over parking charge wants apology dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-11-12T08:00:00+00:00",
-      "publishedDisplay": "12 Nov 2026",
-      "feed": "Google News – Dudley MP"
-    },
-    {
-      "title": "Poundland uncertainty puts 15 jobs at risk in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORm5qY0ZseklhTFFRT0U4S2ExaHF4MmdCZnBkbkdScWozNDVLYUVuMl9LaERiZ2RZRGFCUXZEakRRam96WFNXOHBySWpLeXJsYkk2V3pBby0ta20weDd0dXljbVFZLWNISk9HSVBoY1M1ZzZ6dVdONmhjb2oxbm9HYm5OOTRWbGhLRG84NHZseDZnMXlCVlZTMFp1Zw?oc=5",
-      "summary": "Poundland uncertainty puts 15 jobs at risk in Dudley dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-11-06T08:00:00+00:00",
-      "publishedDisplay": "6 Nov 2026",
       "feed": "Google News – Sonia Kumar"
     }
   ],
