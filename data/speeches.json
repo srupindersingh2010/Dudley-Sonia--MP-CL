@@ -4,10 +4,17 @@
   "source": "Hansard API",
   "sourceUrl": "https://hansard.parliament.uk/search/MemberContributions?memberId=5274",
   "status": "ok",
-  "retrieved": "2026-12-14T07:14:52.694276+00:00",
-  "retrievedDisplay": "14 December 2026, 07:14",
-  "lastAttempt": "2026-12-14T07:14:52.694276+00:00",
+  "retrieved": "2026-12-15T07:16:42.616349+00:00",
+  "retrievedDisplay": "15 December 2026, 07:16",
+  "lastAttempt": "2026-12-15T07:16:42.616349+00:00",
   "items": [
+    {
+      "date": "2026-12-14",
+      "dateDisplay": "14 Dec 2026",
+      "debate": "Critical Energy Infrastructure Security",
+      "excerpt": "This morning I met the Defence Minister and small and medium-sized enterprises in Dudley to discuss strengthening defence supply chains in the Black Country. In the age of warfare, protecting our critical infrastructure matters the most, but small firms in defence and energy lack…",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-14/debates/07EE920B-6A71-4946-930E-46285D30FB61/Debate#contribution-4A0FF96D-7B6F-4A3D-943A-6AFB6AE311FB"
+    },
     {
       "date": "2026-12-10",
       "dateDisplay": "10 Dec 2026",
@@ -140,15 +147,8 @@
       "debate": "AI: Emerging Risks",
       "excerpt": "I refer the House to my entry in the Register of Members’ Financial Interests. I thank the hon. Member for Ceredigion Preseli (Ben Lake) for securing the debate. Our ambition in the UK must be clear: lead in AI innovation, lead in AI safety, and ensure that superintelligence serv…",
       "url": "https://hansard.parliament.uk/Commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/Debate#contribution-3BA0588E-D72B-424F-887B-2421155CA77A"
-    },
-    {
-      "date": "2026-11-16",
-      "dateDisplay": "16 Nov 2026",
-      "debate": "Topical Questions",
-      "excerpt": "In Dudley, the number of home-educated children is rising due to the lack of alternative provision for SEND children who are not managing in mainstream schools, and parents are crying out for support. Will the Secretary of State back Dudley Academies Trust’s proposal for alternat…",
-      "url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/DB9BEED7-5B6C-4371-B333-41CEDAF0EBEA/Debate#contribution-29618F5D-DA07-44E1-B2EF-AC06C51627A1"
     }
   ],
-  "total": 224,
+  "total": 225,
   "allUrl": "https://hansard.parliament.uk/search/MemberContributions?memberId=5274"
 }

@@ -4,10 +4,43 @@
   "source": "Commons Votes API",
   "sourceUrl": "https://members.parliament.uk/member/5274/voting",
   "status": "ok",
-  "retrieved": "2026-12-14T07:14:52.694276+00:00",
-  "retrievedDisplay": "14 December 2026, 07:14",
-  "lastAttempt": "2026-12-14T07:14:52.694276+00:00",
+  "retrieved": "2026-12-15T07:16:42.616349+00:00",
+  "retrievedDisplay": "15 December 2026, 07:16",
+  "lastAttempt": "2026-12-15T07:16:42.616349+00:00",
   "items": [
+    {
+      "id": 2530,
+      "number": 167,
+      "date": "2026-12-14",
+      "dateDisplay": "14 Dec 2026",
+      "title": "Highways (Financing) Bill Report: Amendment 6",
+      "ayes": 155,
+      "noes": 302,
+      "vote": "No",
+      "url": "https://votes.parliament.uk/votes/commons/division/2530"
+    },
+    {
+      "id": 2529,
+      "number": 166,
+      "date": "2026-12-14",
+      "dateDisplay": "14 Dec 2026",
+      "title": "Highways (Financing) Bill: Amendment 72",
+      "ayes": 102,
+      "noes": 300,
+      "vote": "No",
+      "url": "https://votes.parliament.uk/votes/commons/division/2529"
+    },
+    {
+      "id": 2528,
+      "number": 165,
+      "date": "2026-12-14",
+      "dateDisplay": "14 Dec 2026",
+      "title": "Highways (Financing) Bill Report: New Clause 7",
+      "ayes": 100,
+      "noes": 353,
+      "vote": "No",
+      "url": "https://votes.parliament.uk/votes/commons/division/2528"
+    },
     {
       "id": 2526,
       "number": 164,
@@ -249,43 +282,10 @@
       "noes": 278,
       "vote": "No",
       "url": "https://votes.parliament.uk/votes/commons/division/2497"
-    },
-    {
-      "id": 2496,
-      "number": 136,
-      "date": "2026-11-24",
-      "dateDisplay": "24 Nov 2026",
-      "title": "Cyber Security and Resilience (Network and Information Systems) Bill: Motion to disagree with Lords Amendment 108",
-      "ayes": 260,
-      "noes": 98,
-      "vote": "Aye",
-      "url": "https://votes.parliament.uk/votes/commons/division/2496"
-    },
-    {
-      "id": 2495,
-      "number": 135,
-      "date": "2026-11-24",
-      "dateDisplay": "24 Nov 2026",
-      "title": "Armed Forces Bill: Motion to disagree with Lords Amendments 11 and 25 and to propose amendments to the words so restored to the Bill",
-      "ayes": 296,
-      "noes": 171,
-      "vote": "Aye",
-      "url": "https://votes.parliament.uk/votes/commons/division/2495"
-    },
-    {
-      "id": 2494,
-      "number": 134,
-      "date": "2026-11-24",
-      "dateDisplay": "24 Nov 2026",
-      "title": "Armed Forces Bill: Motion to disagree with Lords Amendment 2",
-      "ayes": 299,
-      "noes": 87,
-      "vote": "Aye",
-      "url": "https://votes.parliament.uk/votes/commons/division/2494"
     }
   ],
-  "votedCount": 567,
-  "totalDivisions": 679,
+  "votedCount": 570,
+  "totalDivisions": 682,
   "attendanceRate": 84,
   "since": "2024-07-04",
   "note": "Attendance = divisions in which the MP voted (or acted as teller) as a share of all Commons divisions since election. MPs may be absent for many reasons, including ministerial, committee or constituency duties, illness or pairing."
