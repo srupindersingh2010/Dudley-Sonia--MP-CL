@@ -4,10 +4,17 @@
   "source": "Hansard API",
   "sourceUrl": "https://hansard.parliament.uk/search/MemberContributions?memberId=5274",
   "status": "ok",
-  "retrieved": "2026-12-15T07:16:42.616349+00:00",
-  "retrievedDisplay": "15 December 2026, 07:16",
-  "lastAttempt": "2026-12-15T07:16:42.616349+00:00",
+  "retrieved": "2026-12-16T08:11:20.196249+00:00",
+  "retrievedDisplay": "16 December 2026, 08:11",
+  "lastAttempt": "2026-12-16T08:11:20.196249+00:00",
   "items": [
+    {
+      "date": "2026-12-15",
+      "dateDisplay": "15 Dec 2026",
+      "debate": " Artificial Intelligence",
+      "excerpt": "As AI-enabled cyber-attacks become more sophisticated and more frequent, the threat to our economy, critical infrastructure and national security grows ever greater. Hostile states and criminal actors are already exploiting these technologies to test our resilience and undermine …",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/Debate#contribution-450359CA-4C7D-473C-ADAD-41FB117F1C52"
+    },
     {
       "date": "2026-12-14",
       "dateDisplay": "14 Dec 2026",
@@ -140,15 +147,8 @@
       "debate": "AI: Emerging Risks",
       "excerpt": "I do not think it is just about working with one particular country, the EU or the US; it has to be international collaboration, which is what the Financial Action Task Force looks at. I agree that middle powers that have good relationships and believe in international law should…",
       "url": "https://hansard.parliament.uk/Commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/Debate#contribution-EFEA0F0D-5B0D-4826-8BCD-3F2F630C8911"
-    },
-    {
-      "date": "2026-11-19",
-      "dateDisplay": "19 Nov 2026",
-      "debate": "AI: Emerging Risks",
-      "excerpt": "I refer the House to my entry in the Register of Members’ Financial Interests. I thank the hon. Member for Ceredigion Preseli (Ben Lake) for securing the debate. Our ambition in the UK must be clear: lead in AI innovation, lead in AI safety, and ensure that superintelligence serv…",
-      "url": "https://hansard.parliament.uk/Commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/Debate#contribution-3BA0588E-D72B-424F-887B-2421155CA77A"
     }
   ],
-  "total": 225,
+  "total": 226,
   "allUrl": "https://hansard.parliament.uk/search/MemberContributions?memberId=5274"
 }

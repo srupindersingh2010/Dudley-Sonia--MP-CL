@@ -1,75 +1,75 @@
 {
-  "updated": "2026-12-15T07:16:42.616349+00:00",
-  "updatedDisplay": "15 December 2026, 07:16",
+  "updated": "2026-12-16T08:11:20.196249+00:00",
+  "updatedDisplay": "16 December 2026, 08:11",
   "sections": [
     {
       "key": "profile",
       "label": "MP profile & roles",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "whatson",
       "label": "In Parliament this week",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "votes",
       "label": "Votes",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "speeches",
       "label": "Speeches",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "questions",
       "label": "Written questions",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "edms",
       "label": "Early Day Motions",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "bills",
       "label": "Bills",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "interests",
       "label": "Register of Members' Financial Interests",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "petitions",
       "label": "Petitions",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "council",
       "label": "Dudley Council meetings",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
@@ -83,42 +83,42 @@
       "key": "police",
       "label": "Policing & safety",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "police_news",
       "label": "Police news",
-      "status": "ok",
+      "status": "stale",
       "retrievedDisplay": "15 December 2026, 07:16",
-      "error": null
+      "error": "RuntimeError: https://news.google.com/rss/search?q=%22West%20Midlands%20Police%22%20%28Dudley% failed: HTTP 429"
     },
     {
       "key": "stats",
       "label": "Constituency profile",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "news",
       "label": "Local news",
       "status": "ok",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "diary",
       "label": "Meetings & events diary",
       "status": "not-configured",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     },
     {
       "key": "gallery",
       "label": "Photo gallery",
       "status": "not-configured",
-      "retrievedDisplay": "15 December 2026, 07:16",
+      "retrievedDisplay": "16 December 2026, 08:11",
       "error": null
     }
   ]

@@ -3,10 +3,10 @@
   "label": "Police news",
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
-  "status": "ok",
+  "status": "stale",
   "retrieved": "2026-12-15T07:16:42.616349+00:00",
   "retrievedDisplay": "15 December 2026, 07:16",
-  "lastAttempt": "2026-12-15T07:16:42.616349+00:00",
+  "lastAttempt": "2026-12-16T08:11:20.196249+00:00",
   "items": [
     {
       "title": "Person found dead on canal towpath as police cordon area",
@@ -88,5 +88,6 @@
       "published": "2026-12-13T15:46:39+00:00",
       "publishedDisplay": "13 Dec 2026"
     }
-  ]
+  ],
+  "lastError": "RuntimeError: https://news.google.com/rss/search?q=%22West%20Midlands%20Police%22%20%28Dudley% failed: HTTP 429"
 }

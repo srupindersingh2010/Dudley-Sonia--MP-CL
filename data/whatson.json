@@ -4,232 +4,10 @@
   "source": "UK Parliament What's On",
   "sourceUrl": "https://whatson.parliament.uk/commons/",
   "status": "ok",
-  "retrieved": "2026-12-15T07:16:42.616349+00:00",
-  "retrievedDisplay": "15 December 2026, 07:16",
-  "lastAttempt": "2026-12-15T07:16:42.616349+00:00",
+  "retrieved": "2026-12-16T08:11:20.196249+00:00",
+  "retrievedDisplay": "16 December 2026, 08:11",
+  "lastAttempt": "2026-12-16T08:11:20.196249+00:00",
   "days": [
-    {
-      "date": "2026-12-15",
-      "display": "Tuesday 15 December",
-      "events": [
-        {
-          "date": "2026-12-15",
-          "time": "",
-          "category": "Ten Minute Rule Motion",
-          "type": "Main Chamber",
-          "title": "Northern Ireland Ministers Accountability (Public Standards and Sanctions)",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "",
-          "category": "Legislation",
-          "type": "Main Chamber",
-          "title": "Commonhold and Leasehold Reform Bill: Second reading",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "",
-          "category": "Adjournment",
-          "type": "Main Chamber",
-          "title": "Government support for humanitarian conditions in Ukraine and the protection of disabled Ukrainians",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "09:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Grimond Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "09:30",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 16, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "09:30",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Macmillan Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "09:30",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Thatcher Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "09:30",
-          "category": "Westminster Hall debate",
-          "type": "Westminster Hall",
-          "title": "Freedom of religion or belief for children and young people",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "10:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 15, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "10:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Boothroyd Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "10:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Wilson Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "11:00",
-          "category": "Westminster Hall debate",
-          "type": "Westminster Hall",
-          "title": "Road safety on the A483",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "11:30",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 8, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "11:30",
-          "category": "Oral questions",
-          "type": "Main Chamber",
-          "title": "Justice (including Topical Questions)",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "12:00",
-          "category": "Private Meeting",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 5, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "14:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Grimond Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "14:00",
-          "category": "Private Meeting",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Thatcher Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "14:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Wilson Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "14:30",
-          "category": "Westminster Hall debate",
-          "type": "Westminster Hall",
-          "title": "Government support for off grid households",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "15:00",
-          "category": "Private Meeting",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 15, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "16:00",
-          "category": "Private Meeting",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "The Macmillan Room, Portcullis House",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "16:00",
-          "category": "Oral evidence",
-          "type": "Select & Joint Committees",
-          "title": "Select & Joint Committees",
-          "location": "Room 16, Palace of Westminster",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "16:00",
-          "category": "Westminster Hall debate",
-          "type": "Westminster Hall",
-          "title": "Future of St Mary’s Hospital, London",
-          "location": "",
-          "involvesMp": false
-        },
-        {
-          "date": "2026-12-15",
-          "time": "16:30",
-          "category": "Westminster Hall debate",
-          "type": "Westminster Hall",
-          "title": "UN Genocide Prevention Day and UK obligations under the Genocide Convention",
-          "location": "",
-          "involvesMp": false
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "display": "Wednesday 16 December",
@@ -257,7 +35,7 @@
           "time": "",
           "category": "Opposition Day Debate",
           "type": "Main Chamber",
-          "title": "Opposition Day (Seventh Allotted Day. Second Part). Debate on a Motion in the name of the Official Opposition. Subject to be announced",
+          "title": "Defence spending",
           "location": "",
           "involvesMp": false
         },
@@ -401,7 +179,7 @@
           "time": "14:30",
           "category": "Westminster Hall debate",
           "type": "Westminster Hall",
-          "title": "Government support for democracy in Georgia",
+          "title": "No debate",
           "location": "",
           "involvesMp": false
         },
@@ -486,6 +264,6 @@
       ]
     }
   ],
-  "count": 51,
+  "count": 27,
   "note": ""
 }
