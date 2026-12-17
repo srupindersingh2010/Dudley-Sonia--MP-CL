@@ -3,91 +3,90 @@
   "label": "Police news",
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
-  "status": "stale",
-  "retrieved": "2026-12-15T07:16:42.616349+00:00",
-  "retrievedDisplay": "15 December 2026, 07:16",
-  "lastAttempt": "2026-12-16T08:11:20.196249+00:00",
+  "status": "ok",
+  "retrieved": "2026-12-17T12:40:40.578278+00:00",
+  "retrievedDisplay": "17 December 2026, 12:40",
+  "lastAttempt": "2026-12-17T12:40:40.578278+00:00",
   "items": [
     {
-      "title": "Person found dead on canal towpath as police cordon area",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUjkxQ1BzNkpQTkJoYzhpcnhHRUl6OG5QUzJGZ0NtVldVbi1qdHVJb0otRVJTdThPSE1LRGJFMFR6a1UwR215dkZLMUJtM1V6VmpCNm5mNGpqY25xWjVxNjlFRVhucHFOMFpmWHpSajFPcWEtME9tM0FOOVZBTG5mZHF2bk5saG5aZ2JleUhXaUhReWc?oc=5",
-      "summary": "Person found dead on canal towpath as police cordon area dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-14T17:24:41+00:00",
-      "publishedDisplay": "14 Dec 2026"
+      "title": "Three men jailed for more than 35 years in total after Dudley shooting",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGhtUTNKMzNZZ2dSV2gxWjhJcjNUeFBLYm5KM3BUeUdCOW5mTVNxOGctQjVYNWI1TlFMZHluclZtTXlOeXZNbTV5S253S1c2LVVkZVlpRE9hc2dhLThGMGNyaE4zUGJxa2dGUW9pM2JBaDlfeERsMDFyTy1PemFRV0MxR3dsUTFITUY3MTJXMU5KZ3BiclpEbXJTLWE0cngyX1l3Ug?oc=5",
+      "summary": "Three men jailed for more than 35 years in total after Dudley shooting Rayo",
+      "publisher": "Rayo",
+      "published": "2026-12-17T10:27:59+00:00",
+      "publishedDisplay": "17 Dec 2026"
     },
     {
-      "title": "Woman's purse stolen during Dudley town centre shopping trip",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NWFdVQVdXbjN4aERfcnA3OXRCTDRmV20tS01SQkZsZnRuNzVJeGc2eWZ0eExaOWp2eEJSMGJySTZXM09hcG9ncjVxUnZEY3d0eWJZZG1PNGdzRVFKcHdHUExiRmJZcm5TVzQxakhMQ0FpS1hnZ28zZktJUW9Mbk0?oc=5",
-      "summary": "Woman's purse stolen during Dudley town centre shopping trip Yahoo News UK",
-      "publisher": "Yahoo News UK",
-      "published": "2026-12-14T16:08:17+00:00",
-      "publishedDisplay": "14 Dec 2026"
-    },
-    {
-      "title": "Woman's purse stolen during Dudley town centre shopping trip",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbkJpclJQQjV1UVN3OTJ5MlZ3ZDA0NDVoS08xYjVBbENBcUtSNWhZM2tKa3VScTR4QnlnQV8wUHFVQi1fSWFxOExrVDlGSTJoY2NBNzM2N05DSWFUTUxabVdzV3laZnJ1UTJPZXVZTkhCYlJPUjBZZHBUT0Iyay1mQk1ELUdYOXBVNmpZZmY2LXY2Z0YxT0pWNUlB0gGfAUFVX3lxTE5kbG54VzhJUi12aFFEMWU5T3Jha0J3c0VYYWhPOWk3c2hhbTdaUk9acTA0MUotVEkzRldIYTlmMkJMY1lhN3REZ1Y5M05QYnRDdnJLV0dVTVNuMnV3dXZoNkRsVkhROFVVYmdYakxOS3BVNUhZalM0QUQ4czE4UGVGM3ZyVGRPMnZMZUJfMHllVjJ6QU5Td1gycGZQYS1LUQ?oc=5",
-      "summary": "Woman's purse stolen during Dudley town centre shopping trip Birmingham Live",
-      "publisher": "Birmingham Live",
-      "published": "2026-12-14T16:08:00+00:00",
-      "publishedDisplay": "14 Dec 2026"
-    },
-    {
-      "title": "Police appeal launched after purse stolen from handbag in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbFVib2dkM3lqZ1ZVXzRuMm1GS3BGczJOcGlOTG16aWlRZVVrTlNPcUJKUnNiMWtnNHIwNlVEMC1kSnJVN0w2V0R2dGlUN1BVWDFqYTUwenM4VXdHX0RnWDUtaE9wXzRMQWRHWTNsbzE0NmVLN3YzZklvOFQtRDZ1WjQ5TQ?oc=5",
-      "summary": "Police appeal launched after purse stolen from handbag in Dudley Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-14T15:35:00+00:00",
-      "publishedDisplay": "14 Dec 2026"
-    },
-    {
-      "title": "Appeal after purse stolen from handbag in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbEJpU2FGRGY5N1U0MjNOUVprZmxSdjAyemQ3SzZTOVFGSWRlcVF3LXZTTGVMVjY2VDRVZWV5a3ZNbFl1T0FJWWMwV24yRUh0S3BpaFh4MnhHY0ZZMHF3Q3BtNGxpODFOa1VIZ0tXMVRfWlN0aG9xZm9ZX3plWm55UmNPd2pHRUw0QURuZV9OMXhtMTNoY1ExZjZhbkpYQ2RrTXpnTXlxNm1PajBsaWRvUDN0WHNPMkJOVXJFTUxCSE5JTi1BVkE?oc=5",
-      "summary": "Appeal after purse stolen from handbag in Dudley West Midlands Police",
+      "title": "Three jailed for over 35 years following Dudley shooting",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWkdzMzZlZDhuZXc3QTRnMno2U1FMTFVYUDNUV3hEaWhNZndkcXhiVE9uVWZuVnpxRUkzbWZFYTBfY1NOX1RjUUNxaktFRlRjZmt4djFoMXB4amppRENIQjlUVGcxTFVIblRCeFlHcU9GcndGTkh5RWVYakZsUXhrZ3BvTVR4WjlLcXI1a2JjcGhIS3NBekM1Q0x5VjBxTmNqV2dqdWE5SHVnRDF2dHl0ZFpQcUU5V0ZRS181Ujlnei11M0p0ejVmRWxoU3JCd0t4?oc=5",
+      "summary": "Three jailed for over 35 years following Dudley shooting West Midlands Police",
       "publisher": "West Midlands Police",
-      "published": "2026-12-14T15:18:00+00:00",
-      "publishedDisplay": "14 Dec 2026"
+      "published": "2026-12-17T09:00:00+00:00",
+      "publishedDisplay": "17 Dec 2026"
     },
     {
-      "title": "Police seek two women after theft at shopping centre",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mSFo4Y0tpMFBFZC1kUXg3YTdXZ3AtcGozcTdjVW1vZVVhU2R6WHotZVcwX2wxNmdMdUtrTnlUdGg1WlV0RWVEeEtBQkhTQ3BRWnpKdjliazZDeFhNWjhXQjItRDRIcVloOUlvRGdNMk1aZXloNEZB?oc=5",
-      "summary": "Police seek two women after theft at shopping centre Yahoo News UK",
-      "publisher": "Yahoo News UK",
-      "published": "2026-12-14T15:11:25+00:00",
-      "publishedDisplay": "14 Dec 2026"
-    },
-    {
-      "title": "Woman sought after West Midlands bank card theft",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaXBRenJIR200eFE3OG5yRWd0OEZ3S3pGTXV0VXpLSmdjcVRaWnZWU2ZwUnFiU1kxQjlGcS1OenAwdU1Xc3dLWWR0d2hFZlZrVk1rNFhEQ0I0OHhaMklwVmVsZWxiTXhrbTBBQzFpQXVvY3JuemdxdndjbFJZb3c4ZzhteXI3M2owVXd3TVpEUDZvUdIBlwFBVV95cUxPOWhLbGVvRnU2VWtIaUtzc1BZSzUzTnJJamdBT243R3VleFRXVlh1aUFqaU81a092QkdCUkZJcVNtS0RaTk5iMC1laVN1eWJ5ZTg4cFZFZENsN3Q2ZU1GcHVneHZrN2JOT1FaUzYzaDNuS1RpQnFZeE9iazdVbUJTemhJenl4WFd1Zk1XcU9vd2xPWnBFWnVB?oc=5",
-      "summary": "Woman sought after West Midlands bank card theft Birmingham Live",
+      "title": "West Midlands Ambulance Service - News, appeals, pictures - Birmingham Mail - Page 216",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUEF2QU5tSlppQndVQ1N1ckxpb3hFNUxkVGlBdnlGVlVNV2VOSGFzMkRZZ3VPWGl2SXNuR3FzZUxrMk1ZQmg5bVBCQnp0aFZLcTRmTUZQMkExVng3Mmp4dmRkSnlLNHM0ckhJQVdUNU9rOTNLSGtOOVhZY1Ztc1dsZmg3MlZTY09udXpXMFljZDJkSE94?oc=5",
+      "summary": "West Midlands Ambulance Service - News, appeals, pictures - Birmingham Mail - Page 216 Birmingham Live",
       "publisher": "Birmingham Live",
-      "published": "2026-12-13T18:06:00+00:00",
-      "publishedDisplay": "13 Dec 2026"
+      "published": "2026-12-16T19:12:43+00:00",
+      "publishedDisplay": "16 Dec 2026"
     },
     {
-      "title": "Police visit Stourbridge pubs and Merry Hill in safety campaign",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbXlZX3ZnTVNqY3ZjVW5obnp5alNOMS1lWGlzbnZyalBpaWV4SE9zemxHSXJvcW9mWmF5b3hmT0FGSHl5X3JOOWJUYTRIVzVvdmFJY01ieHFIUlk4b0ppa09qUVVxNHJkY2F6WXB3V1dIZVI5bTZXaVRjYWZqdVdGOWdsOFlNZF9rX3hqVW9ua1lWWnZUWlVlVExZZGxWQTd3OVE?oc=5",
-      "summary": "Police visit Stourbridge pubs and Merry Hill in safety campaign dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-13T17:42:06+00:00",
-      "publishedDisplay": "13 Dec 2026"
-    },
-    {
-      "title": "Police appeal to identify woman after bank card stolen from Dudley shop",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa1VISGdVSF9NMFl5Wk9teXRRSEVmMlYxcXNYalFoN05ReUhOcko2cEgtNTlXaHkxZmZkT2tPZko3N2xNWTNNWjVNd29xamxUQXBDRldTYURyNHZOTkNTRkJoLTlrWUpGTG12OXhiZjA5NllNZUhadDVreGdtNm5PZEpidEF3S1ozX1lIdHV3djF3LXhiTFlpTWRIMkRESW1pZ19KV2h2OWNXNlVpM1lmT3VnWkU0Zw?oc=5",
-      "summary": "Police appeal to identify woman after bank card stolen from Dudley shop Express and Star",
+      "title": "Two men, 24 and 26, arrested after suspected class A drug haul found at Dudley address",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUGMzb1BhM0pCbENYbGFYWk9UeE5jQkhxZ0E4cHdrTkh5cUFDNE0zU3JCRW5VX21Kanp2Rl93QUNUaXdQc2dWSldsYkkwbHpmNTV6b0RTLXBscUxhOHEtcG9LZGRWYU5WNklVai1wN2EwVkgyWjdsalRWYVpYamJlZEoybVJqblhjVnpTb2VBR281MlhPOWc?oc=5",
+      "summary": "Two men, 24 and 26, arrested after suspected class A drug haul found at Dudley address Express and Star",
       "publisher": "Express and Star",
-      "published": "2026-12-13T16:10:00+00:00",
-      "publishedDisplay": "13 Dec 2026"
+      "published": "2026-12-15T19:23:00+00:00",
+      "publishedDisplay": "15 Dec 2026"
     },
     {
-      "title": "Police appeal to identify woman after bank card stolen from Dudley shop",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFVXWEJlZTJNV0g0d3d0VDJsRU8xaWhHWmdNVVg5ajAxY1I4WFRFekJScFZjaFk5WUZ4UHpfOE85VERjY19Ob1RJcVEtamtkNENKNE84M3BHcFJ3VFgxUC1lcjE0NjN1YTFtLUFJcE43THREanB5dGUyWkRqVnVxT1liWUVMdVo5MEtRN2FoOS1CbWJtWFJDYVVFSzdMUVAw?oc=5",
-      "summary": "Police appeal to identify woman after bank card stolen from Dudley shop Halesowen News",
-      "publisher": "Halesowen News",
-      "published": "2026-12-13T15:46:39+00:00",
-      "publishedDisplay": "13 Dec 2026"
+      "title": "Dudley drugs bust sees two arrested as cash, clothes and more discovered at address",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUVZWQkZJSERuNGtiTkhZMWZGbmlzSzZPTkd5UW81dUhlTy1WN2RSUHRlcEh6NkR2QXg3NnI5ekdGR0ZBT29hcjA4ZHRGM29RME9IUXp0Tkw4Q2lRMEx6Mk9fb2FSTU1LUHVhaTROWHROQ0xVRzFtQXZMdFBlcXl1YTBHQlNVN1M4dUhodkFobHnSAZYBQVVfeXFMUGpFdDZkdGVBVDlQUnU2VUh0Y2pSTldMQ1FFN245TDIxRXIyVC1RaHBvdklwZDJ1di1Od19iQnQ5b1Z5NC1ULUR5RFIzRDRPeE51bnlHRFVQU3N1LXNhY3JkU2I1U3Y0bXNsRG5aNHJUUGRzcUpsRVctWk1fLUVoemZYVVBLOHFWOUJ6LTgxTVRYTnVkTWVR?oc=5",
+      "summary": "Dudley drugs bust sees two arrested as cash, clothes and more discovered at address Birmingham Live",
+      "publisher": "Birmingham Live",
+      "published": "2026-12-15T18:56:00+00:00",
+      "publishedDisplay": "15 Dec 2026"
+    },
+    {
+      "title": "Two arrested after 'substantial' suspected cocaine haul in raid",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeEZiUU1SczFZYVRXcjdLTU1ablE3aHF3VHMtUUI4YkVCeU53V1MyakV5Ul9wNTJMWFRTRlVFLUxRU2J0d0t4UWtfX19ta3E4LVQzUnJDUkpROUQ5VF92czZWcHBKY0VuLUVDLWVkcER0TkxZTEM4N01fUVZEWERTeE1uTDgzMmZidzhWdGhGakQ?oc=5",
+      "summary": "Two arrested after 'substantial' suspected cocaine haul in raid dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-15T18:38:12+00:00",
+      "publishedDisplay": "15 Dec 2026"
+    },
+    {
+      "title": "Men arrested and drugs seized in successful Dudley drugs warrant",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb1l5U1RsSzJhdDI3amd6dHpFb0R4T0VKVUlJYXoxb1VtMUZNTlE3bTBLckswaUtDYmZhYWNHcTNiUDBxY083aVAyTHlqVFU1b25yQm1HeGRINnBMb2FybVhydXU3RURwRWZ5OWFVblExQ2loNTlJcndCTnF0ZTJ4a2UzR2ctUHlzYkFMM0h2d1llaGdHdU1NXzlTVjZnOTA2dVQtd0xHVkJnWWwzSEk2Z3JuRlkySVJ3QTNoNm5TRHhCcjZDRVdqVWxKOHM5dFl4RWk4WUtCNlpiTk0?oc=5",
+      "summary": "Men arrested and drugs seized in successful Dudley drugs warrant West Midlands Police",
+      "publisher": "West Midlands Police",
+      "published": "2026-12-15T18:00:00+00:00",
+      "publishedDisplay": "15 Dec 2026"
+    },
+    {
+      "title": "Manhunt after staff at Black Country shop threatened",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZXBGRTRUTG5PSzJMdi1RZDNoanVQczY2X195bzVDdjNKT0JDVVdRTWpDdUk2UDl2dVNXclZZYkp4endOUlRDZUpmZV9Cc08yUXdDTWZXWklyMjFFcDR6Wm5JWXFCU1U3WERKNGh6Y1llZmlwcmlHU19wQ3VaZlA1ZW1wLW1GZkc1MnlicXhVQUVERUJi?oc=5",
+      "summary": "Manhunt after staff at Black Country shop threatened dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-15T17:04:47+00:00",
+      "publishedDisplay": "15 Dec 2026"
+    },
+    {
+      "title": "Dudley and Sandwell shops targeted in £4m illegal tobacco crackdown",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdDFxTXV4eVU1NjZjeGcxZzhSVUxYbG9qWUVYNndvcG1fQWotM1JuZmVBVWh4djNBVXh3eWZlODNZcVo1c3VZSmVDNVNCUlJGTTljUkhYcFJsa3lVTHplUVBhZXZ3bi1hN2FmTG05Z0twTVZBY3dHWVA2NDNqM2F1Uzd5c1luNkowTUZzbW5mYWhfblNoN0tJX2dqT2I4LVFYdnBidWFn?oc=5",
+      "summary": "Dudley and Sandwell shops targeted in £4m illegal tobacco crackdown dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-15T13:50:45+00:00",
+      "publishedDisplay": "15 Dec 2026"
+    },
+    {
+      "title": "Photos show aftermath of Dudley care home fire as investigation begins",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnVncDZrX21oQm9ZOVhVckRQRGdJRHFhOUtmTmtLNGhiVFp1SFVjbFFnQVBtLXdmY2praU1sbEFTeld4UXJOX2FaN0M3MDRIN004M3NrTEVVYV9ZUDhUWjRKRkhJUUU1T29XbW9wdGh0X0s5WE1RZ0RrNWNDMDFmSWJjNGVHY0RuZ1VJZTlEa3kzVC0yYnZ1VmswU3oxVVNzRnVqWC11eG5KU3NXTjZTUDVMTUU?oc=5",
+      "summary": "Photos show aftermath of Dudley care home fire as investigation begins Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-15T11:54:00+00:00",
+      "publishedDisplay": "15 Dec 2026"
     }
-  ],
-  "lastError": "RuntimeError: https://news.google.com/rss/search?q=%22West%20Midlands%20Police%22%20%28Dudley% failed: HTTP 429"
+  ]
 }
