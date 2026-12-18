@@ -4,10 +4,19 @@
   "source": "RSS feeds (see list)",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-17T12:40:40.578278+00:00",
-  "retrievedDisplay": "17 December 2026, 12:40",
-  "lastAttempt": "2026-12-17T12:40:40.578278+00:00",
+  "retrieved": "2026-12-18T12:16:21.743604+00:00",
+  "retrievedDisplay": "18 December 2026, 12:16",
+  "lastAttempt": "2026-12-18T12:16:21.743604+00:00",
   "items": [
+    {
+      "title": "‘It’s marvellous news’: Tears of joy as Poundland saved from collapse with sale deal",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEtxSk1raFBtZVM3Nzk1UkRiTURJZ2RqT1g1Ykp2ZTRGWnlMM2lVamE5VW1pWFYtenNOSGo2ZEY2aVo2bm4tUi1DS0xfUWhqV1RQLWRRNXNyWl9obHpfRFFLZi16dGxTdFpna1hNeGF4SDVLa0tpVGJ5amphaGdyMWJieWFJNkx5Y2xsMEwxWHQxb2lNblo0RHJkd00yb3A1dEdlQjhyVQ?oc=5",
+      "summary": "‘It’s marvellous news’: Tears of joy as Poundland saved from collapse with sale deal Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-17T20:07:00+00:00",
+      "publishedDisplay": "17 Dec 2026",
+      "feed": "Google News – Dudley MP"
+    },
     {
       "title": "Sonia Kumar Column December 16",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iNHF5emFzVXhvNlNsN0NTTTNDdXRiOEFpcnViSDNTM1AwMHFQT2ZLUTJmZlZIaUw1OEVWYXFMdEQwbElzalk2WW0yak55eXdIdjYwaVJvWmVBeHJoaHBUaFhPZHZScHZsU2VJYmZXTGZWeTI2Q0JDN05aaVZsZWs?oc=5",
@@ -112,35 +121,26 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHM1TFJtOF83NHNSblY2ZFJBYU9qUWNUcDFWRXpLV3pRcGpmZl9zdmtaWDIwRWlmcURfNzNNOG9qWTBGenpuT0VGVmFob3RpVExvNzJjNzRxLTZWYTZXOUc1NUUzMnY0SmpmRF9EdVJUMEJQbG80MXU2bHYwREkteXJCT21fVHp0RzZHMjVHaGlFbUZXLS03WnFXNE0xODQ?oc=5",
       "summary": "Dudley MP reacts to announcement of new council leader Express and Star",
       "publisher": "Express and Star",
-      "published": "2026-12-09T06:00:00+00:00",
+      "published": "2026-12-09T08:00:00+00:00",
       "publishedDisplay": "9 Dec 2026",
       "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Rivals demand answers over scandal as Dudley council leader quits",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNHRXdXEyeUlkNGhlZnlFeFhOTXMyWTZhVng0NUVxTU5pSXM3LVpvTDNLY3ZCbHJWY0pjZHYzNmREOVZKMDB0VHY2bTJULXVjQVpPNnd6M1c0dE03REJqNlFXazV5cFdDWUV2SFRyYWxmV004d2lSTDJvYWJIdW9qNmxpQ1A5SEpTY3J4empIU3R0NnlkUThWb2poZlJ5cmxOaFBXMHlFOU1tLVZDcnY4YQ?oc=5",
+      "summary": "Rivals demand answers over scandal as Dudley council leader quits Stourbridge News",
+      "publisher": "Stourbridge News",
+      "published": "2026-12-07T15:58:00+00:00",
+      "publishedDisplay": "7 Dec 2026",
+      "feed": "Google News – Dudley MP"
     },
     {
       "title": "What is going on with Dudley Council's housing support services and the preposed changes?",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ1BRRGxpaWVmSEJXSkVFdUQ1RHN5ZVZuQmx1ZElocHVVNVBCZXVpajFGSDBPUU8wRVFELUlXNVNXenJBcDdnWTVjNzd2TlNNb3l6bE1HVlRqaWEyMTEtYUFkTk9wVWcweEpGdHNUWVZpSzh6MXVzM2ozaVBmcWhsbEgzclhRd21KX2x4MXVnc2h4ZFlLaGVfUzFFWWlfYVZtTWNiSXNPQnRSQXRtdThVdnI0clpSeGVyY0Vjbw?oc=5",
       "summary": "What is going on with Dudley Council's housing support services and the preposed changes? Rayo",
       "publisher": "Rayo",
-      "published": "2026-12-08T05:21:41+00:00",
-      "publishedDisplay": "8 Dec 2026",
-      "feed": "Google News – Dudley MP"
-    },
-    {
-      "title": "Rivals demand answers over scandal as Dudley council leader quits",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0tEWjRNNjJZd0JnRld0VkRDTUNsd2JfNFJmX1FFajJtaWVydU5iV1NoRDg0TV9VQkxMWEo1Y0o5aHNrUlNRLXEteUx3U0FEaUJhT3N3dEYzMkhPbmlXOXV0YUtlb3Azel90ZnpkNFhHODV6RllDX1FTRVNNYXlmNGI2VEtuZGdBUU1kejMyOUE0amlLeEc1akZrdlFRYk1PeERWYkRkWkpYdw?oc=5",
-      "summary": "Rivals demand answers over scandal as Dudley council leader quits dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
       "published": "2026-12-07T08:00:00+00:00",
       "publishedDisplay": "7 Dec 2026",
-      "feed": "Google News – Dudley MP"
-    },
-    {
-      "title": "Birmingham man, 29, charged with rape after city centre attack",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdTlhLUNSNDFiMlR2UmdRQThRNkdhWVI0OVZ2TjFxN3RnbXV5N09Ob25KZGdNR281TkxHLWNRbHlVNHlTMGJEVUJnNTM4MHM5WUhDc2l6WkZJZXFBYUxaUnprVDhLN2xmZGZfUGplaTQ3WlVQdF80VmJPaVpyMWg3bXJ6RUN6eWNGUXFRS1hKS000cm4wcjVrVXZ5TGVVOFJsSDZoWnJjWVdGZTdEaTlMTmtR?oc=5",
-      "summary": "Birmingham man, 29, charged with rape after city centre attack Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-04T12:48:00+00:00",
-      "publishedDisplay": "4 Dec 2026",
       "feed": "Google News – Dudley MP"
     }
   ],

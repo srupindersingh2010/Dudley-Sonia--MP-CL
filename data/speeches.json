@@ -4,10 +4,17 @@
   "source": "Hansard API",
   "sourceUrl": "https://hansard.parliament.uk/search/MemberContributions?memberId=5274",
   "status": "ok",
-  "retrieved": "2026-12-17T12:40:40.578278+00:00",
-  "retrievedDisplay": "17 December 2026, 12:40",
-  "lastAttempt": "2026-12-17T12:40:40.578278+00:00",
+  "retrieved": "2026-12-18T12:16:21.743604+00:00",
+  "retrievedDisplay": "18 December 2026, 12:16",
+  "lastAttempt": "2026-12-18T12:16:21.743604+00:00",
   "items": [
+    {
+      "date": "2026-12-17",
+      "dateDisplay": "17 Dec 2026",
+      "debate": "Topical Questions",
+      "excerpt": "T7. Dudley has one of the country’s highest levels of young people not in education, employment or training. Barriers to learning and work often begin early, and youth centres can help break them down. Will my right hon. Friend back my ambition for a youth centre at Russells Hall…",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-17/debates/0B26836C-F58D-4E29-A698-AAF9F5803B95/Debate#contribution-7F4BD85F-32BA-41F1-B10A-D8D3A69532CF"
+    },
     {
       "date": "2026-12-15",
       "dateDisplay": "15 Dec 2026",
@@ -140,15 +147,8 @@
       "debate": "AI: Emerging Risks",
       "excerpt": "I have already spoken, Madam Deputy Speaker.",
       "url": "https://hansard.parliament.uk/Commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/Debate#contribution-16799B1C-A2D8-4300-81F3-BE1BBC5C5496"
-    },
-    {
-      "date": "2026-11-19",
-      "dateDisplay": "19 Nov 2026",
-      "debate": "AI: Emerging Risks",
-      "excerpt": "I do not think it is just about working with one particular country, the EU or the US; it has to be international collaboration, which is what the Financial Action Task Force looks at. I agree that middle powers that have good relationships and believe in international law should…",
-      "url": "https://hansard.parliament.uk/Commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/Debate#contribution-EFEA0F0D-5B0D-4826-8BCD-3F2F630C8911"
     }
   ],
-  "total": 226,
+  "total": 227,
   "allUrl": "https://hansard.parliament.uk/search/MemberContributions?memberId=5274"
 }
