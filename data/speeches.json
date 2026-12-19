@@ -4,9 +4,9 @@
   "source": "Hansard API",
   "sourceUrl": "https://hansard.parliament.uk/search/MemberContributions?memberId=5274",
   "status": "ok",
-  "retrieved": "2026-12-18T12:16:21.743604+00:00",
-  "retrievedDisplay": "18 December 2026, 12:16",
-  "lastAttempt": "2026-12-18T12:16:21.743604+00:00",
+  "retrieved": "2026-12-19T11:43:04.491363+00:00",
+  "retrievedDisplay": "19 December 2026, 11:43",
+  "lastAttempt": "2026-12-19T11:43:04.491363+00:00",
   "items": [
     {
       "date": "2026-12-17",

@@ -4,10 +4,18 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-18T12:16:21.743604+00:00",
-  "retrievedDisplay": "18 December 2026, 12:16",
-  "lastAttempt": "2026-12-18T12:16:21.743604+00:00",
+  "retrieved": "2026-12-19T11:43:04.491363+00:00",
+  "retrievedDisplay": "19 December 2026, 11:43",
+  "lastAttempt": "2026-12-19T11:43:04.491363+00:00",
   "items": [
+    {
+      "title": "Two charged over Dudley drug line after firearms and ammunition found in Stourbridge",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3dxVXNfM21zN212MzdleE5GOGZVUlFpNW1RLWpFX2dnellMWG1QVWcyQlgzRHBicW03R3JhQ3A0bjlzR05GZWZ4OXhiN0NiMlpVaExPamlwRVF4cm5aTnlRaDYzSjFGaWVPV2RGOWUxQThVdVhUMGlPZWFfMUlxT0lBR1QzZ2xQMVR3UWtFNWd6ZnJzY295VGJlbERWVm1SU1o0VzQ0dw?oc=5",
+      "summary": "Two charged over Dudley drug line after firearms and ammunition found in Stourbridge Rayo",
+      "publisher": "Rayo",
+      "published": "2026-12-18T12:30:11+00:00",
+      "publishedDisplay": "18 Dec 2026"
+    },
     {
       "title": "Four arrested and two guns recovered in Dudley raids on suspected drugs line",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGtDQjEyVElONkVDM3Z2YjJQcVRiSlo1LWRzSnJ5aEYxcU9hZWFzWmwyLWFTUTJsanlCZUpRMXJwZDJZS2M0Y09xY2gzYW93SEFiYXJoNTU2SzRGZnd2Y29Qb1RXSm9iY2xvWF9ybkJqWTRhWkZFRjFTaUx6TDVidGRCeEk5OWVUVU5LR1FIdWZfb3c4VkUwXzBleXNEUDNLVG1iQkZNSkNtcnhqTG1QWi10ZXc?oc=5",
@@ -42,9 +50,9 @@
     },
     {
       "title": "Three charged with conspiracy to supply cocaine in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT1hHYnRfdzRoRVB5Q21TVFBMQVdzdVNHekhJbEFkRXYyS2VxdVIxcDJRN0NXc09PTXQ0VHJ6VkpNTGhUN0VjbFNGeVRINTJzU0xzUHd4aU04M1NnNkl2QTR2TGYycTc4OGxHc0ZIS0pIV0hmblZxOC1GNHVhaXd3aTRxSHUxRlRaVWg2MWw3TmM1Qk1kdDFhbjJqWktXc2xwQXJldFpB?oc=5",
-      "summary": "Three charged with conspiracy to supply cocaine in Dudley Stourbridge News",
-      "publisher": "Stourbridge News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTW1Gb3dDQWdLaDcxMHByM0dNWTZfakpoTFFuakZlYkF2SXBISmctNFJ1ZFFqZkdSVkZzc0NPVTZmZC1LUE5iN1RIaXJjVTBmVWdzUFlZSjVQNnB4eWxTT3hiNzlsRjkzbUk1X3R6clVTN2h4eXZIYlpVNUpEc25EVDA4ak5VWVoyTFVSVTZjc2Q0RVVLQnJmbDRUT05rSk0?oc=5",
+      "summary": "Three charged with conspiracy to supply cocaine in Dudley dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
       "published": "2026-12-17T13:47:06+00:00",
       "publishedDisplay": "17 Dec 2026"
     },
@@ -77,15 +85,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGhtUTNKMzNZZ2dSV2gxWjhJcjNUeFBLYm5KM3BUeUdCOW5mTVNxOGctQjVYNWI1TlFMZHluclZtTXlOeXZNbTV5S253S1c2LVVkZVlpRE9hc2dhLThGMGNyaE4zUGJxa2dGUW9pM2JBaDlfeERsMDFyTy1PemFRV0MxR3dsUTFITUY3MTJXMU5KZ3BiclpEbXJTLWE0cngyX1l3Ug?oc=5",
       "summary": "Three men jailed for more than 35 years in total after Dudley shooting Rayo",
       "publisher": "Rayo",
-      "published": "2026-12-17T10:27:59+00:00",
-      "publishedDisplay": "17 Dec 2026"
-    },
-    {
-      "title": "Three jailed for over 35 years following Dudley shooting",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWkdzMzZlZDhuZXc3QTRnMno2U1FMTFVYUDNUV3hEaWhNZndkcXhiVE9uVWZuVnpxRUkzbWZFYTBfY1NOX1RjUUNxaktFRlRjZmt4djFoMXB4amppRENIQjlUVGcxTFVIblRCeFlHcU9GcndGTkh5RWVYakZsUXhrZ3BvTVR4WjlLcXI1a2JjcGhIS3NBekM1Q0x5VjBxTmNqV2dqdWE5SHVnRDF2dHl0ZFpQcUU5V0ZRS181Ujlnei11M0p0ejVmRWxoU3JCd0t4?oc=5",
-      "summary": "Three jailed for over 35 years following Dudley shooting West Midlands Police",
-      "publisher": "West Midlands Police",
-      "published": "2026-12-17T09:00:00+00:00",
+      "published": "2026-12-17T10:26:24+00:00",
       "publishedDisplay": "17 Dec 2026"
     }
   ]
