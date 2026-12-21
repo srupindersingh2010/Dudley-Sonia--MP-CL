@@ -4,10 +4,58 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-20T11:50:36.329369+00:00",
-  "retrievedDisplay": "20 December 2026, 11:50",
-  "lastAttempt": "2026-12-20T11:50:36.329369+00:00",
+  "retrieved": "2026-12-21T14:39:29.400169+00:00",
+  "retrievedDisplay": "21 December 2026, 14:39",
+  "lastAttempt": "2026-12-21T14:39:29.400169+00:00",
   "items": [
+    {
+      "title": "Dudley man charged with dangerous driving after car driven wrong way down carriageway",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQzd0dGhxeXJxYzV0N19IOWxub2FMdlVsN09BeGpjdVp3OG84X2R4NUpreVlDN0FQOTRrM1dpTDVSZTBUWmpHVl82OV9fREo5S0QxTld3ZTJuWUNhclk2NVpXdG1iRm0ySmd2T0RPUVhpNy1xa3ZiSWFMMmlWd0Jfa3pPTlhyY2JYR3VEX2UxZUZjd0tTOG5YcXhwcUdlQdIBowFBVV95cUxOQzkyM0tsN3ZtekdPNm9rNmNHNEhkOVJVd1dQcXA1VVFwZ3JDenloRnE3a2lVc3dVdmpvVXJmUEVFZm5ib3NlSjhkNnJZM0h2MjRRZW9JSVJDM2tnOFdibUNmZE9sS1pQZnpTRWQxejZRUjAxNmJMR0QxLTZHWVhPb01rcThZU2h5WlpsY1hlcnB6OG9nYllCdDRjaXlLLWU1TFo4?oc=5",
+      "summary": "Dudley man charged with dangerous driving after car driven wrong way down carriageway Birmingham Live",
+      "publisher": "Birmingham Live",
+      "published": "2026-12-21T13:12:00+00:00",
+      "publishedDisplay": "21 Dec 2026"
+    },
+    {
+      "title": "Man arrested for high speeds down wrong side of a dual carriageway in Dudley",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZnR2N0VtMHg0TjExdXdwQ1Q1R1h0VzdhenpKNTFSZUZSQkt5d1p2UTlCeEF6S1BBTV9kWXRIOXVHeGh4U1Q1QVE2SEtnTmN5dFM0ZlVrckx2X25aZ3RDckxzOGZRTVQzSXpmT2QtMnJKa1lpVlNBOS1Kc2U0M1dwUndlU0p0OThIeGx6XzFRWnlsWXhpb0NISktCQjlsWndjRGt3akhLTzZGUks2TUtSa2ZoYXBXWUVOczBnRQ?oc=5",
+      "summary": "Man arrested for high speeds down wrong side of a dual carriageway in Dudley Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-21T12:47:00+00:00",
+      "publishedDisplay": "21 Dec 2026"
+    },
+    {
+      "title": "Man charged following dangerous driving investigation in Dudley",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPemRpeTZ0M0dLOWlyZXMyNjg2Y2RYN21pYjlnckRNMTduMGpfVmZfeUtRX1RGQXV5QnVldW02M2NhOERTM3RJQWs1Tzh1OTM1eGM4T2ZEaEVEWWNPbVRvYzZndlpKVmd4dEViQnNsSzg0Z0VpY0ZWYXlJT0U2RkhZeXh2SWUyUFM1WGQyV2JIZHhSUC0xU2NDcmxOVXZwYzg3UjRNTjBZaU1uVUhKMkI1ZVJfSzdpZ2YzcUJEeVZkaUhtMXpiVlotWmJuQzZKWUpsU1haZ3BhUDY1UQ?oc=5",
+      "summary": "Man charged following dangerous driving investigation in Dudley West Midlands Police",
+      "publisher": "West Midlands Police",
+      "published": "2026-12-21T12:00:00+00:00",
+      "publishedDisplay": "21 Dec 2026"
+    },
+    {
+      "title": "High street shop closed by police as 6,000 illegal cigarettes seized",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTHVyZVlTeHg3ekpWWE9uVHh3X3ZsQ3dSV3dOMWQxM2RrQWdrTWZGYnVRMkNFWVRGc3k3Y2JkM0ltbnltRExuLTNEelhkbmhEbkNBeUxKSFdTWF8tSEd0a3JrQk0xelo4Z2gxTnltTmxabUNudVh6QndMTEh1aklVZEZsZDRMYTNUMy02NkVMUWM1TFU?oc=5",
+      "summary": "High street shop closed by police as 6,000 illegal cigarettes seized dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-21T08:17:48+00:00",
+      "publishedDisplay": "21 Dec 2026"
+    },
+    {
+      "title": "Thousands of illegal cigarettes seized in West Midlands crackdown",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOUM0R21jR05WN3RQOWV0bGhqU00tUnF3Y0M3eXF3aVZlWGxMX2twNl9DbHBUdXo1V2tLcnVENXhOYW9rWHhKQ0ZONV9XMEhHbVZLbzR0ZEU4MnZiOTlZUnlnLUdSRG5iZmpwTUFpV0VHTFdfdkh0R3M4b1dPNTY1RWZsYWY4d0RsSFVmdHp3aHhIWjVTdjZueUdfM3FDbmlKelhWeVNUZVFYM01nTzdOaGpPcmREd2s3bTl0VjdBeWNQVDREbzRN?oc=5",
+      "summary": "Thousands of illegal cigarettes seized in West Midlands crackdown Rayo",
+      "publisher": "Rayo",
+      "published": "2026-12-21T07:42:52+00:00",
+      "publishedDisplay": "21 Dec 2026"
+    },
+    {
+      "title": "Police strike at notorious West Midlands drug line as guns, machetes and drugs seized",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkVDM3JGbjNZUUlMS0ZFSnVOZks4bkNSUzNOQ1N3cFBSZFFWTzhoZ0o3N1hmaXRXaTJCUHJwZnZ3bVpGbFYxRnRaUXIxNWVUeU8xRjhrVE1RNjVaVms4OXB4Z19vRmtmcnVOVG5QZndUYlBJQmF3dlVvMTBMbVAyclpqMWpJZHlBWnpsSzJFRHQ4U2tCTVRiQVg2R0MwbTFKYzFqb0Nn?oc=5",
+      "summary": "Police strike at notorious West Midlands drug line as guns, machetes and drugs seized https://www.birmingham-now.co.uk/",
+      "publisher": "https://www.birmingham-now.co.uk/",
+      "published": "2026-12-20T11:37:22+00:00",
+      "publishedDisplay": "20 Dec 2026"
+    },
     {
       "title": "Teenager hurt in hit and run crash",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tTWVDbWFJRFYzaUxXU2x1UXp2NE9JNDdfRlRSSHItU0FCMnJucEw0TGd2MU4tbDNDSFN1OVVyZTNVZXEtcWFnTzI2VGMwUnQzcU1ZNlJRb3QzOG8?oc=5",
@@ -39,54 +87,6 @@
       "publisher": "https://www.birmingham-now.co.uk/",
       "published": "2026-12-19T13:26:20+00:00",
       "publishedDisplay": "19 Dec 2026"
-    },
-    {
-      "title": "14-year-old hospitalised in Dudley hit-and-run - police appeal",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMXc1TzktQ291M1lXS1loV3F2Q1BQN2ttSVFQUEs3M3poM3RzUjVCcG5lOFVsSGNyRi1GRHJMdXdtaHdsQTVoOVNGZGxWZXpFaXBIWlBXRHRWUEw3Mzc1RmpWcXgyUHhJNFEzU2I0c09ndmJTbnJNdkFGbWdFS1NYMXZTVTZ5cEJmT29iVXFzQ00teUNkS2k1MWwtQmxCNFB0VnJZaG9wUQ?oc=5",
-      "summary": "14-year-old hospitalised in Dudley hit-and-run - police appeal Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-19T13:19:00+00:00",
-      "publishedDisplay": "19 Dec 2026"
-    },
-    {
-      "title": "Three men sentenced after assault and burglary led to Dudley police chase",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNm1tSGtVS2M5akpqdko3UlFucGtIbFlTSTJXVnoydzJ6OG9YQS16NnhiSVNzSzU2VVl3SXBPSHlZNkxuRll6ckh6QVBiY3N4ZW0zbkx1bEZxWEIwSVFRSFMwYU1RcjFlRlZNMk1IMlVKbFhzMEctVzNoRXdRNFR0aTZVMTZibTN0MVlwRDBfbmZENjZqT25lTExtbnRjYlNnRWdJcVRsbkx6U0dFWWZlSm9STllUSHBD?oc=5",
-      "summary": "Three men sentenced after assault and burglary led to Dudley police chase Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-19T13:10:00+00:00",
-      "publishedDisplay": "19 Dec 2026"
-    },
-    {
-      "title": "Four arrested and two guns seized in 'Woody line' drug raids",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWllhend0Q0Qtek9BTW4xMi1nM1lWNjhDWGw5Wl8taW43ZmtoR1BYRmZ6VTZoekEyNE1yX2FjTGxfY0RiTEdHcjNuS2RLQW1Sdk5kbUdsWVJ5MWFpYVhpQ21STzlWWVhqS2lZUnRBNUtIZGhqZFNuVExaUlhhdURtRkthR3JPaGVadWN4WS1fWDNXMkc1VzJGZklR?oc=5",
-      "summary": "Four arrested and two guns seized in 'Woody line' drug raids Birmingham Live",
-      "publisher": "Birmingham Live",
-      "published": "2026-12-19T13:03:00+00:00",
-      "publishedDisplay": "19 Dec 2026"
-    },
-    {
-      "title": "Boy, 14, seriously injured in Dudley hit-and-run",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaExLZDdZMWhNRmRaYVoyZ1BleDE0UlliUlBKZDJIc3pPa1hXRTRUSkhXWDlLc0JCWE9FblNFNFN3RE5Yakw5eDhoWTg4VHN0dDBTbmtTd2Zqc2N4d0pMdkpZSGNJUEMwendKYTFLcE13VTBWdDNTSFNpdy1yb3ZWcS1xUlRUdw?oc=5",
-      "summary": "Boy, 14, seriously injured in Dudley hit-and-run Rayo",
-      "publisher": "Rayo",
-      "published": "2026-12-19T13:02:53+00:00",
-      "publishedDisplay": "19 Dec 2026"
-    },
-    {
-      "title": "Boy, 14 left with 'serious' injury after hit-and-run as police appeal for witnesses",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1JleFRpbkVIUVlXTWtDRzFJVi1JbzJZY2JoVmRjV3dQU05PZnlCMjVTTmJSYlpRNDBLaEY3SjNTWEMxVGhUNlI2VWxuNTdvb3NxWEhDQWZtVHYyTVhmSHYyNkREcDZWXzlPWERQQ3lNTDZBNi1VbU8za08tcDZCUURTdm1hTElySGRiV1BDOFh4Rkk?oc=5",
-      "summary": "Boy, 14 left with 'serious' injury after hit-and-run as police appeal for witnesses dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-19T12:09:06+00:00",
-      "publishedDisplay": "19 Dec 2026"
-    },
-    {
-      "title": "Two charged over Dudley drug line after firearms and ammunition found in Stourbridge",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3dxVXNfM21zN212MzdleE5GOGZVUlFpNW1RLWpFX2dnellMWG1QVWcyQlgzRHBicW03R3JhQ3A0bjlzR05GZWZ4OXhiN0NiMlpVaExPamlwRVF4cm5aTnlRaDYzSjFGaWVPV2RGOWUxQThVdVhUMGlPZWFfMUlxT0lBR1QzZ2xQMVR3UWtFNWd6ZnJzY295VGJlbERWVm1SU1o0VzQ0dw?oc=5",
-      "summary": "Two charged over Dudley drug line after firearms and ammunition found in Stourbridge Rayo",
-      "publisher": "Rayo",
-      "published": "2026-12-18T12:30:11+00:00",
-      "publishedDisplay": "18 Dec 2026"
     }
   ]
 }

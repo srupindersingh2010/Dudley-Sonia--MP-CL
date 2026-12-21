@@ -4,9 +4,9 @@
   "source": "data.police.uk (Home Office open data)",
   "sourceUrl": "https://www.police.uk/pu/your-area/west-midlands-police/",
   "status": "ok",
-  "retrieved": "2026-12-20T11:50:36.329369+00:00",
-  "retrievedDisplay": "20 December 2026, 11:50",
-  "lastAttempt": "2026-12-20T11:50:36.329369+00:00",
+  "retrieved": "2026-12-21T14:39:29.400169+00:00",
+  "retrievedDisplay": "21 December 2026, 14:39",
+  "lastAttempt": "2026-12-21T14:39:29.400169+00:00",
   "month": "2026-10",
   "monthDisplay": "October 2026",
   "total": 1288,
@@ -192,11 +192,6 @@
         }
       ],
       "events": [
-        {
-          "title": "10am Priory Pharmacy - Police Surgery",
-          "start": "2026-12-21T10:00:00",
-          "address": "Priory Road Dudley"
-        },
         {
           "title": "10am Police Surgery Tesco Dudley",
           "start": "2026-12-22T10:00:00",
