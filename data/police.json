@@ -4,9 +4,9 @@
   "source": "data.police.uk (Home Office open data)",
   "sourceUrl": "https://www.police.uk/pu/your-area/west-midlands-police/",
   "status": "ok",
-  "retrieved": "2026-12-22T13:43:23.055540+00:00",
-  "retrievedDisplay": "22 December 2026, 13:43",
-  "lastAttempt": "2026-12-22T13:43:23.055540+00:00",
+  "retrieved": "2026-12-23T13:23:41.327009+00:00",
+  "retrievedDisplay": "23 December 2026, 13:23",
+  "lastAttempt": "2026-12-23T13:23:41.327009+00:00",
   "month": "2026-10",
   "monthDisplay": "October 2026",
   "total": 1288,
@@ -191,7 +191,28 @@
           "date": "2026-11-25"
         }
       ],
-      "events": [],
+      "events": [
+        {
+          "title": "Police Surgery at Co-Op Store",
+          "start": "2026-12-24T16:00:00",
+          "address": "Co-Op Store, Dibdale Road, Dudley"
+        },
+        {
+          "title": "10am Police Surgery Tesco Dudley",
+          "start": "2027-01-10T10:00:00",
+          "address": "Towngate Retail Park Dudley"
+        },
+        {
+          "title": "10am Police Surgery Tesco Dudley",
+          "start": "2027-01-19T10:00:00",
+          "address": "Towngate Retail Park Dudley"
+        },
+        {
+          "title": "10am Priory Pharmacy - Police Surgery",
+          "start": "2027-01-26T10:00:00",
+          "address": "Priory Road Dudley"
+        }
+      ],
       "crimesLatest": 409
     },
     {
@@ -257,11 +278,6 @@
         }
       ],
       "events": [
-        {
-          "title": "Woodhouse Court, Quarry bank",
-          "start": "2026-12-22T18:00:00",
-          "address": "Woodhouse Court, Quarry bank"
-        },
         {
           "title": "CASTLEGATE CHURCH - COMMUNITY MEETING",
           "start": "2026-12-30T16:30:00",
