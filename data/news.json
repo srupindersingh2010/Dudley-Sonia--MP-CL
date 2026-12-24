@@ -4,10 +4,19 @@
   "source": "RSS feeds (see list)",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-23T13:23:41.327009+00:00",
-  "retrievedDisplay": "23 December 2026, 13:23",
-  "lastAttempt": "2026-12-23T13:23:41.327009+00:00",
+  "retrieved": "2026-12-24T13:30:56.769496+00:00",
+  "retrievedDisplay": "24 December 2026, 13:30",
+  "lastAttempt": "2026-12-24T13:30:56.769496+00:00",
   "items": [
+    {
+      "title": "2026 review of the year",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0xpQXRGYmZRQm44cVJlaDIwckpNaGFKNFNRZkt6VjNJa0U2QUpLZTJNN1hyczBfOWVBcHpfV1RYRlR5bjRoM1RsZS1jYTFFNFYwaHMwMVVZODdEYU14MkRWckpoaU4wMENBTHFfTU93V0l4aU1UclhaeENIQ1o0OUlWZU4?oc=5",
+      "summary": "2026 review of the year Black Country Radio",
+      "publisher": "Black Country Radio",
+      "published": "2026-12-23T09:36:00+00:00",
+      "publishedDisplay": "23 Dec 2026",
+      "feed": "Google News – Dudley MP"
+    },
     {
       "title": "Sonia Kumar urges Dudley Council to rethink restructure of housing support services",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdElFNW5UTllIOGtSTUd5dFVYX0NPYnA1cm5XVEZJNHFkLW05OEtVdVdRbXJvNkhqRmwtTGVqbmR5RENoWlgxS21xeEl2N29mc1JRZUVyWTJlTjN1N0NlQVNrdEtwaFhCX0F1YXMxSWwyYUNUT1lPZWtuWEVtXzQyRg?oc=5",
@@ -63,15 +72,6 @@
       "feed": "Google News – Sonia Kumar"
     },
     {
-      "title": "Dudley's new £38m transport hub opens as mayor says town will be 'revived at last'",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlpwRjVWd0FyUW5ndGJQU2xuMV9NekZZbks1Z20yZGhEZWVwRTJnWlI5X3pBdTVtTHFxSWVFclFBMXpaeUR3eWU5OUFMcnF3bUF5NTVkamNjTWJKOWZhQ284R2xncXBaTjR3Sm9fMndWVl9NaU5lWEJqNWZLYmhtT2ZCQzRCUHVkbUI3VlBzUG5wZmZFQUFCUWJtTlN6T25QNk1V?oc=5",
-      "summary": "Dudley's new £38m transport hub opens as mayor says town will be 'revived at last' dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-13T14:54:44+00:00",
-      "publishedDisplay": "13 Dec 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
       "title": "19 pictures as Dudley Archives exhibition celebrates borough’s history and milestone anniversary",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUF9objRMc1hKcVgtWGktdl9OYTN1WUlNdElVYXBNVE9iMzJNWkhEeVBmT01CdXlGV0ZvWldyRmVQU1VuQnl6WWtkVkhyRThzMFdoN2FYZTAwc1JxWkl3TGk0RHhKRnVJczZ6LXRPcjJfTWdBQ2ZfUnR0NzFfTk9iMlQ4R3g2dlY3QWFnRFF4NFFnMkJBTlNSZ0tEek9BUVBxTHBjUTZjcS1JUWtSdW4yT0JlNC04MWNWdzd1blQ1bnRNRzdVTkxqZFJzMi13RW4wM0dmaERn?oc=5",
       "summary": "19 pictures as Dudley Archives exhibition celebrates borough’s history and milestone anniversary Express and Star",
@@ -79,6 +79,15 @@
       "published": "2026-12-13T08:00:00+00:00",
       "publishedDisplay": "13 Dec 2026",
       "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Dudley's new £38m transport hub opens as mayor says town will be 'revived at last'",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlpwRjVWd0FyUW5ndGJQU2xuMV9NekZZbks1Z20yZGhEZWVwRTJnWlI5X3pBdTVtTHFxSWVFclFBMXpaeUR3eWU5OUFMcnF3bUF5NTVkamNjTWJKOWZhQ284R2xncXBaTjR3Sm9fMndWVl9NaU5lWEJqNWZLYmhtT2ZCQzRCUHVkbUI3VlBzUG5wZmZFQUFCUWJtTlN6T25QNk1V?oc=5",
+      "summary": "Dudley's new £38m transport hub opens as mayor says town will be 'revived at last' dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-13T08:00:00+00:00",
+      "publishedDisplay": "13 Dec 2026",
+      "feed": "Google News – Dudley MP"
     },
     {
       "title": "Dudley MP calls for military reservists to have legal right to time off work",
@@ -108,15 +117,6 @@
       "feed": "Google News – Sonia Kumar"
     },
     {
-      "title": "Russells Hall Hospital to make parking changes after MPs raise concerns",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZnctdXA2THQxNkZCSVpqclZ5Tk80QkhOT3RicEE4MnB4TEp5cXpJTmxza0FkcWJXeE0tNE9VNURBc2dzRFdvUHJXUG42eVZfVHpiZ19HSEZLM0ZRYUpMRXhTcENJWlcycDA1SEJOOEdqczNkNGI1dmVIQ3MxMElvWDJCY2x0TFpPU2lQeGhxX243cVh6NWsxQW93VS0ta083WnVNanNXcmxfc1JPS05UclBvVkhLRzFP?oc=5",
-      "summary": "Russells Hall Hospital to make parking changes after MPs raise concerns Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-07T08:00:00+00:00",
-      "publishedDisplay": "7 Dec 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
       "title": "What is going on with Dudley Council's housing support services and the preposed changes?",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ1BRRGxpaWVmSEJXSkVFdUQ1RHN5ZVZuQmx1ZElocHVVNVBCZXVpajFGSDBPUU8wRVFELUlXNVNXenJBcDdnWTVjNzd2TlNNb3l6bE1HVlRqaWEyMTEtYUFkTk9wVWcweEpGdHNUWVZpSzh6MXVzM2ozaVBmcWhsbEgzclhRd21KX2x4MXVnc2h4ZFlLaGVfUzFFWWlfYVZtTWNiSXNPQnRSQXRtdThVdnI0clpSeGVyY0Vjbw?oc=5",
       "summary": "What is going on with Dudley Council's housing support services and the preposed changes? Rayo",
@@ -126,13 +126,13 @@
       "feed": "Google News – Dudley MP"
     },
     {
-      "title": "Opposition politicians react to leader’s resignation",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVDJveG9udG1DTTdqVFZmTmQ5MU5mWUd4dnJKSWFQTUtfNmVfb1RoaE5reGV0VFFOdFIybEhnYmhGTnZWUDJlYzFJVmxzdExQbUFyZ3BRTUJCY1BzbW9ScGdmemMyZXlFQ053MElCLVhmQlhzcUdvYUEwN0RkeUE0cDN6YVB2OGJFd0pUV05vOHZOUEN3dHpIaWtQS1FsVjlsVDQ4OWtUYXh6QQ?oc=5",
-      "summary": "Opposition politicians react to leader’s resignation Black Country Radio",
-      "publisher": "Black Country Radio",
+      "title": "What's next for Dudley Council after leader steps down?",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3lRc0dLaDBpOWFnTEZ6ZUQzTlFMLVpZSW9EVXNQS0JTMzk0REVoYVBaUklzd2dZdHY1cFp5XzZxeEZfdUVNYUtqb3hWTEoxbXQ5M21sdkIwU2dETk5QWnhzYmlCRnItNmRPUU1tempsWElhMDFmRHZvVzRzeWVDVVhIMHhRbEF4aU1YVzh6MHFlMGZuRl9JWWR6Rjdwd2VOYnc?oc=5",
+      "summary": "What's next for Dudley Council after leader steps down? Rayo",
+      "publisher": "Rayo",
       "published": "2026-12-04T08:00:00+00:00",
       "publishedDisplay": "4 Dec 2026",
-      "feed": "Google News – Sonia Kumar"
+      "feed": "Google News – Dudley MP"
     },
     {
       "title": "Dudley Council leader to speak out on his future ahead of Monday’s vote",
