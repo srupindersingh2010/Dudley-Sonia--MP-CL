@@ -4,9 +4,9 @@
   "source": "data.police.uk (Home Office open data)",
   "sourceUrl": "https://www.police.uk/pu/your-area/west-midlands-police/",
   "status": "ok",
-  "retrieved": "2026-12-24T13:30:56.769496+00:00",
-  "retrievedDisplay": "24 December 2026, 13:30",
-  "lastAttempt": "2026-12-24T13:30:56.769496+00:00",
+  "retrieved": "2026-12-25T13:22:09.037240+00:00",
+  "retrievedDisplay": "25 December 2026, 13:22",
+  "lastAttempt": "2026-12-25T13:22:09.037240+00:00",
   "month": "2026-10",
   "monthDisplay": "October 2026",
   "total": 1288,
@@ -192,11 +192,6 @@
         }
       ],
       "events": [
-        {
-          "title": "Police Surgery at Co-Op Store",
-          "start": "2026-12-24T12:00:00",
-          "address": "Co-Op Store, Dibdale Road, Dudley"
-        },
         {
           "title": "10am Police Surgery Tesco Dudley",
           "start": "2027-01-10T10:00:00",

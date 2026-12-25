@@ -4,10 +4,18 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-24T13:30:56.769496+00:00",
-  "retrievedDisplay": "24 December 2026, 13:30",
-  "lastAttempt": "2026-12-24T13:30:56.769496+00:00",
+  "retrieved": "2026-12-25T13:22:09.037240+00:00",
+  "retrievedDisplay": "25 December 2026, 13:22",
+  "lastAttempt": "2026-12-25T13:22:09.037240+00:00",
   "items": [
+    {
+      "title": "Meet the West Midlands Police puppy who helped save a woman and brings Christmas joy",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZnFlMm5OWHhJOGg5cE1FSTc2dWl6SkVfVlN3NTdNZUZrVXh0d2IxT2N6bUZaLVNsLTc3VW52U3VvX1Y3R3UxTTlOVkY5MlR3ZmxfdnZFN0tPTHhkd3haNzlGN2RfUEs1aDN5U3NUWnBoZ29EOVUwV3JOSzg2clJCZUtzS01VSjNlQXVwanJyQ3BfNVdnQmI1NWkxbEo?oc=5",
+      "summary": "Meet the West Midlands Police puppy who helped save a woman and brings Christmas joy dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-25T09:27:36+00:00",
+      "publishedDisplay": "25 Dec 2026"
+    },
     {
       "title": "Police hunt hit-and-run driver as Dudley crash leaves boy in hospital",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNckNFUUJlR0k2RVhvUzRFQVc5RUJqQjFCT2ljVVJYVUMtaGxxZmFqVjJoMmV0WWN1R0c1SnFybEpXQ2RBQ1ZMN2NOd2tqc1U1TDdvLWVBc3N5VUtkNDM3aW9XMXJxSXMtS3NiSHd6V3hLMzQyZTlOTXByeVctSkVsSmp1RG5UN3JYMklEMUIxTVLSAZYBQVVfeXFMT05WTWUyU0VMcVZBa3JrMmQ1bWRWRlhyQzh2d08zdzBZSklLQ1BDUzd3OXhtbzdUdWpFMmp0NVMyYTg5TnYwSWZaSUdNVW91SnNCMHhJY0h2Qkp2aDFmOTlPdWJiaUNtSTNwcll5WkxQRm1hYUV6NDRSci1ramNLVGx0cmFEbkF3SDhRS1Z1N2dCaUUtUzh3?oc=5",
@@ -57,6 +65,14 @@
       "publishedDisplay": "22 Dec 2026"
     },
     {
+      "title": "Medics release statement after boy seriously hurt in Dudley hit-and-run",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXZFdDBRRjk5QXNaa0NUM2xRZ3lUSmttVVp2Vk9iY1VhTXpmRTVyM3BxQzhUU3I2NUl6bkU2MmV2NEZfWjJ5WUxBc3oyWWsxMTFraTduT0JXdWxTX0tJcXM0OWNNQm5qT1hnY19ZcDBmWkhfRF9qN0dPa3BMQU9GSUVWRGJEay04OUpQVmhhaw?oc=5",
+      "summary": "Medics release statement after boy seriously hurt in Dudley hit-and-run dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-21T14:57:07+00:00",
+      "publishedDisplay": "21 Dec 2026"
+    },
+    {
       "title": "Dudley man charged with dangerous driving after car driven wrong way down carriageway",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQzd0dGhxeXJxYzV0N19IOWxub2FMdlVsN09BeGpjdVp3OG84X2R4NUpreVlDN0FQOTRrM1dpTDVSZTBUWmpHVl82OV9fREo5S0QxTld3ZTJuWUNhclk2NVpXdG1iRm0ySmd2T0RPUVhpNy1xa3ZiSWFMMmlWd0Jfa3pPTlhyY2JYR3VEX2UxZUZjd0tTOG5YcXhwcUdlQdIBowFBVV95cUxOQzkyM0tsN3ZtekdPNm9rNmNHNEhkOVJVd1dQcXA1VVFwZ3JDenloRnE3a2lVc3dVdmpvVXJmUEVFZm5ib3NlSjhkNnJZM0h2MjRRZW9JSVJDM2tnOFdibUNmZE9sS1pQZnpTRWQxejZRUjAxNmJMR0QxLTZHWVhPb01rcThZU2h5WlpsY1hlcnB6OG9nYllCdDRjaXlLLWU1TFo4?oc=5",
       "summary": "Dudley man charged with dangerous driving after car driven wrong way down carriageway Birmingham Live",
@@ -70,22 +86,6 @@
       "summary": "Man arrested for high speeds down wrong side of a dual carriageway in Dudley Express and Star",
       "publisher": "Express and Star",
       "published": "2026-12-21T12:47:00+00:00",
-      "publishedDisplay": "21 Dec 2026"
-    },
-    {
-      "title": "High street shop closed by police as 6,000 illegal cigarettes seized",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTHVyZVlTeHg3ekpWWE9uVHh3X3ZsQ3dSV3dOMWQxM2RrQWdrTWZGYnVRMkNFWVRGc3k3Y2JkM0ltbnltRExuLTNEelhkbmhEbkNBeUxKSFdTWF8tSEd0a3JrQk0xelo4Z2gxTnltTmxabUNudVh6QndMTEh1aklVZEZsZDRMYTNUMy02NkVMUWM1TFU?oc=5",
-      "summary": "High street shop closed by police as 6,000 illegal cigarettes seized dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-21T08:17:48+00:00",
-      "publishedDisplay": "21 Dec 2026"
-    },
-    {
-      "title": "Thousands of illegal cigarettes seized in West Midlands crackdown",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOUM0R21jR05WN3RQOWV0bGhqU00tUnF3Y0M3eXF3aVZlWGxMX2twNl9DbHBUdXo1V2tLcnVENXhOYW9rWHhKQ0ZONV9XMEhHbVZLbzR0ZEU4MnZiOTlZUnlnLUdSRG5iZmpwTUFpV0VHTFdfdkh0R3M4b1dPNTY1RWZsYWY4d0RsSFVmdHp3aHhIWjVTdjZueUdfM3FDbmlKelhWeVNUZVFYM01nTzdOaGpPcmREd2s3bTl0VjdBeWNQVDREbzRN?oc=5",
-      "summary": "Thousands of illegal cigarettes seized in West Midlands crackdown Rayo",
-      "publisher": "Rayo",
-      "published": "2026-12-21T07:42:52+00:00",
       "publishedDisplay": "21 Dec 2026"
     }
   ]
