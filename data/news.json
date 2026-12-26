@@ -4,25 +4,16 @@
   "source": "RSS feeds (see list)",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-25T13:22:09.037240+00:00",
-  "retrievedDisplay": "25 December 2026, 13:22",
-  "lastAttempt": "2026-12-25T13:22:09.037240+00:00",
+  "retrieved": "2026-12-26T12:40:56.280374+00:00",
+  "retrievedDisplay": "26 December 2026, 12:40",
+  "lastAttempt": "2026-12-26T12:40:56.280374+00:00",
   "items": [
-    {
-      "title": "2026 review of the year",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0xpQXRGYmZRQm44cVJlaDIwckpNaGFKNFNRZkt6VjNJa0U2QUpLZTJNN1hyczBfOWVBcHpfV1RYRlR5bjRoM1RsZS1jYTFFNFYwaHMwMVVZODdEYU14MkRWckpoaU4wMENBTHFfTU93V0l4aU1UclhaeENIQ1o0OUlWZU4?oc=5",
-      "summary": "2026 review of the year Black Country Radio",
-      "publisher": "Black Country Radio",
-      "published": "2026-12-23T09:36:00+00:00",
-      "publishedDisplay": "23 Dec 2026",
-      "feed": "Google News – Dudley MP"
-    },
     {
       "title": "Sonia Kumar urges Dudley Council to rethink restructure of housing support services",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdElFNW5UTllIOGtSTUd5dFVYX0NPYnA1cm5XVEZJNHFkLW05OEtVdVdRbXJvNkhqRmwtTGVqbmR5RENoWlgxS21xeEl2N29mc1JRZUVyWTJlTjN1N0NlQVNrdEtwaFhCX0F1YXMxSWwyYUNUT1lPZWtuWEVtXzQyRg?oc=5",
       "summary": "Sonia Kumar urges Dudley Council to rethink restructure of housing support services www.labourhome.co.uk",
       "publisher": "www.labourhome.co.uk",
-      "published": "2026-12-22T16:57:47+00:00",
+      "published": "2026-12-22T15:57:44+00:00",
       "publishedDisplay": "22 Dec 2026",
       "feed": "Google News – Sonia Kumar"
     },
@@ -34,6 +25,15 @@
       "published": "2026-12-22T05:30:00+00:00",
       "publishedDisplay": "22 Dec 2026",
       "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "‘It’s marvellous news’: Tears of joy as Poundland saved from collapse with sale deal",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEtxSk1raFBtZVM3Nzk1UkRiTURJZ2RqT1g1Ykp2ZTRGWnlMM2lVamE5VW1pWFYtenNOSGo2ZEY2aVo2bm4tUi1DS0xfUWhqV1RQLWRRNXNyWl9obHpfRFFLZi16dGxTdFpna1hNeGF4SDVLa0tpVGJ5amphaGdyMWJieWFJNkx5Y2xsMEwxWHQxb2lNblo0RHJkd00yb3A1dEdlQjhyVQ?oc=5",
+      "summary": "‘It’s marvellous news’: Tears of joy as Poundland saved from collapse with sale deal Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-17T08:00:00+00:00",
+      "publishedDisplay": "17 Dec 2026",
+      "feed": "Google News – Dudley MP"
     },
     {
       "title": "Sonia Kumar Column December 16",
@@ -49,7 +49,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeEZaSm5PdlRBb2NpcWhma2U4eHhfd3dJbjVqMHV3TEdHTUoxSEdhRjRSV2NqaV9HUjNjdUhFazk5LTBjRXoyWkNXdVc2NGhCdEVtb0hKODBUN2pJX1BHWGhoVGhoUWxXLWlvcFVvaGtZQW1wLVQwMTFqVU9sQl9oUUV3VU1UUQ?oc=5",
       "summary": "Defence Minister visits Dudley to discuss future of Black Country manufacturing Yahoo News UK",
       "publisher": "Yahoo News UK",
-      "published": "2026-12-16T12:21:52+00:00",
+      "published": "2026-12-16T08:00:00+00:00",
       "publishedDisplay": "16 Dec 2026",
       "feed": "Google News – Sonia Kumar"
     },
@@ -61,15 +61,6 @@
       "published": "2026-12-15T08:00:00+00:00",
       "publishedDisplay": "15 Dec 2026",
       "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "More than 70 Christmas trees fill Wordsley church for festive festival",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTGJkZWp5X0lyeGFYTmZNUVJlZ2lyRkFqWHdjemJWQ3hkeTIwVllZVUx3TVYzUnFIMnVwNnkzRW5iYWVhSzdmX2RSVUtkYUkxdFZnY19jX3U4dTNwSjdFaENnclhHTXl0ZzI1dU5BYmVDeVVUcktNYmFkR1J0dFlDWFJOeTZFUFVLVE9pSUh3cGk2TnVkMWxPRS05YXBmNWs?oc=5",
-      "summary": "More than 70 Christmas trees fill Wordsley church for festive festival dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-13T16:34:07+00:00",
-      "publishedDisplay": "13 Dec 2026",
-      "feed": "Google News – Dudley MP"
     },
     {
       "title": "Dudley's new £38m transport hub opens as mayor says town will be 'revived at last'",
@@ -103,7 +94,7 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmlEVWZFS1FYVVEzcG5MaFhaQjdEWWxqemNyMXR0aW9aUTludzNJUjBUc1VCdDVmeS13SWxUZzEwNzBkOGxMcUJ3X3ltWG5BWkMxcS05ZVBBYlcwTDlHMHZqWlA0SkJYdjdQV0lLenZJcUhOenFwLTM5MEZxVVQ1UnBpR3RCSndmTEpfY1RRbjJUV2pxN1BNS1N1Z0J3SFowRFlN?oc=5",
       "summary": "Dudley MP officially opens new wheelchair service supporting adults and children dudleynews.co.uk",
       "publisher": "dudleynews.co.uk",
-      "published": "2026-12-10T05:00:00+00:00",
+      "published": "2026-12-10T08:00:00+00:00",
       "publishedDisplay": "10 Dec 2026",
       "feed": "Google News – Sonia Kumar"
     },
@@ -126,12 +117,12 @@
       "feed": "Google News – Dudley MP"
     },
     {
-      "title": "Rivals demand answers over scandal as Dudley council leader quits",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0tEWjRNNjJZd0JnRld0VkRDTUNsd2JfNFJmX1FFajJtaWVydU5iV1NoRDg0TV9VQkxMWEo1Y0o5aHNrUlNRLXEteUx3U0FEaUJhT3N3dEYzMkhPbmlXOXV0YUtlb3Azel90ZnpkNFhHODV6RllDX1FTRVNNYXlmNGI2VEtuZGdBUU1kejMyOUE0amlLeEc1akZrdlFRYk1PeERWYkRkWkpYdw?oc=5",
-      "summary": "Rivals demand answers over scandal as Dudley council leader quits dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-07T08:00:00+00:00",
-      "publishedDisplay": "7 Dec 2026",
+      "title": "Dudley opposition politicians react to leader Cllr Patrick Harley's resignation",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2hrLWc3NnJyejBzMG0zUzd1QTBodmV6b0tlVUxiZEVCUzEtWjJGeGlMUDFxX3BfWWM0aS01aWZIVUFMQnRVNUlLUHVGYlZDS2QyVmhNYWRzdDZWb0hhOTJ0ZHpfbGZ4VkJWcFFOMU1PR1VZVUNHTlpVQkFuaG5lNE1BNFFCTHVIdmlpbGUxMDlTNXJyLWF4OF9WUUNvOXPSAaQBQVVfeXFMTmtSbGY5R1dvc0h3NEtvWlpzcHR3Q2E0VWVROXB6VmRfWHZ2VkNMM3FOdGp6T0lieWdZYS1DNHlVNTdONGRQZzl2S3FPbUwyM0NaXzdoTEJReXNQM0J1VVVwaUVjSDg3NVpJOER1WmF0b3gyNEZNaTdZenlwM211LTluUjBNd284NDdaMDlvYUhMNzN2VEx3SXQ5cWctdU1uVFh2SmM?oc=5",
+      "summary": "Dudley opposition politicians react to leader Cllr Patrick Harley's resignation Birmingham Live",
+      "publisher": "Birmingham Live",
+      "published": "2026-12-04T08:00:00+00:00",
+      "publishedDisplay": "4 Dec 2026",
       "feed": "Google News – Dudley MP"
     },
     {
@@ -142,6 +133,15 @@
       "published": "2026-12-01T08:00:00+00:00",
       "publishedDisplay": "1 Dec 2026",
       "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Dudley beer festival breaks 1,000 barrier on day two as it celebrates 40th anniversary",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaTI2Zi04bHVFMGZ1YUctNk9kQlZqVHB4M05DNFNpTDZvMlo5N3daMXBzejNuUWFBUUxJM2pWX1hTSlBkTEpEZENGV1FKelBPdklUZUhQOUN2SUlhTkhBaHlORDNhb3hIbW9ZVE42enl5ak5QWTNWa3p1RXlJcUphczNHbElJdXlXeFFER1Q5ckNVWjF0aFkzU0dzVzIxZHF0RjFNTmZsSVg1REVVOHdfWWFZNklrQUhVQUdJTjRYZ3hmV3NHckE?oc=5",
+      "summary": "Dudley beer festival breaks 1,000 barrier on day two as it celebrates 40th anniversary Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-11-27T08:00:00+00:00",
+      "publishedDisplay": "27 Nov 2026",
+      "feed": "Google News – Dudley MP"
     }
   ],
   "feedErrors": [],

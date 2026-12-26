@@ -4,10 +4,34 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-25T13:22:09.037240+00:00",
-  "retrievedDisplay": "25 December 2026, 13:22",
-  "lastAttempt": "2026-12-25T13:22:09.037240+00:00",
+  "retrieved": "2026-12-26T12:40:56.280374+00:00",
+  "retrievedDisplay": "26 December 2026, 12:40",
+  "lastAttempt": "2026-12-26T12:40:56.280374+00:00",
   "items": [
+    {
+      "title": "Girl, 10, surprises Dudley police officers with heartwarming Christmas gesture",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFhST21ZMjJYWEhNUlNkdWt2ZGdrQXVHcFB2MFlnV0htTy1EUlhkT1BEYmctakZVOUcxSXRKT1RQQW4yVWJWcGlCRDZ2eGVGYXZMUzVNaTlNZm85dTgxbGpNVzgtNTlMWnJsTS1idHlmTG1BOGYyN3hwcjVQdU82cFFUVVhqQ21WUVBsOEN0aGdoQUFHOEZv?oc=5",
+      "summary": "Girl, 10, surprises Dudley police officers with heartwarming Christmas gesture dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-25T15:24:27+00:00",
+      "publishedDisplay": "25 Dec 2026"
+    },
+    {
+      "title": "Young girl donates hamper to say thank you to Dudley officers",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZGZmbHdDV2NuMlU1dURiclZ1UmlmSzY5T1IxUTZZbV83cjhyc0Z3MTRpZXpXamJ6UzhVcmNOVW9MYmg2R3FSSWlXQzJyckVNYjhtMkc0d1l2QWhqckE4S0VzUnkybmZ5QTVZTDU3Z3ZBNEM0VVdPb0doVnFaNnBnSkZpdlFyRDRUQkpyYU9COW1rcGd2bGdDU1YyTUxnNW55WHJ1cnBWZndFQTRnRFRlTV9CM3ZHUVdxbnZDYmVLLThPdVo4VFpZNzlPQkJzT2tpaXlDTDRfVQ?oc=5",
+      "summary": "Young girl donates hamper to say thank you to Dudley officers West Midlands Police",
+      "publisher": "West Midlands Police",
+      "published": "2026-12-25T15:00:00+00:00",
+      "publishedDisplay": "25 Dec 2026"
+    },
+    {
+      "title": "West Midlands Police officers make special Christmas deliveries across region",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVZyekVmV1JGcHdFdnRDQkl1Ujc5aGlselhwWi02RzloRi1GOWxhTGtmdnJJRUZoU0dDaXhfQU40a2R5a20wVlVjaVZjR0pNeFgzdjdLajFQMnB5RTdTLVJBNnRHbWhiWFRTbnJyTEZXWC1oSlE2QzZ5Q2ljSHJsVmJaQk05ME5qSUIzNDd4MTN2eDhLN1ZFcFFVZnBUVldC?oc=5",
+      "summary": "West Midlands Police officers make special Christmas deliveries across region dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-25T13:17:27+00:00",
+      "publishedDisplay": "25 Dec 2026"
+    },
     {
       "title": "Meet the West Midlands Police puppy who helped save a woman and brings Christmas joy",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZnFlMm5OWHhJOGg5cE1FSTc2dWl6SkVfVlN3NTdNZUZrVXh0d2IxT2N6bUZaLVNsLTc3VW52U3VvX1Y3R3UxTTlOVkY5MlR3ZmxfdnZFN0tPTHhkd3haNzlGN2RfUEs1aDN5U3NUWnBoZ29EOVUwV3JOSzg2clJCZUtzS01VSjNlQXVwanJyQ3BfNVdnQmI1NWkxbEo?oc=5",
@@ -15,6 +39,14 @@
       "publisher": "dudleynews.co.uk",
       "published": "2026-12-25T09:27:36+00:00",
       "publishedDisplay": "25 Dec 2026"
+    },
+    {
+      "title": "Police want to identify man after boy seriously injured by car in Netherton, Dudley",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclYzS3kwdkxJX2gtQXNBTlJMQ3REVzZTLTlDZkFtaWE1VU9jY0gyMWNWUlZXV1l3ZGQ1SUJUOGhmWUNtNlJQTDBxWUIzY29Obk9rX3dfLUhwQkN6cE9Jd2RGQTVRWlZ5bmJCSU1jSHFOdUg3WHVhTlNjbndjb3k1clJBODZuSTZNWHlqTzQ4UHFHOHpRbWFUempKei1Jd1BWTHpTOFQxWFZyMVZDQ3VhTGhvT3NHbExvQm5LQjhMdWxMd0k?oc=5",
+      "summary": "Police want to identify man after boy seriously injured by car in Netherton, Dudley Rayo",
+      "publisher": "Rayo",
+      "published": "2026-12-23T21:42:28+00:00",
+      "publishedDisplay": "23 Dec 2026"
     },
     {
       "title": "Police hunt hit-and-run driver as Dudley crash leaves boy in hospital",
@@ -25,27 +57,11 @@
       "publishedDisplay": "23 Dec 2026"
     },
     {
-      "title": "Police want to identify man after boy seriously injured by car in Netherton, Dudley",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclYzS3kwdkxJX2gtQXNBTlJMQ3REVzZTLTlDZkFtaWE1VU9jY0gyMWNWUlZXV1l3ZGQ1SUJUOGhmWUNtNlJQTDBxWUIzY29Obk9rX3dfLUhwQkN6cE9Jd2RGQTVRWlZ5bmJCSU1jSHFOdUg3WHVhTlNjbndjb3k1clJBODZuSTZNWHlqTzQ4UHFHOHpRbWFUempKei1Jd1BWTHpTOFQxWFZyMVZDQ3VhTGhvT3NHbExvQm5LQjhMdWxMd0k?oc=5",
-      "summary": "Police want to identify man after boy seriously injured by car in Netherton, Dudley Rayo",
-      "publisher": "Rayo",
-      "published": "2026-12-23T10:14:42+00:00",
-      "publishedDisplay": "23 Dec 2026"
-    },
-    {
       "title": "Manhunt after car mounted kerb and hit teenager on busy Black Country road",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2tnRGlVUWJJdTBST0N6SFBOUTdQMU9kXzNZSkpWdFh4blcxdkZyTllPZGU0Y0o2NmM0RElXN1VQa2N2MnRZNFltdmVEOTZaYTZweFI1TzdQLWxURkhpQmZHdW5kT3NBdzJ5M1Eydm05WTFWXzVKZ1NMWG9nRmViNlBKS0RIQU51UUhrV0F6bmw1Zw?oc=5",
       "summary": "Manhunt after car mounted kerb and hit teenager on busy Black Country road dudleynews.co.uk",
       "publisher": "dudleynews.co.uk",
       "published": "2026-12-23T09:59:56+00:00",
-      "publishedDisplay": "23 Dec 2026"
-    },
-    {
-      "title": "Appeal after boy injured by car in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYjkxTXZkOEFGMWlJaDZSbkZqMjR0ZWQyVGtSWVZ5b0dzWGVtSFhhUlNCQVJLckZKaEgxeUJTSlBadDRVcFlWZE16SmdYMHZKS3NTSkUyY0tvNWpuc2tENHVTZXg0OXk4cWpoUnY2a0RreGdZWnYtQkRjQW8zSHB1R1dVaVN5V2FRQzFrTTJHWG1XdFBOdWxNdkMtMTB5Skh3QURVVGx3emNfY3NBTkhWamlKY2RJbF9xSkcyeA?oc=5",
-      "summary": "Appeal after boy injured by car in Dudley West Midlands Police",
-      "publisher": "West Midlands Police",
-      "published": "2026-12-23T09:00:00+00:00",
       "publishedDisplay": "23 Dec 2026"
     },
     {
@@ -70,22 +86,6 @@
       "summary": "Medics release statement after boy seriously hurt in Dudley hit-and-run dudleynews.co.uk",
       "publisher": "dudleynews.co.uk",
       "published": "2026-12-21T14:57:07+00:00",
-      "publishedDisplay": "21 Dec 2026"
-    },
-    {
-      "title": "Dudley man charged with dangerous driving after car driven wrong way down carriageway",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQzd0dGhxeXJxYzV0N19IOWxub2FMdlVsN09BeGpjdVp3OG84X2R4NUpreVlDN0FQOTRrM1dpTDVSZTBUWmpHVl82OV9fREo5S0QxTld3ZTJuWUNhclk2NVpXdG1iRm0ySmd2T0RPUVhpNy1xa3ZiSWFMMmlWd0Jfa3pPTlhyY2JYR3VEX2UxZUZjd0tTOG5YcXhwcUdlQdIBowFBVV95cUxOQzkyM0tsN3ZtekdPNm9rNmNHNEhkOVJVd1dQcXA1VVFwZ3JDenloRnE3a2lVc3dVdmpvVXJmUEVFZm5ib3NlSjhkNnJZM0h2MjRRZW9JSVJDM2tnOFdibUNmZE9sS1pQZnpTRWQxejZRUjAxNmJMR0QxLTZHWVhPb01rcThZU2h5WlpsY1hlcnB6OG9nYllCdDRjaXlLLWU1TFo4?oc=5",
-      "summary": "Dudley man charged with dangerous driving after car driven wrong way down carriageway Birmingham Live",
-      "publisher": "Birmingham Live",
-      "published": "2026-12-21T13:12:00+00:00",
-      "publishedDisplay": "21 Dec 2026"
-    },
-    {
-      "title": "Man arrested for high speeds down wrong side of a dual carriageway in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZnR2N0VtMHg0TjExdXdwQ1Q1R1h0VzdhenpKNTFSZUZSQkt5d1p2UTlCeEF6S1BBTV9kWXRIOXVHeGh4U1Q1QVE2SEtnTmN5dFM0ZlVrckx2X25aZ3RDckxzOGZRTVQzSXpmT2QtMnJKa1lpVlNBOS1Kc2U0M1dwUndlU0p0OThIeGx6XzFRWnlsWXhpb0NISktCQjlsWndjRGt3akhLTzZGUks2TUtSa2ZoYXBXWUVOczBnRQ?oc=5",
-      "summary": "Man arrested for high speeds down wrong side of a dual carriageway in Dudley Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-21T12:47:00+00:00",
       "publishedDisplay": "21 Dec 2026"
     }
   ]

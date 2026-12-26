@@ -4,11 +4,102 @@
   "source": "Dudley Council committee calendar",
   "sourceUrl": "https://www.dudley.gov.uk/council-community/council-meetings-and-decisions/",
   "status": "ok",
-  "retrieved": "2026-12-25T13:22:09.037240+00:00",
-  "retrievedDisplay": "25 December 2026, 13:22",
-  "lastAttempt": "2026-12-25T13:22:09.037240+00:00",
-  "items": [],
+  "retrieved": "2026-12-26T12:40:56.280374+00:00",
+  "retrievedDisplay": "26 December 2026, 12:40",
+  "lastAttempt": "2026-12-26T12:40:56.280374+00:00",
+  "items": [
+    {
+      "date": "2027-01-07",
+      "dateDisplay": "Thu 7 Jan",
+      "time": "6.00pm",
+      "title": "Taxis Committee",
+      "location": "Committee Room 2",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7226"
+    },
+    {
+      "date": "2027-01-11",
+      "dateDisplay": "Mon 11 Jan",
+      "time": "6.00pm",
+      "title": "Standards Committee",
+      "location": "Committee Room 3",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7217"
+    },
+    {
+      "date": "2027-01-14",
+      "dateDisplay": "Thu 14 Jan",
+      "time": "5.00pm",
+      "title": "Cabinet",
+      "location": "Committee Room 2",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7134"
+    },
+    {
+      "date": "2027-01-14",
+      "dateDisplay": "Thu 14 Jan",
+      "time": "6.30pm",
+      "title": "Council",
+      "location": "Council Chamber",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7265"
+    },
+    {
+      "date": "2027-01-18",
+      "dateDisplay": "Mon 18 Jan",
+      "time": "6.00pm",
+      "title": "Housing and Assets Scrutiny Committee",
+      "location": "Committee Room 2",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7182"
+    },
+    {
+      "date": "2027-01-19",
+      "dateDisplay": "Tue 19 Jan",
+      "time": "10.00am",
+      "title": "Licensing Sub-Committee 4",
+      "location": "Council Chamber",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7235"
+    },
+    {
+      "date": "2027-01-19",
+      "dateDisplay": "Tue 19 Jan",
+      "time": "6.00pm",
+      "title": "Children and Young People Scrutiny Committee",
+      "location": "Committee Room 2",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7142"
+    },
+    {
+      "date": "2027-01-20",
+      "dateDisplay": "Wed 20 Jan",
+      "time": "6.00pm",
+      "title": "Communities and Growth Scrutiny Committee",
+      "location": "Committee Room 2",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7152"
+    },
+    {
+      "date": "2027-01-21",
+      "dateDisplay": "Thu 21 Jan",
+      "time": "6.00pm",
+      "title": "Health and Adult Social Care Scrutiny Committee",
+      "location": "Council Chamber",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7177"
+    },
+    {
+      "date": "2027-01-25",
+      "dateDisplay": "Mon 25 Jan",
+      "time": "6.00pm",
+      "title": "Core Business Scrutiny Committee",
+      "location": "Council Chamber",
+      "url": "https://dudley.cmis.uk.com/Meetings.aspx",
+      "key": "7157"
+    }
+  ],
   "system": "CMIS",
   "calendarUrl": "https://dudley.cmis.uk.com/Meetings.aspx",
-  "note": "No meetings are listed for the next 30 days."
+  "note": ""
 }
