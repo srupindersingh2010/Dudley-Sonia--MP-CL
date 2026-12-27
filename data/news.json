@@ -4,9 +4,9 @@
   "source": "RSS feeds (see list)",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-26T12:40:56.280374+00:00",
-  "retrievedDisplay": "26 December 2026, 12:40",
-  "lastAttempt": "2026-12-26T12:40:56.280374+00:00",
+  "retrieved": "2026-12-27T12:53:21.844343+00:00",
+  "retrievedDisplay": "27 December 2026, 12:53",
+  "lastAttempt": "2026-12-27T12:53:21.844343+00:00",
   "items": [
     {
       "title": "Sonia Kumar urges Dudley Council to rethink restructure of housing support services",
@@ -25,15 +25,6 @@
       "published": "2026-12-22T05:30:00+00:00",
       "publishedDisplay": "22 Dec 2026",
       "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "‘It’s marvellous news’: Tears of joy as Poundland saved from collapse with sale deal",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEtxSk1raFBtZVM3Nzk1UkRiTURJZ2RqT1g1Ykp2ZTRGWnlMM2lVamE5VW1pWFYtenNOSGo2ZEY2aVo2bm4tUi1DS0xfUWhqV1RQLWRRNXNyWl9obHpfRFFLZi16dGxTdFpna1hNeGF4SDVLa0tpVGJ5amphaGdyMWJieWFJNkx5Y2xsMEwxWHQxb2lNblo0RHJkd00yb3A1dEdlQjhyVQ?oc=5",
-      "summary": "‘It’s marvellous news’: Tears of joy as Poundland saved from collapse with sale deal Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-17T08:00:00+00:00",
-      "publishedDisplay": "17 Dec 2026",
-      "feed": "Google News – Dudley MP"
     },
     {
       "title": "Sonia Kumar Column December 16",
@@ -141,6 +132,15 @@
       "publisher": "Express and Star",
       "published": "2026-11-27T08:00:00+00:00",
       "publishedDisplay": "27 Nov 2026",
+      "feed": "Google News – Dudley MP"
+    },
+    {
+      "title": "MP calls for Dudley’s under-fire council leader to resign as pressure mounts",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVGxmQVNqRnBQbjc5Z3dPajQxZlVpQXk3NTRkNk5WQ3hnRjFXdG02ZFV3eE1vRGM1REhmOUZDNU9VTUdNYjYxZ1ExVE1DaDJNT1RlWVBIOXhCeXlHLVM4M1FIblJBbUtEdEtPNURwMTFoeU5WV1ZoWkU3TzFaY0RWdTFPTXlrSmVhaEFJdTYtOThhRjNiZUloWlVKd04wYnlPb3JYS1Uwc0hkOUNVVUFzMjlObEhRdzNVTXc4?oc=5",
+      "summary": "MP calls for Dudley’s under-fire council leader to resign as pressure mounts Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-11-26T08:00:00+00:00",
+      "publishedDisplay": "26 Nov 2026",
       "feed": "Google News – Dudley MP"
     }
   ],

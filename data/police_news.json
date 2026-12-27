@@ -4,15 +4,23 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-26T12:40:56.280374+00:00",
-  "retrievedDisplay": "26 December 2026, 12:40",
-  "lastAttempt": "2026-12-26T12:40:56.280374+00:00",
+  "retrieved": "2026-12-27T12:53:21.844343+00:00",
+  "retrievedDisplay": "27 December 2026, 12:53",
+  "lastAttempt": "2026-12-27T12:53:21.844343+00:00",
   "items": [
     {
+      "title": "Police issue update on major disorder in Sedgley on Christmas Eve - arrests made and officers assaulted",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWlBZmF3RzdoekZCRTdYbXJRQ01VQm1ITkdnc1RGTjF0S3p6WENUd1pRMDB3d21vUHNTNUdUYnpJOFBSdUJWQUFxaFg4dDZyczRXU21KZDJuYmpHdzNVeGtCTXRCTm9kUndseTkxd29naFBIU01HVVFJOC1hWHlwX2F2UUFTVHZxYS1iOTlnSERqT1Z0cUlBVzZlUE5IeWpLNXVCR0NTOVBPeEtqMkE?oc=5",
+      "summary": "Police issue update on major disorder in Sedgley on Christmas Eve - arrests made and officers assaulted Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-27T12:52:00+00:00",
+      "publishedDisplay": "27 Dec 2026"
+    },
+    {
       "title": "Girl, 10, surprises Dudley police officers with heartwarming Christmas gesture",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFhST21ZMjJYWEhNUlNkdWt2ZGdrQXVHcFB2MFlnV0htTy1EUlhkT1BEYmctakZVOUcxSXRKT1RQQW4yVWJWcGlCRDZ2eGVGYXZMUzVNaTlNZm85dTgxbGpNVzgtNTlMWnJsTS1idHlmTG1BOGYyN3hwcjVQdU82cFFUVVhqQ21WUVBsOEN0aGdoQUFHOEZv?oc=5",
-      "summary": "Girl, 10, surprises Dudley police officers with heartwarming Christmas gesture dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcFlJYjlzSDI3RlVxUDBjSGVJOWRWREdUblFGR3FsdjVmbktQVmNMazJjdXZUNjVUVVJWQTI0VHFjRzg4NDhVSVhXUHNuREs1bV9YSkd2VFhlak56ajJzU3lmc0o2MFBjV0RBUFVzZVVxR2xqclhGMDM1dTUtNzFVRFBmbTBkTEF2Nmp6aHJ4T3l5UDljWE5NNnpOYkc?oc=5",
+      "summary": "Girl, 10, surprises Dudley police officers with heartwarming Christmas gesture https://www.birmingham-now.co.uk/",
+      "publisher": "https://www.birmingham-now.co.uk/",
       "published": "2026-12-25T15:24:27+00:00",
       "publishedDisplay": "25 Dec 2026"
     },
@@ -41,19 +49,19 @@
       "publishedDisplay": "25 Dec 2026"
     },
     {
-      "title": "Police want to identify man after boy seriously injured by car in Netherton, Dudley",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclYzS3kwdkxJX2gtQXNBTlJMQ3REVzZTLTlDZkFtaWE1VU9jY0gyMWNWUlZXV1l3ZGQ1SUJUOGhmWUNtNlJQTDBxWUIzY29Obk9rX3dfLUhwQkN6cE9Jd2RGQTVRWlZ5bmJCSU1jSHFOdUg3WHVhTlNjbndjb3k1clJBODZuSTZNWHlqTzQ4UHFHOHpRbWFUempKei1Jd1BWTHpTOFQxWFZyMVZDQ3VhTGhvT3NHbExvQm5LQjhMdWxMd0k?oc=5",
-      "summary": "Police want to identify man after boy seriously injured by car in Netherton, Dudley Rayo",
-      "publisher": "Rayo",
-      "published": "2026-12-23T21:42:28+00:00",
-      "publishedDisplay": "23 Dec 2026"
-    },
-    {
       "title": "Police hunt hit-and-run driver as Dudley crash leaves boy in hospital",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNckNFUUJlR0k2RVhvUzRFQVc5RUJqQjFCT2ljVVJYVUMtaGxxZmFqVjJoMmV0WWN1R0c1SnFybEpXQ2RBQ1ZMN2NOd2tqc1U1TDdvLWVBc3N5VUtkNDM3aW9XMXJxSXMtS3NiSHd6V3hLMzQyZTlOTXByeVctSkVsSmp1RG5UN3JYMklEMUIxTVLSAZYBQVVfeXFMT05WTWUyU0VMcVZBa3JrMmQ1bWRWRlhyQzh2d08zdzBZSklLQ1BDUzd3OXhtbzdUdWpFMmp0NVMyYTg5TnYwSWZaSUdNVW91SnNCMHhJY0h2Qkp2aDFmOTlPdWJiaUNtSTNwcll5WkxQRm1hYUV6NDRSci1ramNLVGx0cmFEbkF3SDhRS1Z1N2dCaUUtUzh3?oc=5",
       "summary": "Police hunt hit-and-run driver as Dudley crash leaves boy in hospital Birmingham Live",
       "publisher": "Birmingham Live",
       "published": "2026-12-23T10:18:00+00:00",
+      "publishedDisplay": "23 Dec 2026"
+    },
+    {
+      "title": "Police want to identify man after boy seriously injured by car in Netherton, Dudley",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclYzS3kwdkxJX2gtQXNBTlJMQ3REVzZTLTlDZkFtaWE1VU9jY0gyMWNWUlZXV1l3ZGQ1SUJUOGhmWUNtNlJQTDBxWUIzY29Obk9rX3dfLUhwQkN6cE9Jd2RGQTVRWlZ5bmJCSU1jSHFOdUg3WHVhTlNjbndjb3k1clJBODZuSTZNWHlqTzQ4UHFHOHpRbWFUempKei1Jd1BWTHpTOFQxWFZyMVZDQ3VhTGhvT3NHbExvQm5LQjhMdWxMd0k?oc=5",
+      "summary": "Police want to identify man after boy seriously injured by car in Netherton, Dudley Rayo",
+      "publisher": "Rayo",
+      "published": "2026-12-23T10:14:42+00:00",
       "publishedDisplay": "23 Dec 2026"
     },
     {
@@ -65,12 +73,12 @@
       "publishedDisplay": "23 Dec 2026"
     },
     {
-      "title": "Teenagers arrested on suspicion of vehicle crime in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMTm1CbVZYUEdiVzZlaUFIZG1UYkZFMEp0c0lNX1pZemV2Rzg1ckl2a2ctLWY4azRaSUlMbGFiN2l5R3M4VTdfNUtDLVV2aWxuMVlQelFnMjNwM1U2ekZRMXhXamFGci1XTmZqSFpzYw?oc=5",
-      "summary": "Teenagers arrested on suspicion of vehicle crime in Dudley Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-22T14:58:00+00:00",
-      "publishedDisplay": "22 Dec 2026"
+      "title": "Appeal after boy injured by car in Dudley",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYjkxTXZkOEFGMWlJaDZSbkZqMjR0ZWQyVGtSWVZ5b0dzWGVtSFhhUlNCQVJLckZKaEgxeUJTSlBadDRVcFlWZE16SmdYMHZKS3NTSkUyY0tvNWpuc2tENHVTZXg0OXk4cWpoUnY2a0RreGdZWnYtQkRjQW8zSHB1R1dVaVN5V2FRQzFrTTJHWG1XdFBOdWxNdkMtMTB5Skh3QURVVGx3emNfY3NBTkhWamlKY2RJbF9xSkcyeA?oc=5",
+      "summary": "Appeal after boy injured by car in Dudley West Midlands Police",
+      "publisher": "West Midlands Police",
+      "published": "2026-12-23T09:00:00+00:00",
+      "publishedDisplay": "23 Dec 2026"
     },
     {
       "title": "Two 15-year-old boys arrested after reports of youths trying to steal car in Dudley",
@@ -79,14 +87,6 @@
       "publisher": "dudleynews.co.uk",
       "published": "2026-12-22T14:03:08+00:00",
       "publishedDisplay": "22 Dec 2026"
-    },
-    {
-      "title": "Medics release statement after boy seriously hurt in Dudley hit-and-run",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXZFdDBRRjk5QXNaa0NUM2xRZ3lUSmttVVp2Vk9iY1VhTXpmRTVyM3BxQzhUU3I2NUl6bkU2MmV2NEZfWjJ5WUxBc3oyWWsxMTFraTduT0JXdWxTX0tJcXM0OWNNQm5qT1hnY19ZcDBmWkhfRF9qN0dPa3BMQU9GSUVWRGJEay04OUpQVmhhaw?oc=5",
-      "summary": "Medics release statement after boy seriously hurt in Dudley hit-and-run dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-21T14:57:07+00:00",
-      "publishedDisplay": "21 Dec 2026"
     }
   ]
 }
