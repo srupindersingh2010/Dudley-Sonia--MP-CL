@@ -4,10 +4,42 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-27T12:53:21.844343+00:00",
-  "retrievedDisplay": "27 December 2026, 12:53",
-  "lastAttempt": "2026-12-27T12:53:21.844343+00:00",
+  "retrieved": "2026-12-28T15:56:24.446205+00:00",
+  "retrievedDisplay": "28 December 2026, 15:56",
+  "lastAttempt": "2026-12-28T15:56:24.446205+00:00",
   "items": [
+    {
+      "title": "Missing woman believed to have travelled to Dudley as residents urged to call 999",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZjgyekxvV3hXcEx6R1JTWEROVEpxQ3lfRHdsQUlJTGRsNzhnd1BxRWRWMHliZ1pvTDNJUGhQenRJZUp5SU5DZXMySkZnUUluS1VyTUQ4dW5EYUhxRURtamh2a2dSOFU2dnI4VmVKSXhEd2RfTGtCd1B0S09ZRFdMdm90a1hPVEU4WGVyODQ5U1lFZw?oc=5",
+      "summary": "Missing woman believed to have travelled to Dudley as residents urged to call 999 Stourbridge News",
+      "publisher": "Stourbridge News",
+      "published": "2026-12-28T12:25:26+00:00",
+      "publishedDisplay": "28 Dec 2026"
+    },
+    {
+      "title": "Shocking figures reveal scale of dangerous driving on West Midlands roads",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzFVM0RWQnNwbV9iZ2U2N0tCdjVqWXk0S2p0Ukw2TmZWWjM5TTdYWkVRUF9mbXNBLVBkTTJzUkdvQ2ZpcGJaTmNqM2tkTlBIeVRrT05aRWxRb1RwS1hVc2hpYXZ0ZkFneUxWck1feFpxOGJuWV8xaVZQcHc2RDY0dklpZFRoc1VzSlZuQVQ4ZUItalhHWVprcmJuR0Q?oc=5",
+      "summary": "Shocking figures reveal scale of dangerous driving on West Midlands roads dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-28T06:00:00+00:00",
+      "publishedDisplay": "28 Dec 2026"
+    },
+    {
+      "title": "Man jailed after ‘bag of guns’ found in Sedgley communal gardens including double-barrelled shotgun",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2pjZEN6ZC1wQlBOb2t5bHJxMUc3bEhBMHkySzJySE9mRGc3SnQwQWQ4QUZDTi00d1AyU3JBak12dmhRcUo3RE94bXhaVlgtWGlIREdMM2ljQ2hGWjJJbWtNM1EzTUpLZVNQZ3c0OEEwcmxWX2Nzd2pmaWs3cGdDUmhVaFd6QUhfMk9fcEpTNDNZNDVCZ1dN?oc=5",
+      "summary": "Man jailed after ‘bag of guns’ found in Sedgley communal gardens including double-barrelled shotgun Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-27T15:47:00+00:00",
+      "publishedDisplay": "27 Dec 2026"
+    },
+    {
+      "title": "Man jailed after bag of guns recovered in Sedgley",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObVNhcXhPTlJYNVBaZzN3aUIxZ1JzandyeUxkalM3VkF0S2VXR3VycUw0dGc3REFIS2lMaU13TkExdHRlTFVVUl9wWUFmUVI5ZnUxZEhSZWk5RmNPZ0wxcU1rYVlVUnlDTWVJaldXMEZ2dUI2Z1ZzZjlVZi1uLUlQZjM5ZS04RFFhTjNkVW82WWtKS2hrdWR2NnhNMHlxNXpaM0RGZms3Xzl0bVdxcnAtdjhyREpBRXM5cjMtR0xod3JzRElreElF?oc=5",
+      "summary": "Man jailed after bag of guns recovered in Sedgley West Midlands Police",
+      "publisher": "West Midlands Police",
+      "published": "2026-12-27T15:00:00+00:00",
+      "publishedDisplay": "27 Dec 2026"
+    },
     {
       "title": "Police issue update on major disorder in Sedgley on Christmas Eve - arrests made and officers assaulted",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWlBZmF3RzdoekZCRTdYbXJRQ01VQm1ITkdnc1RGTjF0S3p6WENUd1pRMDB3d21vUHNTNUdUYnpJOFBSdUJWQUFxaFg4dDZyczRXU21KZDJuYmpHdzNVeGtCTXRCTm9kUndseTkxd29naFBIU01HVVFJOC1hWHlwX2F2UUFTVHZxYS1iOTlnSERqT1Z0cUlBVzZlUE5IeWpLNXVCR0NTOVBPeEtqMkE?oc=5",
@@ -49,44 +81,12 @@
       "publishedDisplay": "25 Dec 2026"
     },
     {
-      "title": "Police hunt hit-and-run driver as Dudley crash leaves boy in hospital",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNckNFUUJlR0k2RVhvUzRFQVc5RUJqQjFCT2ljVVJYVUMtaGxxZmFqVjJoMmV0WWN1R0c1SnFybEpXQ2RBQ1ZMN2NOd2tqc1U1TDdvLWVBc3N5VUtkNDM3aW9XMXJxSXMtS3NiSHd6V3hLMzQyZTlOTXByeVctSkVsSmp1RG5UN3JYMklEMUIxTVLSAZYBQVVfeXFMT05WTWUyU0VMcVZBa3JrMmQ1bWRWRlhyQzh2d08zdzBZSklLQ1BDUzd3OXhtbzdUdWpFMmp0NVMyYTg5TnYwSWZaSUdNVW91SnNCMHhJY0h2Qkp2aDFmOTlPdWJiaUNtSTNwcll5WkxQRm1hYUV6NDRSci1ramNLVGx0cmFEbkF3SDhRS1Z1N2dCaUUtUzh3?oc=5",
-      "summary": "Police hunt hit-and-run driver as Dudley crash leaves boy in hospital Birmingham Live",
-      "publisher": "Birmingham Live",
-      "published": "2026-12-23T10:18:00+00:00",
-      "publishedDisplay": "23 Dec 2026"
-    },
-    {
       "title": "Police want to identify man after boy seriously injured by car in Netherton, Dudley",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclYzS3kwdkxJX2gtQXNBTlJMQ3REVzZTLTlDZkFtaWE1VU9jY0gyMWNWUlZXV1l3ZGQ1SUJUOGhmWUNtNlJQTDBxWUIzY29Obk9rX3dfLUhwQkN6cE9Jd2RGQTVRWlZ5bmJCSU1jSHFOdUg3WHVhTlNjbndjb3k1clJBODZuSTZNWHlqTzQ4UHFHOHpRbWFUempKei1Jd1BWTHpTOFQxWFZyMVZDQ3VhTGhvT3NHbExvQm5LQjhMdWxMd0k?oc=5",
       "summary": "Police want to identify man after boy seriously injured by car in Netherton, Dudley Rayo",
       "publisher": "Rayo",
-      "published": "2026-12-23T10:14:42+00:00",
+      "published": "2026-12-23T21:42:28+00:00",
       "publishedDisplay": "23 Dec 2026"
-    },
-    {
-      "title": "Manhunt after car mounted kerb and hit teenager on busy Black Country road",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2tnRGlVUWJJdTBST0N6SFBOUTdQMU9kXzNZSkpWdFh4blcxdkZyTllPZGU0Y0o2NmM0RElXN1VQa2N2MnRZNFltdmVEOTZaYTZweFI1TzdQLWxURkhpQmZHdW5kT3NBdzJ5M1Eydm05WTFWXzVKZ1NMWG9nRmViNlBKS0RIQU51UUhrV0F6bmw1Zw?oc=5",
-      "summary": "Manhunt after car mounted kerb and hit teenager on busy Black Country road dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-23T09:59:56+00:00",
-      "publishedDisplay": "23 Dec 2026"
-    },
-    {
-      "title": "Appeal after boy injured by car in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYjkxTXZkOEFGMWlJaDZSbkZqMjR0ZWQyVGtSWVZ5b0dzWGVtSFhhUlNCQVJLckZKaEgxeUJTSlBadDRVcFlWZE16SmdYMHZKS3NTSkUyY0tvNWpuc2tENHVTZXg0OXk4cWpoUnY2a0RreGdZWnYtQkRjQW8zSHB1R1dVaVN5V2FRQzFrTTJHWG1XdFBOdWxNdkMtMTB5Skh3QURVVGx3emNfY3NBTkhWamlKY2RJbF9xSkcyeA?oc=5",
-      "summary": "Appeal after boy injured by car in Dudley West Midlands Police",
-      "publisher": "West Midlands Police",
-      "published": "2026-12-23T09:00:00+00:00",
-      "publishedDisplay": "23 Dec 2026"
-    },
-    {
-      "title": "Two 15-year-old boys arrested after reports of youths trying to steal car in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS2o3VmpNcWJsSW5HUzMtMGk2SjRmQlpxaERqTU9qdzZJTG40LTJEczZCaFFaRjVnVmZRWXFoMTNvQm11VmJDZ0x2aEtYU0JZOF9USGxVQWVuVkZELUdfLU01MVItRjVpNmxRWUUxdl9LZlktSWgxVVl5ZGlvTUZsanhWWDlWNlF2VjJCdjBBazJJRDctY0ZTM1VpYl8?oc=5",
-      "summary": "Two 15-year-old boys arrested after reports of youths trying to steal car in Dudley dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-22T14:03:08+00:00",
-      "publishedDisplay": "22 Dec 2026"
     }
   ]
 }
