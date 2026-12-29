@@ -4,16 +4,32 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-28T15:56:24.446205+00:00",
-  "retrievedDisplay": "28 December 2026, 15:56",
-  "lastAttempt": "2026-12-28T15:56:24.446205+00:00",
+  "retrieved": "2026-12-29T14:45:26.904518+00:00",
+  "retrievedDisplay": "29 December 2026, 14:45",
+  "lastAttempt": "2026-12-29T14:45:26.904518+00:00",
   "items": [
     {
+      "title": "Manhunt after elderly cash point users targeted by fraudsters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVpQU21FbmpvSDVzU19EMnJKRHl0X3NyQkhoQmZRN3JNUExXZ1oxUGdISWRqbVd2ckRpbnJGTlJZbF95Vy01MmIxWWVLY0NrdHFUazQ2dlJOZ3JybE05WDZtSDdJSTE4Nk56NkpBV2swZEJtYld4NEg1ajI2NEl3UWVmS2drdXZVeTNyblFZRlRobG55NVNQeC1aemE?oc=5",
+      "summary": "Manhunt after elderly cash point users targeted by fraudsters dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-28T17:24:48+00:00",
+      "publishedDisplay": "28 Dec 2026"
+    },
+    {
       "title": "Missing woman believed to have travelled to Dudley as residents urged to call 999",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZjgyekxvV3hXcEx6R1JTWEROVEpxQ3lfRHdsQUlJTGRsNzhnd1BxRWRWMHliZ1pvTDNJUGhQenRJZUp5SU5DZXMySkZnUUluS1VyTUQ4dW5EYUhxRURtamh2a2dSOFU2dnI4VmVKSXhEd2RfTGtCd1B0S09ZRFdMdm90a1hPVEU4WGVyODQ5U1lFZw?oc=5",
-      "summary": "Missing woman believed to have travelled to Dudley as residents urged to call 999 Stourbridge News",
-      "publisher": "Stourbridge News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbElHUHhsTTV5bjhQX1VzdjZMckRpREE3T2tUSjFiM0cwWDE3Ynp5ci1lQW1vQmhRTzZLNkZmam9ZLUlRSUhXdm5GQ1JnS1FPOVdYb0d1RlhFbnh1bVJCM1J2WGtUYTBJVkZobzFCdXZfTXp3Q2NBWFBLaDU2VFYxbGZ3ZlBkaWR1MDFz?oc=5",
+      "summary": "Missing woman believed to have travelled to Dudley as residents urged to call 999 dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
       "published": "2026-12-28T12:25:26+00:00",
+      "publishedDisplay": "28 Dec 2026"
+    },
+    {
+      "title": "Update on Brierley Hill foundry fire",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnltWkhIYjQ5Qy1nZWp4MVdwcXViXzJrbzR0VnZZVjdBeTk2bXdkOHRqUF9lLTJRc0ZwNWxBRlhDLTZZaFRwQWJ5QTZBenQ0WnhOUEhab1lfeF9OZE0zQTIwTzBrb0lEdmN2ek5QcUFUcy1XYUg3STdEYlJ4ZUh4b3Q5SHM?oc=5",
+      "summary": "Update on Brierley Hill foundry fire Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-28T12:20:00+00:00",
       "publishedDisplay": "28 Dec 2026"
     },
     {
@@ -41,6 +57,14 @@
       "publishedDisplay": "27 Dec 2026"
     },
     {
+      "title": "Tesco chocolate thief threatened to stab staff with screwdriver at Dudley store",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV0Q0cGZSQldVcy1ISVdidEs3SzhBUklnUFc0ZHphMFliaGp3aThSRXJiUUFZUV9FNV9BRGdkcnEwSTRYamxQUzZ5ejhmZHRHeDAtLTVudGJrUkh0S1M2amo0Yi04OVNKV2xhV2V3NUJmS2lRQnAwX3RpUkxlR2k0NG5FYWFZUFR1bzhHSkh0UEFMaTVmcU1nX9IBngFBVV95cUxOOUNkbnZjOEkxR2ZRaFdhZWhVU3dkMkY1Q0hldWl2NkxJbnBYVWxoWF9kNURaX2lpMWhBNU1ESTMtZzJFUmd4WTFSZVZSMWsycm5reGpudW1pYlpVem92cVNVay1PeUE5dDZENm8xV1JzZUFTck1JQjB2N3dVeHBxU183SEJYcVdPMVhlSzVHV0RCczBUZ1BkVEk0SU5NQQ?oc=5",
+      "summary": "Tesco chocolate thief threatened to stab staff with screwdriver at Dudley store Birmingham Live",
+      "publisher": "Birmingham Live",
+      "published": "2026-12-27T12:54:00+00:00",
+      "publishedDisplay": "27 Dec 2026"
+    },
+    {
       "title": "Police issue update on major disorder in Sedgley on Christmas Eve - arrests made and officers assaulted",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWlBZmF3RzdoekZCRTdYbXJRQ01VQm1ITkdnc1RGTjF0S3p6WENUd1pRMDB3d21vUHNTNUdUYnpJOFBSdUJWQUFxaFg4dDZyczRXU21KZDJuYmpHdzNVeGtCTXRCTm9kUndseTkxd29naFBIU01HVVFJOC1hWHlwX2F2UUFTVHZxYS1iOTlnSERqT1Z0cUlBVzZlUE5IeWpLNXVCR0NTOVBPeEtqMkE?oc=5",
       "summary": "Police issue update on major disorder in Sedgley on Christmas Eve - arrests made and officers assaulted Express and Star",
@@ -50,18 +74,10 @@
     },
     {
       "title": "Girl, 10, surprises Dudley police officers with heartwarming Christmas gesture",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcFlJYjlzSDI3RlVxUDBjSGVJOWRWREdUblFGR3FsdjVmbktQVmNMazJjdXZUNjVUVVJWQTI0VHFjRzg4NDhVSVhXUHNuREs1bV9YSkd2VFhlak56ajJzU3lmc0o2MFBjV0RBUFVzZVVxR2xqclhGMDM1dTUtNzFVRFBmbTBkTEF2Nmp6aHJ4T3l5UDljWE5NNnpOYkc?oc=5",
-      "summary": "Girl, 10, surprises Dudley police officers with heartwarming Christmas gesture https://www.birmingham-now.co.uk/",
-      "publisher": "https://www.birmingham-now.co.uk/",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFhST21ZMjJYWEhNUlNkdWt2ZGdrQXVHcFB2MFlnV0htTy1EUlhkT1BEYmctakZVOUcxSXRKT1RQQW4yVWJWcGlCRDZ2eGVGYXZMUzVNaTlNZm85dTgxbGpNVzgtNTlMWnJsTS1idHlmTG1BOGYyN3hwcjVQdU82cFFUVVhqQ21WUVBsOEN0aGdoQUFHOEZv?oc=5",
+      "summary": "Girl, 10, surprises Dudley police officers with heartwarming Christmas gesture dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
       "published": "2026-12-25T15:24:27+00:00",
-      "publishedDisplay": "25 Dec 2026"
-    },
-    {
-      "title": "Young girl donates hamper to say thank you to Dudley officers",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZGZmbHdDV2NuMlU1dURiclZ1UmlmSzY5T1IxUTZZbV83cjhyc0Z3MTRpZXpXamJ6UzhVcmNOVW9MYmg2R3FSSWlXQzJyckVNYjhtMkc0d1l2QWhqckE4S0VzUnkybmZ5QTVZTDU3Z3ZBNEM0VVdPb0doVnFaNnBnSkZpdlFyRDRUQkpyYU9COW1rcGd2bGdDU1YyTUxnNW55WHJ1cnBWZndFQTRnRFRlTV9CM3ZHUVdxbnZDYmVLLThPdVo4VFpZNzlPQkJzT2tpaXlDTDRfVQ?oc=5",
-      "summary": "Young girl donates hamper to say thank you to Dudley officers West Midlands Police",
-      "publisher": "West Midlands Police",
-      "published": "2026-12-25T15:00:00+00:00",
       "publishedDisplay": "25 Dec 2026"
     },
     {
@@ -71,22 +87,6 @@
       "publisher": "dudleynews.co.uk",
       "published": "2026-12-25T13:17:27+00:00",
       "publishedDisplay": "25 Dec 2026"
-    },
-    {
-      "title": "Meet the West Midlands Police puppy who helped save a woman and brings Christmas joy",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZnFlMm5OWHhJOGg5cE1FSTc2dWl6SkVfVlN3NTdNZUZrVXh0d2IxT2N6bUZaLVNsLTc3VW52U3VvX1Y3R3UxTTlOVkY5MlR3ZmxfdnZFN0tPTHhkd3haNzlGN2RfUEs1aDN5U3NUWnBoZ29EOVUwV3JOSzg2clJCZUtzS01VSjNlQXVwanJyQ3BfNVdnQmI1NWkxbEo?oc=5",
-      "summary": "Meet the West Midlands Police puppy who helped save a woman and brings Christmas joy dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-25T09:27:36+00:00",
-      "publishedDisplay": "25 Dec 2026"
-    },
-    {
-      "title": "Police want to identify man after boy seriously injured by car in Netherton, Dudley",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclYzS3kwdkxJX2gtQXNBTlJMQ3REVzZTLTlDZkFtaWE1VU9jY0gyMWNWUlZXV1l3ZGQ1SUJUOGhmWUNtNlJQTDBxWUIzY29Obk9rX3dfLUhwQkN6cE9Jd2RGQTVRWlZ5bmJCSU1jSHFOdUg3WHVhTlNjbndjb3k1clJBODZuSTZNWHlqTzQ4UHFHOHpRbWFUempKei1Jd1BWTHpTOFQxWFZyMVZDQ3VhTGhvT3NHbExvQm5LQjhMdWxMd0k?oc=5",
-      "summary": "Police want to identify man after boy seriously injured by car in Netherton, Dudley Rayo",
-      "publisher": "Rayo",
-      "published": "2026-12-23T21:42:28+00:00",
-      "publishedDisplay": "23 Dec 2026"
     }
   ]
 }

@@ -4,10 +4,134 @@
   "source": "UK Parliament What's On",
   "sourceUrl": "https://whatson.parliament.uk/commons/",
   "status": "ok",
-  "retrieved": "2026-12-28T15:56:24.446205+00:00",
-  "retrievedDisplay": "28 December 2026, 15:56",
-  "lastAttempt": "2026-12-28T15:56:24.446205+00:00",
-  "days": [],
-  "count": 0,
-  "note": "No Commons business is listed for the next 7 days (the House may be in recess)."
+  "retrieved": "2026-12-29T14:45:26.904518+00:00",
+  "retrievedDisplay": "29 December 2026, 14:45",
+  "lastAttempt": "2026-12-29T14:45:26.904518+00:00",
+  "days": [
+    {
+      "date": "2027-01-05",
+      "display": "Tuesday 5 January",
+      "events": [
+        {
+          "date": "2027-01-05",
+          "time": "",
+          "category": "Ten Minute Rule Motion",
+          "type": "Main Chamber",
+          "title": "Public data licensing",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "",
+          "category": "General debate",
+          "type": "Main Chamber",
+          "title": "AI and Cyber Resilience",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "",
+          "category": "Motion on behalf of the Committee of Selection",
+          "type": "Main Chamber",
+          "title": "Joint Committee on the National Security Strategy",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "",
+          "category": "Adjournment",
+          "type": "Main Chamber",
+          "title": "Broadband coverage in Didcot and Wantage constituency",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "11:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Government support for homeowners impacted by restrictive covenants owned by Asset Invest",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "13:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Support for small and medium-sized enterprises in Cheadle",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "14:00",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "14:30",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "14:30",
+          "category": "Oral questions",
+          "type": "Main Chamber",
+          "title": "Energy Security and Net Zero (including Topical Questions)",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "16:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Impact of mandatory advice and guidance on patients",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "17:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "18:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Government support for access to sport in Bracknell Forest",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "18:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Attendance enforcement and children with special educational needs",
+          "location": "",
+          "involvesMp": false
+        }
+      ]
+    }
+  ],
+  "count": 13,
+  "note": ""
 }
