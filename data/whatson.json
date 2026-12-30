@@ -4,9 +4,9 @@
   "source": "UK Parliament What's On",
   "sourceUrl": "https://whatson.parliament.uk/commons/",
   "status": "ok",
-  "retrieved": "2026-12-29T14:45:26.904518+00:00",
-  "retrievedDisplay": "29 December 2026, 14:45",
-  "lastAttempt": "2026-12-29T14:45:26.904518+00:00",
+  "retrieved": "2026-12-30T13:53:36.966028+00:00",
+  "retrievedDisplay": "30 December 2026, 13:53",
+  "lastAttempt": "2026-12-30T13:53:36.966028+00:00",
   "days": [
     {
       "date": "2027-01-05",
@@ -60,6 +60,15 @@
         {
           "date": "2027-01-05",
           "time": "13:00",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-05",
+          "time": "13:00",
           "category": "Westminster Hall debate",
           "type": "Westminster Hall",
           "title": "Support for small and medium-sized enterprises in Cheadle",
@@ -69,7 +78,7 @@
         {
           "date": "2027-01-05",
           "time": "14:00",
-          "category": "Private Meeting",
+          "category": "Oral evidence",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
           "location": "TBC",
@@ -130,8 +139,158 @@
           "involvesMp": false
         }
       ]
+    },
+    {
+      "date": "2027-01-06",
+      "display": "Wednesday 6 January",
+      "events": [
+        {
+          "date": "2027-01-06",
+          "time": "",
+          "category": "Ten Minute Rule Motion",
+          "type": "Main Chamber",
+          "title": "Street motor racing (prohibition)",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "",
+          "category": "Consideration of Lords amendments",
+          "type": "Main Chamber",
+          "title": "Courts and Tribunals Bill",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "",
+          "category": "Adjournment",
+          "type": "Main Chamber",
+          "title": "Antisocial behaviour in Ealing Southall constituency",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "09:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "09:30",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "09:30",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "09:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Role of youth workers in reducing levels of people not in education, employment or training",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "11:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Potential merits of a national health plan for arthritis",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "11:30",
+          "category": "Oral questions",
+          "type": "Main Chamber",
+          "title": "Attorney General’s Office",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "12:00",
+          "category": "Prime Minister's Question Time",
+          "type": "Main Chamber",
+          "title": "Main Chamber",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "13:45",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "14:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "14:30",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "TBC",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "14:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Implementation of the animal welfare strategy for England",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "16:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Economic growth and inward investment in Northern Ireland",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "16:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Lessons from the war in Ukraine",
+          "location": "",
+          "involvesMp": false
+        }
+      ]
     }
   ],
-  "count": 13,
+  "count": 30,
   "note": ""
 }

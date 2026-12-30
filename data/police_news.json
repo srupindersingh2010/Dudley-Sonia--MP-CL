@@ -4,10 +4,50 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-29T14:45:26.904518+00:00",
-  "retrievedDisplay": "29 December 2026, 14:45",
-  "lastAttempt": "2026-12-29T14:45:26.904518+00:00",
+  "retrieved": "2026-12-30T13:53:36.966028+00:00",
+  "retrievedDisplay": "30 December 2026, 13:53",
+  "lastAttempt": "2026-12-30T13:53:36.966028+00:00",
   "items": [
+    {
+      "title": "Man jailed after bag of guns found in gardens",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Fd0drZnNaelpfUzFWeDlySXdTVU91U09PUG1MbGlLY2prY0JYSUozU2hVZ0xTLTluRlRxRUZ2ZjVlSnVYSi1JWFdyMGpnZmxaMWF6TjByNDF3Y2JPTlE?oc=5",
+      "summary": "Man jailed after bag of guns found in gardens BBC",
+      "publisher": "BBC",
+      "published": "2026-12-30T13:00:46+00:00",
+      "publishedDisplay": "30 Dec 2026"
+    },
+    {
+      "title": "Dudley flat boarded up and tenant evicted after closure order granted",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUdMaXdtUkEtOXpKeW13dFVhcS11TU9KN3pFYldxMUhkWnMxSFpOSU1vMThlR0NYVVFTTTZ6U3RzUDRuSnNuVlRZTzQ3Z3BwTEM3RE1IOW1uR2xzVkdLVUQzZmZ3TENLM1pZM0NlcmtabmpsNmd1V3ZhNm9QdEdUalF4SWhZQm50QllLcmtWYS1EeTFLd1hUUGhUTGZyUWpqWHB2VjNWX2VlUGkwS09GZWxlT1ZpQmVic08wcg?oc=5",
+      "summary": "Dudley flat boarded up and tenant evicted after closure order granted Rayo",
+      "publisher": "Rayo",
+      "published": "2026-12-30T10:30:52+00:00",
+      "publishedDisplay": "30 Dec 2026"
+    },
+    {
+      "title": "Dudley flat boarded up and tenant evicted after antisocial behaviour made neighbours’ lives a misery",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1NqZEt5amdDTTV0Mk9xLXhjMmJwekV6RXQ2cjc4LThnU2xUd0JsLXAtRXhab0hoVXpDR0pKSlNtX2VDRE01T3hSZ3hoZFRJcDlwSnVlOV92c2ZIeVhHR3NzalNwdVdxREgxT3h1ZUxNa1g3RGExSDdqb0k1bjhUVlB6YnZKaWY2cFRacllUVUtVWkY0ZmcyS1B6WGFfSEtoWmJfTjk4cjdnVUl1T3dCVmZqSzF1dlE0RTJqdTZHWDFHT1U2X1Nidmd5RXQ1eFhwTTFOTUR3TWZ2YUU?oc=5",
+      "summary": "Dudley flat boarded up and tenant evicted after antisocial behaviour made neighbours’ lives a misery Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-30T09:51:00+00:00",
+      "publishedDisplay": "30 Dec 2026"
+    },
+    {
+      "title": "Problem flats door firmly shut as closure order granted",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTWNpWk9OWXkwMzZzazBka21Ta0Z5bGRUMzBfSVNrQkJLTHJYRkg2c2YyNExrTHNGaFozT3hGVGRGTl9KczBudFdoWFhWWEtweUhiWWxRRlppNEVOTEotZWJaaFNobkF1bjVwQ3RibXJub2hmdEJRWXE0YlhvQTVLdmQzLWd5RkVRekdNalRvcDA1Z2h6NFNQWHFiajdTaVRxU1JLZlYwdFNyTFUwWjVQN2Y0R1otSXZzV1R4c0JVZjNPNTVHRXFGWFRPQW54eEU?oc=5",
+      "summary": "Problem flats door firmly shut as closure order granted West Midlands Police",
+      "publisher": "West Midlands Police",
+      "published": "2026-12-30T09:00:00+00:00",
+      "publishedDisplay": "30 Dec 2026"
+    },
+    {
+      "title": "Teen arrested after gun and drugs found in car in Dudley",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVg4X3F6TURrd1VMNWJMSnkycWJkcG03b0VlS29fQndYX0l4OEVpWm8zS1hqbmNxVFJDYWdWZWE2VE1GQzZnSEFTOWNSaG4zVzRtak50aktRSHd3aUN0b0k5MDNrOFo2bWtPQzZCd0NDb3FFTW83YWNRc1FidHM1UkxDa1FTaXhmeEw0UA?oc=5",
+      "summary": "Teen arrested after gun and drugs found in car in Dudley dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-29T15:39:19+00:00",
+      "publishedDisplay": "29 Dec 2026"
+    },
     {
       "title": "Manhunt after elderly cash point users targeted by fraudsters",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVpQU21FbmpvSDVzU19EMnJKRHl0X3NyQkhoQmZRN3JNUExXZ1oxUGdISWRqbVd2ckRpbnJGTlJZbF95Vy01MmIxWWVLY0NrdHFUazQ2dlJOZ3JybE05WDZtSDdJSTE4Nk56NkpBV2swZEJtYld4NEg1ajI2NEl3UWVmS2drdXZVeTNyblFZRlRobG55NVNQeC1aemE?oc=5",
@@ -22,14 +62,6 @@
       "summary": "Missing woman believed to have travelled to Dudley as residents urged to call 999 dudleynews.co.uk",
       "publisher": "dudleynews.co.uk",
       "published": "2026-12-28T12:25:26+00:00",
-      "publishedDisplay": "28 Dec 2026"
-    },
-    {
-      "title": "Update on Brierley Hill foundry fire",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnltWkhIYjQ5Qy1nZWp4MVdwcXViXzJrbzR0VnZZVjdBeTk2bXdkOHRqUF9lLTJRc0ZwNWxBRlhDLTZZaFRwQWJ5QTZBenQ0WnhOUEhab1lfeF9OZE0zQTIwTzBrb0lEdmN2ek5QcUFUcy1XYUg3STdEYlJ4ZUh4b3Q5SHM?oc=5",
-      "summary": "Update on Brierley Hill foundry fire Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-28T12:20:00+00:00",
       "publishedDisplay": "28 Dec 2026"
     },
     {
@@ -55,38 +87,6 @@
       "publisher": "West Midlands Police",
       "published": "2026-12-27T15:00:00+00:00",
       "publishedDisplay": "27 Dec 2026"
-    },
-    {
-      "title": "Tesco chocolate thief threatened to stab staff with screwdriver at Dudley store",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV0Q0cGZSQldVcy1ISVdidEs3SzhBUklnUFc0ZHphMFliaGp3aThSRXJiUUFZUV9FNV9BRGdkcnEwSTRYamxQUzZ5ejhmZHRHeDAtLTVudGJrUkh0S1M2amo0Yi04OVNKV2xhV2V3NUJmS2lRQnAwX3RpUkxlR2k0NG5FYWFZUFR1bzhHSkh0UEFMaTVmcU1nX9IBngFBVV95cUxOOUNkbnZjOEkxR2ZRaFdhZWhVU3dkMkY1Q0hldWl2NkxJbnBYVWxoWF9kNURaX2lpMWhBNU1ESTMtZzJFUmd4WTFSZVZSMWsycm5reGpudW1pYlpVem92cVNVay1PeUE5dDZENm8xV1JzZUFTck1JQjB2N3dVeHBxU183SEJYcVdPMVhlSzVHV0RCczBUZ1BkVEk0SU5NQQ?oc=5",
-      "summary": "Tesco chocolate thief threatened to stab staff with screwdriver at Dudley store Birmingham Live",
-      "publisher": "Birmingham Live",
-      "published": "2026-12-27T12:54:00+00:00",
-      "publishedDisplay": "27 Dec 2026"
-    },
-    {
-      "title": "Police issue update on major disorder in Sedgley on Christmas Eve - arrests made and officers assaulted",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWlBZmF3RzdoekZCRTdYbXJRQ01VQm1ITkdnc1RGTjF0S3p6WENUd1pRMDB3d21vUHNTNUdUYnpJOFBSdUJWQUFxaFg4dDZyczRXU21KZDJuYmpHdzNVeGtCTXRCTm9kUndseTkxd29naFBIU01HVVFJOC1hWHlwX2F2UUFTVHZxYS1iOTlnSERqT1Z0cUlBVzZlUE5IeWpLNXVCR0NTOVBPeEtqMkE?oc=5",
-      "summary": "Police issue update on major disorder in Sedgley on Christmas Eve - arrests made and officers assaulted Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-27T12:52:00+00:00",
-      "publishedDisplay": "27 Dec 2026"
-    },
-    {
-      "title": "Girl, 10, surprises Dudley police officers with heartwarming Christmas gesture",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFhST21ZMjJYWEhNUlNkdWt2ZGdrQXVHcFB2MFlnV0htTy1EUlhkT1BEYmctakZVOUcxSXRKT1RQQW4yVWJWcGlCRDZ2eGVGYXZMUzVNaTlNZm85dTgxbGpNVzgtNTlMWnJsTS1idHlmTG1BOGYyN3hwcjVQdU82cFFUVVhqQ21WUVBsOEN0aGdoQUFHOEZv?oc=5",
-      "summary": "Girl, 10, surprises Dudley police officers with heartwarming Christmas gesture dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-25T15:24:27+00:00",
-      "publishedDisplay": "25 Dec 2026"
-    },
-    {
-      "title": "West Midlands Police officers make special Christmas deliveries across region",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVZyekVmV1JGcHdFdnRDQkl1Ujc5aGlselhwWi02RzloRi1GOWxhTGtmdnJJRUZoU0dDaXhfQU40a2R5a20wVlVjaVZjR0pNeFgzdjdLajFQMnB5RTdTLVJBNnRHbWhiWFRTbnJyTEZXWC1oSlE2QzZ5Q2ljSHJsVmJaQk05ME5qSUIzNDd4MTN2eDhLN1ZFcFFVZnBUVldC?oc=5",
-      "summary": "West Midlands Police officers make special Christmas deliveries across region dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-25T13:17:27+00:00",
-      "publishedDisplay": "25 Dec 2026"
     }
   ]
 }
