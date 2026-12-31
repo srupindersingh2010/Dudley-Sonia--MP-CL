@@ -4,9 +4,9 @@
   "source": "UK Parliament What's On",
   "sourceUrl": "https://whatson.parliament.uk/commons/",
   "status": "ok",
-  "retrieved": "2026-12-30T13:53:36.966028+00:00",
-  "retrievedDisplay": "30 December 2026, 13:53",
-  "lastAttempt": "2026-12-30T13:53:36.966028+00:00",
+  "retrieved": "2026-12-31T14:06:44.682299+00:00",
+  "retrievedDisplay": "31 December 2026, 14:06",
+  "lastAttempt": "2026-12-31T14:06:44.682299+00:00",
   "days": [
     {
       "date": "2027-01-05",
@@ -63,7 +63,7 @@
           "category": "Private Meeting",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "TBC",
+          "location": "The Wilson Room, Portcullis House",
           "involvesMp": false
         },
         {
@@ -81,7 +81,7 @@
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "TBC",
+          "location": "The Grimond Room, Portcullis House",
           "involvesMp": false
         },
         {
@@ -90,7 +90,7 @@
           "category": "Private Meeting",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "TBC",
+          "location": "Room 8, Palace of Westminster",
           "involvesMp": false
         },
         {
@@ -117,7 +117,7 @@
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "TBC",
+          "location": "Room 16, Palace of Westminster",
           "involvesMp": false
         },
         {
@@ -177,7 +177,7 @@
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "TBC",
+          "location": "The Thatcher Room, Portcullis House",
           "involvesMp": false
         },
         {
@@ -186,7 +186,16 @@
           "category": "Private Meeting",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "TBC",
+          "location": "Room 8, Palace of Westminster",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "09:30",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Grimond Room, Portcullis House",
           "involvesMp": false
         },
         {
@@ -195,7 +204,7 @@
           "category": "Private Meeting",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "TBC",
+          "location": "The Wilson Room, Portcullis House",
           "involvesMp": false
         },
         {
@@ -205,6 +214,15 @@
           "type": "Westminster Hall",
           "title": "Role of youth workers in reducing levels of people not in education, employment or training",
           "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-06",
+          "time": "10:00",
+          "category": "Private Meeting",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "Room 16, Palace of Westminster",
           "involvesMp": false
         },
         {
@@ -240,7 +258,7 @@
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "TBC",
+          "location": "The Grimond Room, Portcullis House",
           "involvesMp": false
         },
         {
@@ -249,7 +267,7 @@
           "category": "Oral evidence",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "TBC",
+          "location": "The Thatcher Room, Portcullis House",
           "involvesMp": false
         },
         {
@@ -258,7 +276,7 @@
           "category": "Private Meeting",
           "type": "Select & Joint Committees",
           "title": "Select & Joint Committees",
-          "location": "TBC",
+          "location": "Room 8, Palace of Westminster",
           "involvesMp": false
         },
         {
@@ -289,8 +307,77 @@
           "involvesMp": false
         }
       ]
+    },
+    {
+      "date": "2027-01-07",
+      "display": "Thursday 7 January",
+      "events": [
+        {
+          "date": "2027-01-07",
+          "time": "",
+          "category": "Business Statement",
+          "type": "Main Chamber",
+          "title": "Business Questions to the Leader of the House",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-07",
+          "time": "",
+          "category": "Legislation",
+          "type": "Main Chamber",
+          "title": "Social Housing Bill [Lords]: Remaining stages",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-07",
+          "time": "",
+          "category": "Adjournment",
+          "type": "Main Chamber",
+          "title": "Access to NHS clinical care and treatment for people with persistent symptoms following suspected covid-19 vaccine harms",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-07",
+          "time": "09:00",
+          "category": "Oral evidence",
+          "type": "Select & Joint Committees",
+          "title": "Select & Joint Committees",
+          "location": "The Grimond Room, Portcullis House",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-07",
+          "time": "09:30",
+          "category": "Oral questions",
+          "type": "Main Chamber",
+          "title": "Cabinet Office (including Topical Questions)",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-07",
+          "time": "13:30",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Government support for healthy homes and buildings",
+          "location": "",
+          "involvesMp": false
+        },
+        {
+          "date": "2027-01-07",
+          "time": "15:00",
+          "category": "Westminster Hall debate",
+          "type": "Westminster Hall",
+          "title": "Impact of the illegal use of e-bikes and conversion kits on communities",
+          "location": "",
+          "involvesMp": false
+        }
+      ]
     }
   ],
-  "count": 30,
+  "count": 39,
   "note": ""
 }

@@ -4,9 +4,9 @@
   "source": "data.police.uk (Home Office open data)",
   "sourceUrl": "https://www.police.uk/pu/your-area/west-midlands-police/",
   "status": "ok",
-  "retrieved": "2026-12-30T13:53:36.966028+00:00",
-  "retrievedDisplay": "30 December 2026, 13:53",
-  "lastAttempt": "2026-12-30T13:53:36.966028+00:00",
+  "retrieved": "2026-12-31T14:06:44.682299+00:00",
+  "retrievedDisplay": "31 December 2026, 14:06",
+  "lastAttempt": "2026-12-31T14:06:44.682299+00:00",
   "month": "2026-10",
   "monthDisplay": "October 2026",
   "total": 1288,
@@ -249,34 +249,39 @@
         {
           "issue": "Prolific shoplifters targeting One-Stop stores across our area. They will then attend local pubs to sell their stolen items.",
           "action": "We are continuing to work alongside our partners and local business across our area. This includes close partnership work with security staff and shop workers, targeted patrols by our local officers and crime reduction advice and support. DC3 have conducted a plain clothes op at One Stop Buffery Road – no theft offences took place during officers’ presence. Officers were re-directed mid Op to a high risk misper during which a theft occurred which has been crimed and CCTV secured. When officers returned to the Op no further theft offences took place. Further plain clothes op is being planned and DC3 are working with the new retail crime team that is being set up.",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
         },
         {
           "issue": "Off Road Bikes. We receive regular reports regarding off road bikes causing issues on our estates and local parks.",
-          "action": "DC3 conducted an off roads bike opp (Bumble Hole), further such Ops to be conducted. We are continuing with our efforts to cover relevant areas, and a further Op is being planned as we speak, including plain clothes. To cover Dudley Wood Park, and Buffery Park. This is to be revisited in Dec.",
-          "date": "2026-12-12"
+          "action": "DC3 conducted an off roads bike opp (Bumble Hole), further such Ops to be conducted. We are continuing with our efforts to cover relevant areas, and a further Op is being planned as we speak, including plain clothes. To cover Dudley Wood Park, and Buffery Park.",
+          "date": "2026-12-30"
         },
         {
           "issue": "Significant number of burglaries and car thefts, predominantly within the St Thomas and Netherton areas.",
           "action": "Ongoing proactive patrols in the area to deter offences and identify suspects, including intelligence-led patrol strategies and partnership working. Proactive patrols are being conducted to deter offences in these areas, eg: running vehicles through, and visible patrols in burglary hot spot areas (eg the ram raid at the pear tree industrial estate – we will continue with these). I have been keeping an eye out on the overnight crime so that if any specific area/s need targeted patrols then we can conduct those too.",
-          "date": "2026-11-09"
+          "date": "2026-12-30"
         },
         {
           "issue": "DC3 will be visiting all retail premises within Netherton, Quarry Bank and St Thomas to provide advice, enforcement, target hardening and reassurance. Engagement and Disruption Visits to Local ASB Nominals with live civil interventions Crime and ASB Prevention Visits to Local Community Hubs / Businesses. Consideration of: Zero Tolerance ASB Partnership Operations (support of GTF, Safer Travel, Mounted, Specials, DMBC Street Wardens, DMBC ASB Team) Licensing Checks, NTE Patrols, and consideration of trading Standards Joint Visits.",
           "action": "DC3 will be visiting all retail premises within Netherton, Quarry Bank and St Thomas to provide advice, enforcement, target hardening and reassurance. Engagement and Disruption Visits to Local ASB Nominals with live civil interventions Crime and ASB Prevention Visits to Local Community Hubs / Businesses. Consideration of: Zero Tolerance ASB Partnership Operations (support of GTF, Safer Travel, Mounted, Specials, DMBC Street Wardens, DMBC ASB Team) Licensing Checks, NTE Patrols, and consideration of trading Standards Joint Visits",
-          "date": "2026-12-23"
-        },
-        {
-          "issue": "Op Sceptre actions - Retailer Visits - literature hand out (One stops, Asda, local shops)",
-          "action": "Op Sceptre actions - Retailer Visits - literature hand out (One stops, Asda, local shops)",
-          "date": "2026-11-09"
+          "date": "2026-12-30"
         }
       ],
       "events": [
         {
-          "title": "CASTLEGATE CHURCH - COMMUNITY MEETING",
-          "start": "2026-12-30T16:30:00",
+          "title": "Castle Court/The Minories",
+          "start": "2027-01-23T11:30:00",
           "address": "CASTLEGATE CHURCH, Flood St, Dudley."
+        },
+        {
+          "title": "Community meet and greet",
+          "start": "2027-01-26T16:00:00",
+          "address": "Greaves Road, Netherton, DY2 9EX"
+        },
+        {
+          "title": "Community meeting",
+          "start": "2027-01-28T18:00:00",
+          "address": "Junction of Coppice Lane and White City Road, Quarry Bank"
         }
       ],
       "crimesLatest": 365

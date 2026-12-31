@@ -4,89 +4,89 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-30T13:53:36.966028+00:00",
-  "retrievedDisplay": "30 December 2026, 13:53",
-  "lastAttempt": "2026-12-30T13:53:36.966028+00:00",
+  "retrieved": "2026-12-31T14:06:44.682299+00:00",
+  "retrievedDisplay": "31 December 2026, 14:06",
+  "lastAttempt": "2026-12-31T14:06:44.682299+00:00",
   "items": [
     {
-      "title": "Man jailed after bag of guns found in gardens",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Fd0drZnNaelpfUzFWeDlySXdTVU91U09PUG1MbGlLY2prY0JYSUozU2hVZ0xTLTluRlRxRUZ2ZjVlSnVYSi1JWFdyMGpnZmxaMWF6TjByNDF3Y2JPTlE?oc=5",
-      "summary": "Man jailed after bag of guns found in gardens BBC",
+      "title": "Neighbours describe ‘horrible’ scene as teenage driver dies in crash",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlEwMW9PX2xWN3AxMWphWldxTkU0T25ScnI1dURrMWRVdG9yZEhHSnFtYVQxZ0VFSGJNeDhITS1QdEg1bkxoT2JKWlBXQ3RzcVRONVpqZXdMSGFTV28wVWw5MFhQR2I2YlAyakJ1Tkk1V0g0V1ZjczcwRXl0anJlRnRhLTRrcWw5RWxrQkZDZ1hpb1laa1RfM25jVnFwdEtpQ2w4WkgyNkFsa1c3VGYw?oc=5",
+      "summary": "Neighbours describe ‘horrible’ scene as teenage driver dies in crash NW Mail",
+      "publisher": "NW Mail",
+      "published": "2026-12-31T13:51:55+00:00",
+      "publishedDisplay": "31 Dec 2026"
+    },
+    {
+      "title": "Everything we know so far after boy, 17, dies and eight injured in Dudley crash",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNUdBZ19qZ0FXVnNuU3FVWXNzc2lJaTh6Z1Z5RjBNTmNGY3lHNGxLTFZPbkRReXR6VUNETXRxdTFCbXRjSjA1RlBYYVlheWt3bF9wRENtX0FXNHFxVXhWekZ4X2lXWEFURXZEY1FGalJZc01fN2U1QmpnRV9zMHlHbUZ6RlltSVZWYk1idg?oc=5",
+      "summary": "Everything we know so far after boy, 17, dies and eight injured in Dudley crash dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
+      "published": "2026-12-31T12:33:01+00:00",
+      "publishedDisplay": "31 Dec 2026"
+    },
+    {
+      "title": "Teen dies and passengers hurt in car and bus crash",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GOW0zNnpwcmpqYm9hYm1odTV3cnI1V0JZdnlVSE9Ua2VmOUt2VVpRTWtaaVBNNnZYcUZrSFJIUVNCN3NDMG1VRTNnemtqcWx4RWpRVTVPZlFIR00?oc=5",
+      "summary": "Teen dies and passengers hurt in car and bus crash BBC",
       "publisher": "BBC",
-      "published": "2026-12-30T13:00:46+00:00",
-      "publishedDisplay": "30 Dec 2026"
+      "published": "2026-12-31T12:31:08+00:00",
+      "publishedDisplay": "31 Dec 2026"
     },
     {
-      "title": "Dudley flat boarded up and tenant evicted after closure order granted",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUdMaXdtUkEtOXpKeW13dFVhcS11TU9KN3pFYldxMUhkWnMxSFpOSU1vMThlR0NYVVFTTTZ6U3RzUDRuSnNuVlRZTzQ3Z3BwTEM3RE1IOW1uR2xzVkdLVUQzZmZ3TENLM1pZM0NlcmtabmpsNmd1V3ZhNm9QdEdUalF4SWhZQm50QllLcmtWYS1EeTFLd1hUUGhUTGZyUWpqWHB2VjNWX2VlUGkwS09GZWxlT1ZpQmVic08wcg?oc=5",
-      "summary": "Dudley flat boarded up and tenant evicted after closure order granted Rayo",
-      "publisher": "Rayo",
-      "published": "2026-12-30T10:30:52+00:00",
-      "publishedDisplay": "30 Dec 2026"
+      "title": "Teenage driver dies and eight people in hospital after car and bus crash | ITV News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxxcTk3SnV3bk9TczRDMFpWeHpUZE1kdmJlQ3A1VTl6ODctdmxSbXk4YzFTbW03WXhxbTE3anZQcUNvWHFGQXhieWd3NENwNEktMTgzRXFnaW43SldUQmdEVFBzcGV6QlNzT3pTX2plNm9uYm9mVUxYZkItRGd4TG5tU3IxMnFUQXZiM2pLZDZDWUlKdWhldl9mRDRFX29vRDMwcmxZa0hnLXlm?oc=5",
+      "summary": "Teenage driver dies and eight people in hospital after car and bus crash | ITV News ITVX",
+      "publisher": "ITVX",
+      "published": "2026-12-31T12:17:06+00:00",
+      "publishedDisplay": "31 Dec 2026"
     },
     {
-      "title": "Dudley flat boarded up and tenant evicted after antisocial behaviour made neighbours’ lives a misery",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1NqZEt5amdDTTV0Mk9xLXhjMmJwekV6RXQ2cjc4LThnU2xUd0JsLXAtRXhab0hoVXpDR0pKSlNtX2VDRE01T3hSZ3hoZFRJcDlwSnVlOV92c2ZIeVhHR3NzalNwdVdxREgxT3h1ZUxNa1g3RGExSDdqb0k1bjhUVlB6YnZKaWY2cFRacllUVUtVWkY0ZmcyS1B6WGFfSEtoWmJfTjk4cjdnVUl1T3dCVmZqSzF1dlE0RTJqdTZHWDFHT1U2X1Nidmd5RXQ1eFhwTTFOTUR3TWZ2YUU?oc=5",
-      "summary": "Dudley flat boarded up and tenant evicted after antisocial behaviour made neighbours’ lives a misery Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-30T09:51:00+00:00",
-      "publishedDisplay": "30 Dec 2026"
+      "title": "Dudley bus crash: Boy, 17, killed and eight injured",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcmE4Y0NZU01lTkdXLXM1aUd4N09GbFY0SXZSR3hYZktxYzhoQzAyakJEdWVfOHZuVUNxOWJtemtSXzJKM0Vnc3h0TldCSkZ5R1dXRFV5UDVZQWE1TVEyejhpVUUyR2ZfMkduUlFDQldGSlUyd2FVVUVPeFRJUjZHVF9fbnZMcjJKSmc?oc=5",
+      "summary": "Dudley bus crash: Boy, 17, killed and eight injured UKNIP",
+      "publisher": "UKNIP",
+      "published": "2026-12-31T11:58:00+00:00",
+      "publishedDisplay": "31 Dec 2026"
     },
     {
-      "title": "Problem flats door firmly shut as closure order granted",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTWNpWk9OWXkwMzZzazBka21Ta0Z5bGRUMzBfSVNrQkJLTHJYRkg2c2YyNExrTHNGaFozT3hGVGRGTl9KczBudFdoWFhWWEtweUhiWWxRRlppNEVOTEotZWJaaFNobkF1bjVwQ3RibXJub2hmdEJRWXE0YlhvQTVLdmQzLWd5RkVRekdNalRvcDA1Z2h6NFNQWHFiajdTaVRxU1JLZlYwdFNyTFUwWjVQN2Y0R1otSXZzV1R4c0JVZjNPNTVHRXFGWFRPQW54eEU?oc=5",
-      "summary": "Problem flats door firmly shut as closure order granted West Midlands Police",
-      "publisher": "West Midlands Police",
-      "published": "2026-12-30T09:00:00+00:00",
-      "publishedDisplay": "30 Dec 2026"
+      "title": "Why Did the Dudley A457 Bus Crash Claim a 17-Year-Old Life?",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTRqMjNJZVFWbVd3aHBaUF85TkFaa2pzQ3J1OFltNnhBU3dYUmgwcXVCTU01akJkNkhiMHY1SGdzaHNHWkZOdWlkcHpLQkZPS2pZdmhMbDY2R3V2R2VfSDRLdjk1ZkZIeUl0QWs1NTRUOGRBZkFzaWtqTzZDQnA3WnA2ZFA3Nzh5NzVrdGVRbmtXdV93dk9OOVpR?oc=5",
+      "summary": "Why Did the Dudley A457 Bus Crash Claim a 17-Year-Old Life? The Daily Dazzling Dawn",
+      "publisher": "The Daily Dazzling Dawn",
+      "published": "2026-12-31T11:53:28+00:00",
+      "publishedDisplay": "31 Dec 2026"
     },
     {
-      "title": "Teen arrested after gun and drugs found in car in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVg4X3F6TURrd1VMNWJMSnkycWJkcG03b0VlS29fQndYX0l4OEVpWm8zS1hqbmNxVFJDYWdWZWE2VE1GQzZnSEFTOWNSaG4zVzRtak50aktRSHd3aUN0b0k5MDNrOFo2bWtPQzZCd0NDb3FFTW83YWNRc1FidHM1UkxDa1FTaXhmeEw0UA?oc=5",
-      "summary": "Teen arrested after gun and drugs found in car in Dudley dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-29T15:39:19+00:00",
-      "publishedDisplay": "29 Dec 2026"
+      "title": "Bus operator to aid police investigation after fatal Dudley crash",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYThwbFBYVUVrVGgwRDcyYmpYUHFkUE1CLXNHZWpXWkpEZzMxWVlrRS1TVzljRjdrTHItMXpid0dHX1BsdXJNelRkNFU0YzdrSjFsa0hYb0tIbzE3WWtGbmdVSVAySXkweVVMemFrUTFqVDFhaXAwNmdYbFR0WkV2eGEzb0RWeXU3ZzR5alVxaDNmZDV3NXdBUF9ubVRpR1daSUNib3NibDRzSWZO?oc=5",
+      "summary": "Bus operator to aid police investigation after fatal Dudley crash redditchadvertiser.co.uk",
+      "publisher": "redditchadvertiser.co.uk",
+      "published": "2026-12-31T11:28:02+00:00",
+      "publishedDisplay": "31 Dec 2026"
     },
     {
-      "title": "Manhunt after elderly cash point users targeted by fraudsters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVpQU21FbmpvSDVzU19EMnJKRHl0X3NyQkhoQmZRN3JNUExXZ1oxUGdISWRqbVd2ckRpbnJGTlJZbF95Vy01MmIxWWVLY0NrdHFUazQ2dlJOZ3JybE05WDZtSDdJSTE4Nk56NkpBV2swZEJtYld4NEg1ajI2NEl3UWVmS2drdXZVeTNyblFZRlRobG55NVNQeC1aemE?oc=5",
-      "summary": "Manhunt after elderly cash point users targeted by fraudsters dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-28T17:24:48+00:00",
-      "publishedDisplay": "28 Dec 2026"
+      "title": "Teen driver killed and eight passengers hospitalised after car collides with bus",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGxFTkNRNHQ2V2ZENmxBNVZHdTQ0U3c2ejRoQlFxYm9ibV82WEtFd3JqSDM4dFp2VkNzQUk3aktMSjdHQUpIZUhXMzlWUmprQzB3WWR1WnlJbnljWnJVOVFENWwwNi1mTnhOX0pTNmo1bmE4M3pvMWNvaXBuTmVHSzgydG5uWnB0THc2bVg0YUl4N2JlOHQ3MW9WQV9SWTFraWduME9yNFNfUQ?oc=5",
+      "summary": "Teen driver killed and eight passengers hospitalised after car collides with bus LBC",
+      "publisher": "LBC",
+      "published": "2026-12-31T10:49:39+00:00",
+      "publishedDisplay": "31 Dec 2026"
     },
     {
-      "title": "Missing woman believed to have travelled to Dudley as residents urged to call 999",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbElHUHhsTTV5bjhQX1VzdjZMckRpREE3T2tUSjFiM0cwWDE3Ynp5ci1lQW1vQmhRTzZLNkZmam9ZLUlRSUhXdm5GQ1JnS1FPOVdYb0d1RlhFbnh1bVJCM1J2WGtUYTBJVkZobzFCdXZfTXp3Q2NBWFBLaDU2VFYxbGZ3ZlBkaWR1MDFz?oc=5",
-      "summary": "Missing woman believed to have travelled to Dudley as residents urged to call 999 dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-28T12:25:26+00:00",
-      "publishedDisplay": "28 Dec 2026"
+      "title": "Driver, 17, dies after car and bus crash: Eight people in hospital",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjNocWpCNS1udTNtdFRfZkZaLVk4SkVKMVMxNGdpLWVoMzktWDlsZ1hUTExuNmticWw5RVpGS0VfOTRmUFRuaC1IaXJ3WXQtUm1YdThyU3BCQi1YMEFPMlk1S1ZvZVB5NXhYVEx1eU53ZzVJeERfSEJJOUJuZWZIYWdBVjhUcjVVSlJZMno2RnZWZ0ZsSlpNYjI1TkFkcVhDNWFtYXNoNGFsMUtqX2c?oc=5",
+      "summary": "Driver, 17, dies after car and bus crash: Eight people in hospital Daily Mail",
+      "publisher": "Daily Mail",
+      "published": "2026-12-31T09:50:40+00:00",
+      "publishedDisplay": "31 Dec 2026"
     },
     {
-      "title": "Shocking figures reveal scale of dangerous driving on West Midlands roads",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzFVM0RWQnNwbV9iZ2U2N0tCdjVqWXk0S2p0Ukw2TmZWWjM5TTdYWkVRUF9mbXNBLVBkTTJzUkdvQ2ZpcGJaTmNqM2tkTlBIeVRrT05aRWxRb1RwS1hVc2hpYXZ0ZkFneUxWck1feFpxOGJuWV8xaVZQcHc2RDY0dklpZFRoc1VzSlZuQVQ4ZUItalhHWVprcmJuR0Q?oc=5",
-      "summary": "Shocking figures reveal scale of dangerous driving on West Midlands roads dudleynews.co.uk",
-      "publisher": "dudleynews.co.uk",
-      "published": "2026-12-28T06:00:00+00:00",
-      "publishedDisplay": "28 Dec 2026"
-    },
-    {
-      "title": "Man jailed after ‘bag of guns’ found in Sedgley communal gardens including double-barrelled shotgun",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2pjZEN6ZC1wQlBOb2t5bHJxMUc3bEhBMHkySzJySE9mRGc3SnQwQWQ4QUZDTi00d1AyU3JBak12dmhRcUo3RE94bXhaVlgtWGlIREdMM2ljQ2hGWjJJbWtNM1EzTUpLZVNQZ3c0OEEwcmxWX2Nzd2pmaWs3cGdDUmhVaFd6QUhfMk9fcEpTNDNZNDVCZ1dN?oc=5",
-      "summary": "Man jailed after ‘bag of guns’ found in Sedgley communal gardens including double-barrelled shotgun Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-27T15:47:00+00:00",
-      "publishedDisplay": "27 Dec 2026"
-    },
-    {
-      "title": "Man jailed after bag of guns recovered in Sedgley",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObVNhcXhPTlJYNVBaZzN3aUIxZ1JzandyeUxkalM3VkF0S2VXR3VycUw0dGc3REFIS2lMaU13TkExdHRlTFVVUl9wWUFmUVI5ZnUxZEhSZWk5RmNPZ0wxcU1rYVlVUnlDTWVJaldXMEZ2dUI2Z1ZzZjlVZi1uLUlQZjM5ZS04RFFhTjNkVW82WWtKS2hrdWR2NnhNMHlxNXpaM0RGZms3Xzl0bVdxcnAtdjhyREpBRXM5cjMtR0xod3JzRElreElF?oc=5",
-      "summary": "Man jailed after bag of guns recovered in Sedgley West Midlands Police",
-      "publisher": "West Midlands Police",
-      "published": "2026-12-27T15:00:00+00:00",
-      "publishedDisplay": "27 Dec 2026"
+      "title": "Teen dies in Dudley car and bus crash as multiple people left injured",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWlLaFFOTWtVUkg2Yk1XSXhZU1FRWWlNb1dvYWQtM3VrNkgyenAxM2NWbUc5Z0w0ajM3SnJfU203aDBEUTMzWFg5T1huZGFwMWdZN21zVzRXbExORGs5U1Z1cHBhQlhncktVVFQtQ29seXV0UzdxUENyb2EtZmNvbHhheXFnaGJoaFdYV2l30gGTAUFVX3lxTFBtVmxkS0hDQmtCUjFRbWNIY0xkSFZmWFU1TkZwXzc5OHI2WUs0Umt2V2k5SzFhMXFndzdXVHZxV3FnOWV3ZlEteHA0bUN3eHYzTl9hcjFsS0l6NFFWTTR6dmRlUzFzNFlYR3V0RWVTOUg5ZW9SdFRFRXNHRFU3VHF4aVpZekw4eGJHMURMc1owOFdpRQ?oc=5",
+      "summary": "Teen dies in Dudley car and bus crash as multiple people left injured Birmingham Live",
+      "publisher": "Birmingham Live",
+      "published": "2026-12-31T09:46:00+00:00",
+      "publishedDisplay": "31 Dec 2026"
     }
   ]
 }
