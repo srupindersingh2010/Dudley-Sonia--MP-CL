@@ -4,9 +4,9 @@
   "source": "RSS feeds (see list)",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2026-12-31T14:06:44.682299+00:00",
-  "retrievedDisplay": "31 December 2026, 14:06",
-  "lastAttempt": "2026-12-31T14:06:44.682299+00:00",
+  "retrieved": "2027-01-01T14:44:05.590104+00:00",
+  "retrievedDisplay": "1 January 2027, 14:44",
+  "lastAttempt": "2027-01-01T14:44:05.590104+00:00",
   "items": [
     {
       "title": "Busy year for Dudley Council with plenty of dramatic developments",
@@ -27,12 +27,12 @@
       "feed": "Google News – Sonia Kumar"
     },
     {
-      "title": "MP calls for housing team rethink from Dudley Council's new leader",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeVYzVnctT0VHa2l6bW9SM3R5UmZlem9RR0hvQ1FtODlLd3NoSHRaSTdkdk5iWVBHLXNULWJDbFFCOTdSbzYzYWN6NzQwWUhQV3F3c19SYUZDRnp6dVRPZE95Vm9KWXJGdnFvd2ZxODAzLXZvMnlVajg5YVdjMFN4ZE9OZkdnUDNkWnlNLU5B0gGTAUFVX3lxTE9Ib1E2V0dvV285TEtYdzd4Ui1mbVdVV3czalU2SllfM1pQMHJOQU5SbW10RlRTdkRGaDNGSUFlWlN3Nks1endwOTVuWTFDcWJPRnB2cFNfeENPbnhNdTdaX0NjZXdwSWNadGpLSDNzNFNaQTJyU0I3Q1NIX3lieDdPem5Nd1ZHX2pOY290bHJGM1R1NA?oc=5",
-      "summary": "MP calls for housing team rethink from Dudley Council's new leader Birmingham Live",
-      "publisher": "Birmingham Live",
-      "published": "2026-12-22T08:00:00+00:00",
-      "publishedDisplay": "22 Dec 2026",
+      "title": "Dudley MP urges new council leader to rethink housing support restructure",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzNickJrWnpSUHRQUE14Q0Z2eHlSREhnTGhWVWFrNWdPYm1PdnhVX1BuckhjcUNkS0tqU1NWLVk0eW8wMWowYWRQbVc4ZVNzMDF0YVk1cDJ2MEZLU1FNbGt2emdIbFdoQnQwOUl1S3ZxTW1OcWRQdVppODR4V2lOR2NjckRqdHM4d3ZIVHpaM0RfdEJEX28tSQ?oc=5",
+      "summary": "Dudley MP urges new council leader to rethink housing support restructure Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-21T13:01:00+00:00",
+      "publishedDisplay": "21 Dec 2026",
       "feed": "Google News – Sonia Kumar"
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTjJ3OFpnZ2l3RE9lOFBGWGJkelpIX0V4THd1bHlUbnhlaHR4OXBTQ0Nid3Q3a2VyMERrOHdxTWxXR3BmMHBFYUZHTHA3Qk91OC02LXJ1c2htSFFBSHhlMG9NZ3dMOEtxdS1zT3ZZcUh3TVNMME1uQm8xWWJtMk1mVHI3NTgtZw?oc=5",
       "summary": "Sonia Kumar Column December 16 Stourbridge News",
       "publisher": "Stourbridge News",
-      "published": "2026-12-16T17:35:46+00:00",
+      "published": "2026-12-16T08:00:00+00:00",
       "publishedDisplay": "16 Dec 2026",
       "feed": "Google News – Sonia Kumar"
     },
@@ -51,15 +51,6 @@
       "publisher": "Yahoo News UK",
       "published": "2026-12-16T08:00:00+00:00",
       "publishedDisplay": "16 Dec 2026",
-      "feed": "Google News – Sonia Kumar"
-    },
-    {
-      "title": "‘The current situation is dangerous’: MP calls for Government to take over Dudley children’s services",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYXlBVXJmamdOQTktZG9yMmRmN0JHWEgtMldGWVh3N0lhR0ViTkM1TnJpZS1YZ1pkN2ZtVFhJN2JEelRmSE1rVldhNWlfR29USXJwc1p4OHF3U2lZbVBlM1J0dlI4TmtnNy1nSkJpdHFRMXd4Y21qVDZUMlotOWtBN0U2SWFMTTdad3RnRURPMGc2b09qTDViUEFFSzRjSVRMN3lCWURaWFJzbnhDRkhLUzRqMWk1TUZ5OGZzenA0VTNMLU1ZVy1CcXBhdWVuUTBoZ2p3dy1tTTFDTlFVWE1JeVZOdnVPNVMyRl93?oc=5",
-      "summary": "‘The current situation is dangerous’: MP calls for Government to take over Dudley children’s services Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-15T08:00:00+00:00",
-      "publishedDisplay": "15 Dec 2026",
       "feed": "Google News – Sonia Kumar"
     },
     {
@@ -141,6 +132,15 @@
       "publisher": "Express and Star",
       "published": "2026-11-26T08:00:00+00:00",
       "publishedDisplay": "26 Nov 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "Sonia Kumar demands better training and data on domestic abuse of older people",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVm5jcE1tSGk4UHFZWWlieHFFWjZHSS1RUTRXd05UVFJUYVU1MWR4a2ZIanQzdUNQMHJvRllsYTFZbmNEZzY4WlVISE9fajIxMXpCWUx6UHU3MGtxQm1ZTzRfVHA1RDhjN2NXTW1yVUZXTFc3SUwtaVFIWE5OY05oZ2tQZlRHUXhNVTVUU2t5WXFpc0taYjFtUUhvc2t4QlVQYUtWODRkdXNhRFU?oc=5",
+      "summary": "Sonia Kumar demands better training and data on domestic abuse of older people www.labourhome.co.uk",
+      "publisher": "www.labourhome.co.uk",
+      "published": "2026-11-25T08:00:00+00:00",
+      "publishedDisplay": "25 Nov 2026",
       "feed": "Google News – Sonia Kumar"
     }
   ],
