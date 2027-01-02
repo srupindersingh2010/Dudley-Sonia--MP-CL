@@ -4,19 +4,10 @@
   "source": "RSS feeds (see list)",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2027-01-01T14:44:05.590104+00:00",
-  "retrievedDisplay": "1 January 2027, 14:44",
-  "lastAttempt": "2027-01-01T14:44:05.590104+00:00",
+  "retrieved": "2027-01-02T13:17:34.804503+00:00",
+  "retrievedDisplay": "2 January 2027, 13:17",
+  "lastAttempt": "2027-01-02T13:17:34.804503+00:00",
   "items": [
-    {
-      "title": "Busy year for Dudley Council with plenty of dramatic developments",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGU5bUN6M21ma0NRYkxhTnNvbzB0QnZGTnJZbU5zOGMybV9NV0kxdkY0eV9uRDI3UEJrYkJRWWF2NTJyY1JjWlpsaldFTEg2a0FwRHR4Q0p2ZFctMHB2aV9GRTlPcUUzRmsxdlc2aW5WWWRCVENfcHF4akZodHYxTVROQlJHS1EtU3NMa2dFdDQtaVRzLXhvTGNBSEZTenRuTENoT3Nia1FLd0p3Y2c?oc=5",
-      "summary": "Busy year for Dudley Council with plenty of dramatic developments Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-28T02:01:00+00:00",
-      "publishedDisplay": "28 Dec 2026",
-      "feed": "Google News – Dudley MP"
-    },
     {
       "title": "Sonia Kumar urges Dudley Council to rethink restructure of housing support services",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdElFNW5UTllIOGtSTUd5dFVYX0NPYnA1cm5XVEZJNHFkLW05OEtVdVdRbXJvNkhqRmwtTGVqbmR5RENoWlgxS21xeEl2N29mc1JRZUVyWTJlTjN1N0NlQVNrdEtwaFhCX0F1YXMxSWwyYUNUT1lPZWtuWEVtXzQyRg?oc=5",
@@ -27,12 +18,12 @@
       "feed": "Google News – Sonia Kumar"
     },
     {
-      "title": "Dudley MP urges new council leader to rethink housing support restructure",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzNickJrWnpSUHRQUE14Q0Z2eHlSREhnTGhWVWFrNWdPYm1PdnhVX1BuckhjcUNkS0tqU1NWLVk0eW8wMWowYWRQbVc4ZVNzMDF0YVk1cDJ2MEZLU1FNbGt2emdIbFdoQnQwOUl1S3ZxTW1OcWRQdVppODR4V2lOR2NjckRqdHM4d3ZIVHpaM0RfdEJEX28tSQ?oc=5",
-      "summary": "Dudley MP urges new council leader to rethink housing support restructure Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-12-21T13:01:00+00:00",
-      "publishedDisplay": "21 Dec 2026",
+      "title": "MP calls for housing team rethink from Dudley Council's new leader",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeVYzVnctT0VHa2l6bW9SM3R5UmZlem9RR0hvQ1FtODlLd3NoSHRaSTdkdk5iWVBHLXNULWJDbFFCOTdSbzYzYWN6NzQwWUhQV3F3c19SYUZDRnp6dVRPZE95Vm9KWXJGdnFvd2ZxODAzLXZvMnlVajg5YVdjMFN4ZE9OZkdnUDNkWnlNLU5B0gGTAUFVX3lxTE9Ib1E2V0dvV285TEtYdzd4Ui1mbVdVV3czalU2SllfM1pQMHJOQU5SbW10RlRTdkRGaDNGSUFlWlN3Nks1endwOTVuWTFDcWJPRnB2cFNfeENPbnhNdTdaX0NjZXdwSWNadGpLSDNzNFNaQTJyU0I3Q1NIX3lieDdPem5Nd1ZHX2pOY290bHJGM1R1NA?oc=5",
+      "summary": "MP calls for housing team rethink from Dudley Council's new leader Birmingham Live",
+      "publisher": "Birmingham Live",
+      "published": "2026-12-22T08:00:00+00:00",
+      "publishedDisplay": "22 Dec 2026",
       "feed": "Google News – Sonia Kumar"
     },
     {
@@ -46,11 +37,20 @@
     },
     {
       "title": "Defence Minister visits Dudley to discuss future of Black Country manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeEZaSm5PdlRBb2NpcWhma2U4eHhfd3dJbjVqMHV3TEdHTUoxSEdhRjRSV2NqaV9HUjNjdUhFazk5LTBjRXoyWkNXdVc2NGhCdEVtb0hKODBUN2pJX1BHWGhoVGhoUWxXLWlvcFVvaGtZQW1wLVQwMTFqVU9sQl9oUUV3VU1UUQ?oc=5",
-      "summary": "Defence Minister visits Dudley to discuss future of Black Country manufacturing Yahoo News UK",
-      "publisher": "Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVNOekZtZFdSNkt6b2FfMnRpWXdGbjg2YmVuSkRZM0ZUTWdKSDljQkNoZ09Pbk5XZVVOTHMyRU9qNjNoQ3p3di1reXdWT0JieHg4dE5sYkQweGxPSUYyTkl4Q0tlNmtpYm9rT3BpWU0xMFBWQzJaOFJLclRiWDRBajU4QUNWX1kxOUk0QXQzcDNvaFJ1VC14WVdWcFcwYzRuYlBoWjQwSQ?oc=5",
+      "summary": "Defence Minister visits Dudley to discuss future of Black Country manufacturing dudleynews.co.uk",
+      "publisher": "dudleynews.co.uk",
       "published": "2026-12-16T08:00:00+00:00",
       "publishedDisplay": "16 Dec 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "‘The current situation is dangerous’: MP calls for Government to take over Dudley children’s services",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYXlBVXJmamdOQTktZG9yMmRmN0JHWEgtMldGWVh3N0lhR0ViTkM1TnJpZS1YZ1pkN2ZtVFhJN2JEelRmSE1rVldhNWlfR29USXJwc1p4OHF3U2lZbVBlM1J0dlI4TmtnNy1nSkJpdHFRMXd4Y21qVDZUMlotOWtBN0U2SWFMTTdad3RnRURPMGc2b09qTDViUEFFSzRjSVRMN3lCWURaWFJzbnhDRkhLUzRqMWk1TUZ5OGZzenA0VTNMLU1ZVy1CcXBhdWVuUTBoZ2p3dy1tTTFDTlFVWE1JeVZOdnVPNVMyRl93?oc=5",
+      "summary": "‘The current situation is dangerous’: MP calls for Government to take over Dudley children’s services Express and Star",
+      "publisher": "Express and Star",
+      "published": "2026-12-15T08:00:00+00:00",
+      "publishedDisplay": "15 Dec 2026",
       "feed": "Google News – Sonia Kumar"
     },
     {
@@ -117,15 +117,6 @@
       "feed": "Google News – Sonia Kumar"
     },
     {
-      "title": "Dudley beer festival breaks 1,000 barrier on day two as it celebrates 40th anniversary",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaTI2Zi04bHVFMGZ1YUctNk9kQlZqVHB4M05DNFNpTDZvMlo5N3daMXBzejNuUWFBUUxJM2pWX1hTSlBkTEpEZENGV1FKelBPdklUZUhQOUN2SUlhTkhBaHlORDNhb3hIbW9ZVE42enl5ak5QWTNWa3p1RXlJcUphczNHbElJdXlXeFFER1Q5ckNVWjF0aFkzU0dzVzIxZHF0RjFNTmZsSVg1REVVOHdfWWFZNklrQUhVQUdJTjRYZ3hmV3NHckE?oc=5",
-      "summary": "Dudley beer festival breaks 1,000 barrier on day two as it celebrates 40th anniversary Express and Star",
-      "publisher": "Express and Star",
-      "published": "2026-11-27T08:00:00+00:00",
-      "publishedDisplay": "27 Nov 2026",
-      "feed": "Google News – Dudley MP"
-    },
-    {
       "title": "MP calls for Dudley’s under-fire council leader to resign as pressure mounts",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVGxmQVNqRnBQbjc5Z3dPajQxZlVpQXk3NTRkNk5WQ3hnRjFXdG02ZFV3eE1vRGM1REhmOUZDNU9VTUdNYjYxZ1ExVE1DaDJNT1RlWVBIOXhCeXlHLVM4M1FIblJBbUtEdEtPNURwMTFoeU5WV1ZoWkU3TzFaY0RWdTFPTXlrSmVhaEFJdTYtOThhRjNiZUloWlVKd04wYnlPb3JYS1Uwc0hkOUNVVUFzMjlObEhRdzNVTXc4?oc=5",
       "summary": "MP calls for Dudley’s under-fire council leader to resign as pressure mounts Express and Star",
@@ -139,6 +130,15 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVm5jcE1tSGk4UHFZWWlieHFFWjZHSS1RUTRXd05UVFJUYVU1MWR4a2ZIanQzdUNQMHJvRllsYTFZbmNEZzY4WlVISE9fajIxMXpCWUx6UHU3MGtxQm1ZTzRfVHA1RDhjN2NXTW1yVUZXTFc3SUwtaVFIWE5OY05oZ2tQZlRHUXhNVTVUU2t5WXFpc0taYjFtUUhvc2t4QlVQYUtWODRkdXNhRFU?oc=5",
       "summary": "Sonia Kumar demands better training and data on domestic abuse of older people www.labourhome.co.uk",
       "publisher": "www.labourhome.co.uk",
+      "published": "2026-11-25T08:00:00+00:00",
+      "publishedDisplay": "25 Nov 2026",
+      "feed": "Google News – Sonia Kumar"
+    },
+    {
+      "title": "MP’s scathing attack on Dudley council leader after critical audit report",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdl9UODQtMndYLUxheEM5OWFXbXRfbGJHVjJQX2I0QzAyNHFnSFJJYXJTaU5CQVdkeWRQRjNzME9wZVRsclZfVG1LYS1yeFYzOHg3Mm8zd1RtR21RcV9lcFVfVG1Iam1zZWZFelAxOU9BZFZZNjI4dFlHUDlKb0FVRzNMb0w5cUxjNHh2a2I5WEpiYUR3endIUDRIX1ZRRndtV2pkTjRuRXFnWDJHWWRIcnFadmFYMFdSSGRwVVFBUW5iYzht?oc=5",
+      "summary": "MP’s scathing attack on Dudley council leader after critical audit report Express and Star",
+      "publisher": "Express and Star",
       "published": "2026-11-25T08:00:00+00:00",
       "publishedDisplay": "25 Nov 2026",
       "feed": "Google News – Sonia Kumar"

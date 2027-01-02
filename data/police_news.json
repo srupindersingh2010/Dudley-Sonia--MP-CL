@@ -4,10 +4,42 @@
   "source": "Google News search",
   "sourceUrl": "https://news.google.com/",
   "status": "ok",
-  "retrieved": "2027-01-01T14:44:05.590104+00:00",
-  "retrievedDisplay": "1 January 2027, 14:44",
-  "lastAttempt": "2027-01-01T14:44:05.590104+00:00",
+  "retrieved": "2027-01-02T13:17:34.804503+00:00",
+  "retrievedDisplay": "2 January 2027, 13:17",
+  "lastAttempt": "2027-01-02T13:17:34.804503+00:00",
   "items": [
+    {
+      "title": "Do you know this man? Appeal launched following burglary in Dudley",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUEZjWHBLRUw2RkNzQ1hRejZLU005UWZXanYwLUp5bGhJVDRTOXlJY3U5TS1UZ1ZCN2lkZ085NXZHd0lReUthZVZ2OUdYQTlRVHZBb3dqQ2JodzYtcnlydU5OM1h0UUdlSjM0aG9XLTJ3NERnSFVuQWdZbC01ODAzdS0wRDVfZ2NSUHI5UHlkMzVzWHRrRVVXSTE3WjVuLUxQMWMtLVo0MHROM29qTUE?oc=5",
+      "summary": "Do you know this man? Appeal launched following burglary in Dudley Express and Star",
+      "publisher": "Express and Star",
+      "published": "2027-01-02T10:20:00+00:00",
+      "publishedDisplay": "2 Jan 2027"
+    },
+    {
+      "title": "Police launch appeal after burglary in Dudley",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXV5djhDOEpLMUpCTkk4NGJuNDNoVzcxN1hBaFF4aGtwWDhDR1BfckxxOXJUTWlPQ3pjY2NHdklKUUFsanpPN1BOczZBTUxSS3hhUkEyZGZEQ0NpcTVHbFVzVWJRQmlZZVVleGk1TEdLUl82SG4wbEJvUnhmYXREUzN6blpGTUJTMGN2WUtXMnc3b0ph?oc=5",
+      "summary": "Police launch appeal after burglary in Dudley Halesowen News",
+      "publisher": "Halesowen News",
+      "published": "2027-01-02T10:14:06+00:00",
+      "publishedDisplay": "2 Jan 2027"
+    },
+    {
+      "title": "Police search for man missing from major Dudley hospital",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0xMYjBSTGhGVE92a3B6SEF2djN1SDlSeUZjQVpjOVFRM2o1MjUwUnhrSC1BSU1kbWNWVnlnaG5nYXNYcFFpTnZZREdRRkpxS2IzTWNkQ3BvNFM5ZmpoSEh3cVFCblVzQ1kxdmJuV2dVcVJxM2k5RmFIejEwMm5iOUwxaDYzN01ORFFFSHl3NHlFX1Z0bUQyS0NDbVkxRDUwS2c?oc=5",
+      "summary": "Police search for man missing from major Dudley hospital Express and Star",
+      "publisher": "Express and Star",
+      "published": "2027-01-01T16:15:00+00:00",
+      "publishedDisplay": "1 Jan 2027"
+    },
+    {
+      "title": "Dudley fatal crash - Everything we know after teen died and eight injured",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmx6NUFhZ0Vyb3JXcnBmSThybDdjVHdhQ1AzQWJBRl83YWhpd2ZDYVlEWXZ5S3dnQnY1V2JFZ05tOHJRWWdYN2JkSGJieEdTcmsxZ3p3MlZhbk5TNWFudkpseFdOem1CYnNfZFJTYXdBOWd2d0lLRW5hOWZqblliUmRqekNlQU9LeEFCN3BzaHE4a09J0gGaAUFVX3lxTE5jYTh2VERVa1VFc1V5TFA3S0YtTEZ1Y01kS1Y5OWZOTGJhdlVxUXNmdGhRYUcxazVtQzRfdDhqQ3dIN0RmTnFrSXY1WUh5V2l5S25KcmRsQU42X0oyUTZVQjU4V0dIUkpzRzNlb0FLSlgzSU9YRUpLS0swN3NfSTl0ZW1jTUVwTW1LLVNzYjFPdjlZbFRxRkFnc2c?oc=5",
+      "summary": "Dudley fatal crash - Everything we know after teen died and eight injured Birmingham Live",
+      "publisher": "Birmingham Live",
+      "published": "2027-01-01T15:02:00+00:00",
+      "publishedDisplay": "1 Jan 2027"
+    },
     {
       "title": "Dudley Collision Leaves Teen Driver Dead and Eight Others Injured",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzNBa2RELVI4c0FvUDVyaXJnSmxYQ0JaUlQ3UWpkczhRV0NQNmM2bGdWQ0xySFhnRUtydDgtN1h4OElBaUhkR0JNekVPQ0ZpbUx3Z2tzbkg2WXd1RktxZ1J0aGRFUF9FeGVFWlBRTTV1c2FlZHVHSU5XNHIzeWdSRDlsREZIR09TRmxn?oc=5",
@@ -33,14 +65,6 @@
       "publishedDisplay": "1 Jan 2027"
     },
     {
-      "title": "The new Black Country tram line which will finally open for passengers in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmhQNFI5RFVwcmZnQ2VKLTdJbWx6aWFGNm9JZEFWbWxvam00WGZ0TnpLRlBaY29Bbk5sUUhyR0FIdnRlUk5EMm05bDNRSC13RFNsSHk3TUd5STNlcldFODRSVzlIQjZmQVRld3dEUzlIb2U2TFRDZnQ1ZTNXMk1DekI5Q1dUOGFwMzhv0gGQAUFVX3lxTE4yS0RYcTgyU2NnMVQtWDR6NGFyZTN6Q2lQLVh3N2hBazlDQThJV241U1JYZ1ZqdVNrY3g2czlIWkxOTmVPV0NuYUNqTmxKdmw0MEtHZ1pMQ1B6UVE5VmVndkhrYmhWQXhERHBHT3VVUHZyaXNQemdzX2VRQTVsWDhLOS02Q1dOdm5XT1djSXFITA?oc=5",
-      "summary": "The new Black Country tram line which will finally open for passengers in 2027 Birmingham Live",
-      "publisher": "Birmingham Live",
-      "published": "2027-01-01T05:45:00+00:00",
-      "publishedDisplay": "1 Jan 2027"
-    },
-    {
       "title": "Teenage driver dies after car collides with bus in Dudley",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMlZJdlJnREpndVR4aFFucHB6ckNIWWpmQ3VkNEVmbDlDMk5mOUpPcWljbExMRFB3SlhvSG54VGpIVkFEMk9LZzVxWU5YWmxSTUU0d291ZHJXRTNtbGIxbzRNUVFXWWRMZGR1cTFOMWkwaEV3bGhyXzNJN0ZzeU5XWnozVldBSWNFeUdFVWZwWnEzSmM2WElPbzBMZjdHTDRYU1lFbFBEQlc5Tllk?oc=5",
       "summary": "Teenage driver dies after car collides with bus in Dudley The Guardian",
@@ -62,30 +86,6 @@
       "summary": "Neighbours describe ‘traumatising’ scene after teenager dies in crash with bus Metro.co.uk",
       "publisher": "Metro.co.uk",
       "published": "2026-12-31T18:10:00+00:00",
-      "publishedDisplay": "31 Dec 2026"
-    },
-    {
-      "title": "Neighbours describe ‘horrible’ scene as teenage driver dies in crash",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWHZTNzVPZjNnSkZvNGJrZkhFYmNYZWx2YkhVMVJPLVo0dzdnMjRoZ19BRG5JcGlYQ21QUC1hTGFyd2FKeUFodWFlcHFoTFEtOFNGcHVpSkpybG54ekctS3NBVTR3NWE4YTVpX2tuVml4eXYwS0htY3N0OWtIYTdGTWU5cnNxSTlFQm42Z1UwVTN3SGt4YzJsRzVCMFJvaldIRGxveDNibmRqa0VuYWlaa0tSNVlmX2ZraVBN?oc=5",
-      "summary": "Neighbours describe ‘horrible’ scene as teenage driver dies in crash London Evening Standard",
-      "publisher": "London Evening Standard",
-      "published": "2026-12-31T18:01:16+00:00",
-      "publishedDisplay": "31 Dec 2026"
-    },
-    {
-      "title": "Teenager dies after car crashes into bus",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTFlDaldYcnBVLW9ocURKXzUyaGRnb0dIMVRCLUpOTVhlYW44NlBHTzJSckRJcGR1RjRPYjFQVHhsTTA3eWNrZDRvN0YzWHJ1NHZ5ZUpqUWczaXVSV1o1aTBmQVBDTGtRZUk3V1VNcVY1endmTnVYMlhfSHBZdnBvUzFSRGE2a21jb1plNXFHMHh1d0JjWGMzV0JmcDU0Zw?oc=5",
-      "summary": "Teenager dies after car crashes into bus The Independent",
-      "publisher": "The Independent",
-      "published": "2026-12-31T18:00:00+00:00",
-      "publishedDisplay": "31 Dec 2026"
-    },
-    {
-      "title": "Teenage driver dead and eight people in hospital after car and bus crash in Dudley",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkpnZVRDRFVqY1o5ZU1rX3hYN0hPOXlrek5OblNtejhHc0FDamZTNjZSOU1WVDVEVklDRk94bF8zVVRWY1pSdzh6RWNudkJHNHlqOHMwb2lkM3ViZ3BiZTV4NVZfMENKR1lXdUIzcnJWQnB4N2dSUDI3TDl3M2xiejh0Q01aYW84Z3R0aG1wUjY3MXhrUWdqbXNaTGU1aWE0QURlZzlJZGl3d3I3MU9obVRJZkcxZXNQVUdGRmJtRnFVWjRjUTFvYw?oc=5",
-      "summary": "Teenage driver dead and eight people in hospital after car and bus crash in Dudley Manx Radio Motorsport",
-      "publisher": "Manx Radio Motorsport",
-      "published": "2026-12-31T16:16:00+00:00",
       "publishedDisplay": "31 Dec 2026"
     }
   ]
